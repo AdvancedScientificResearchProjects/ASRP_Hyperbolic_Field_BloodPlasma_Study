@@ -36,10 +36,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -69,6 +69,26 @@
     locator: original_research/data/patient-07/en/README.md:25
     quote: '| 21.7.2 | Sample | Sample 4 | 1 ml | 20:11:56 |'
     relation: supports
+  - source: exp-photo-dataset
+    locator: original_research/data/README.md:99
+    quote: '| 1 | **Patient 01** |  13 | Jan 24'
+    relation: supports
+  - source: exp-photo-dataset
+    locator: original_research/data/README.md:101
+    quote: '| 3 | **Patient 03** |  16 | Jan 29'
+    relation: supports
+  - source: exp-photo-dataset
+    locator: original_research/data/README.md:102
+    quote: '| 4 | **Patient 04** |  4 | Jan 30'
+    relation: supports
+  - source: exp-photo-dataset
+    locator: original_research/data/README.md:103
+    quote: '| 5 | **Patient 05** |  10 | Jan 31'
+    relation: supports
+  - source: exp-photo-dataset
+    locator: original_research/data/README.md:104
+    quote: '| 6 | **Patient 06** |  3 | Feb 01'
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -84,10 +104,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -130,10 +150,10 @@
   assumptions_ru:
   - Показания термометра существуют, но не сохранены в репозитории.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -141,12 +161,12 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
 - id: f-donor-sessions-hub-ch19-clot-count
-  claim_en: Mean clot count per sample is 8.92 in control, 5.64 in channel 19 (-37 %) and 8.69 in channel 21 (-3 %).
-  claim_ru: 'Среднее число сгустков на образец: 8,92 в контроле, 5,64 в канале 19 (-37 %) и 8,69 в канале 21 (-3 %).'
+  claim_en: The hub reports a mean clot count by channel of 8.92 in control, 5.64 in channel 19 (-37 %) and 8.69 in channel 21 (-3 %).
+  claim_ru: 'Хаб сообщает среднее число сгустков по каналам: 8,92 в контроле, 5,64 в канале 19 (-37 %) и 8,69 в канале 21 (-3 %).'
   type: correlation
   polarity: positive
-  scope_en: Computer-vision count on photographs of 7 donors; hub shows no raw counts, spread or test
-  scope_ru: Подсчёт по фотографиям 7 доноров методом компьютерного зрения; хаб не показывает ни сырых значений, ни разброса, ни теста
+  scope_en: Hub summary table; the unit of count, the method (probably computer vision on photographs) and the number of donors behind it are not stated in that table; no raw counts, spread or test
+  scope_ru: Сводная таблица хаба; единица подсчёта, метод (вероятно, компьютерное зрение по фотографиям) и число доноров в этой таблице не указаны; нет ни сырых значений, ни разброса, ни теста
   record_status: stated
   evidence_level: E1
   design: case-series
@@ -192,10 +212,10 @@
   - Пробирки контроля, канала 19 и канала 21 обрабатывали, хранили и снимали в одинаковых условиях.
   - Средние в хабе взяты по одним и тем же фотографиям для всех трёх групп.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -207,8 +227,8 @@
   claim_ru: Канал 21 почти не меняет среднее число сгустков по сравнению с контролем (8,69 против 8,92, -3 %).
   type: null-result
   polarity: negative
-  scope_en: Same CV pipeline and 7 donors as the channel 19 count
-  scope_ru: Тот же CV-конвейер и те же 7 доноров, что и для канала 19
+  scope_en: Same hub table as the channel 19 count; method and number of donors not stated there
+  scope_ru: Та же таблица хаба, что и для канала 19; метод и число доноров там не указаны
   record_status: stated
   evidence_level: E1
   design: case-series
@@ -238,10 +258,10 @@
   assumptions_ru:
   - Число сгустков - подходящий показатель для эффекта «замедления времени».
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -290,10 +310,10 @@
   assumptions_ru:
   - Сегментация устойчива к фотографиям с разным фоном (LED-панель, бумага, рука).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -340,10 +360,10 @@
   assumptions_ru:
   - Фотографии сопоставимы по экспозиции и фону между группами.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -390,10 +410,10 @@
   assumptions_ru:
   - Края на снимках создают сгустки и фибрин, а не стенки пробирок или этикетки.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -401,8 +421,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
 - id: f-donor-sessions-hub-llm-detection-rate
-  claim_en: An LLM-vision pass detects clots in 65 % of control photographs, 78 % of channel 19 photographs (+13 points) and 41 % of channel 21 photographs (-24 points).
-  claim_ru: LLM-анализ изображений находит сгустки на 65 % фотографий контроля, 78 % фотографий канала 19 (+13 пунктов) и 41 % фотографий канала 21 (-24 пункта).
+  claim_en: The hub reports an LLM-vision clot detection rate of 65 for control, 78 for channel 19 (+13) and 41 for channel 21 (-24); the unit is not stated (presumably percent of photographs).
+  claim_ru: 'Хаб сообщает частоту обнаружения сгустков по LLM-зрению: 65 в контроле, 78 в канале 19 (+13) и 41 в канале 21 (-24); единица не указана (предположительно проценты фотографий).'
   type: correlation
   polarity: positive
   scope_en: LLM vision on 101 photographs; the hub gives no number of photographs per arm, no prompts and no blinding status
@@ -446,10 +466,10 @@
   assumptions_ru:
   - LLM описывает то, что на изображении, а не то, что подсказывает промпт.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -498,10 +518,10 @@
   assumptions_ru:
   - «Лизис» в хабе означает растворение фибрина, замеченное в чашке Петри донора 02.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -546,10 +566,10 @@
   assumptions_ru:
   - Применённый тест корректен для структуры данных (7 доноров, несколько фотографий на донора - не независимые наблюдения).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -596,10 +616,10 @@
   assumptions_ru:
   - К этому результату применён порог 0,05 из протокола.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -607,8 +627,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
 - id: f-donor-sessions-hub-donor-key-features
-  claim_en: 'The hub table assigns a key feature to each donor: Petri dish with lysis (02), rapid coagulation (03), no clots in channel 21 (04), a night session (05), the smallest dataset (06), the largest dataset (07).'
-  claim_ru: 'Таблица хаба приписывает каждому донору особенность: чашка Петри с лизисом (02), быстрая коагуляция (03), нет сгустков в канале 21 (04), ночная сессия (05), наименьший набор (06), наибольший набор (07).'
+  claim_en: 'The hub table assigns a key feature to each donor: first experiment (01), Petri dish with lysis (02), rapid coagulation (03), no clots in channel 21 (04), a night session (05), the smallest dataset (06), the largest dataset (07).'
+  claim_ru: 'Таблица хаба приписывает каждому донору особенность: первый эксперимент (01), чашка Петри с лизисом (02), быстрая коагуляция (03), нет сгустков в канале 21 (04), ночная сессия (05), наименьший набор данных (06), наибольший набор данных (07).'
   type: observation
   polarity: positive
   scope_en: Hub summary of 7 donors
@@ -629,6 +649,22 @@
     locator: original_research/data/README.md:103
     quote: '| 5 | **Patient 05** |  10 | Jan 31 | — | Night session'
     relation: supports
+  - source: exp-photo-dataset
+    locator: original_research/data/README.md:99
+    quote: '| 1 | **Patient 01** |  13 | Jan 24 | II+ | First experiment'
+    relation: supports
+  - source: exp-photo-dataset
+    locator: original_research/data/README.md:100
+    quote: '| 2 | **Patient 02** |  25 | Jan 28 | III+ | Petri dish + LYSIS'
+    relation: supports
+  - source: exp-photo-dataset
+    locator: original_research/data/README.md:104
+    quote: '| 6 | **Patient 06** |  3 | Feb 01 | I+ | Smallest dataset'
+    relation: supports
+  - source: exp-photo-dataset
+    locator: original_research/data/README.md:105
+    quote: '| 7 | **Patient 07** |  30 | Feb 07 | — | Largest dataset'
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -644,10 +680,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -692,10 +728,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -736,10 +772,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -747,10 +783,10 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
 - id: f-donor-sessions-d01-sample-times-before-irradiation
-  claim_en: Donor 01 sample collection times (19:12:30 - 19:14:20) fall before the recorded irradiation start (19:18:29), so the log does not show when the exposed tubes were actually separated from the control tubes.
-  claim_ru: Время забора образцов донора 01 (19:12:30-19:14:20) предшествует записанному началу облучения (19:18:29), так что журнал не показывает, когда облучаемые пробирки были на деле отделены от контрольных.
+  claim_en: Donor 01 sample collection times (19:12:30 - 19:14:20) are earlier than the recorded irradiation start (19:18:29).
+  claim_ru: Времена взятия образцов донора 01 (19:12:30 - 19:14:20) раньше записанного начала облучения (19:18:29).
   type: observation
-  polarity: negative
+  polarity: positive
   scope_en: Donor 01 log timing
   scope_ru: Хронометраж журнала донора 01
   record_status: stated
@@ -775,8 +811,8 @@
     ci: null
     n: null
     p: null
-  falsifiable_by_en: A protocol note stating that 'Collection time' means the time the aliquot was drawn from the plasma layer before exposure; the log has no such definition.
-  falsifiable_by_ru: Примечание протокола, что «Collection time» - время отбора аликвоты из слоя плазмы до облучения; в журнале такого определения нет.
+  falsifiable_by_en: A log row giving a collection time after 19:18:29 for the same tubes, or a protocol note that defines what "Collection time" means.
+  falsifiable_by_ru: Строка журнала со временем взятия тех же пробирок после 19:18:29 или примечание протокола, определяющее, что означает «время взятия».
   alternatives_en:
   - '''Collection time'' means pipetting the plasma into the exposure tube, which precedes irradiation by design.'
   alternatives_ru:
@@ -786,10 +822,10 @@
   assumptions_ru:
   - Столбец заполнял один человек с одинаковым смыслом для всех доноров.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -801,8 +837,8 @@
   claim_ru: Фотографии донора 01 IMG_3253 (EXIF 24.01.2026 17:32:09) и IMG_3256/3257 (16:53) датированы раньше забора крови в 18:56:10, а IMG_3254, IMG_3255, IMG_3259 и IMG_3260 имеют EXIF-дату 23.01.2026, за день до сессии.
   type: observation
   polarity: negative
-  scope_en: Donor 01 photographs; the log lists EXIF time as ground truth
-  scope_ru: Фотографии донора 01; журнал считает время EXIF достоверным
+  scope_en: Donor 01 photographs; the log states that all its metadata is taken from EXIF
+  scope_ru: Фотографии донора 01; журнал указывает, что все его метаданные взяты из EXIF
   record_status: stated
   evidence_level: E1
   design: case-series
@@ -842,10 +878,10 @@
   assumptions_ru:
   - Метки EXIF отражают часы камеры и не редактировались.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -853,8 +889,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
 - id: f-donor-sessions-d01-plasma-appearance
-  claim_en: In donor 01 photographs taken right after centrifugation (IMG_3250-3252) the plasma is described as yellow-greenish and translucent without clots; photographs from other times in the same session are described as 'translucent + clots'.
-  claim_ru: На снимках донора 01 сразу после центрифугирования (IMG_3250-3252) плазма описана как желтовато-зеленоватая, прозрачная, без сгустков; на снимках другого времени той же сессии - «translucent + clots».
+  claim_en: In donor 01 photographs IMG_3250-3252 (EXIF 19:00:33 - 19:02:24, within the recorded centrifugation window) the plasma is described as yellow-greenish and translucent with no clots mentioned; the other ten photographs of the session are described as translucent + clots.
+  claim_ru: На фотографиях донора 01 IMG_3250-3252 (EXIF 19:00:33 - 19:02:24, внутри записанного окна центрифугирования) плазма описана как желтовато-зелёная и прозрачная, сгустки не упомянуты; остальные десять фотографий сессии описаны как «прозрачная + сгустки».
   type: observation
   polarity: positive
   scope_en: Donor 01; descriptions are written annotations of photographs, not measurements; arm not stated for most photographs
@@ -886,10 +922,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -934,10 +970,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -982,10 +1018,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -997,8 +1033,8 @@
   claim_ru: На снимках трёх пробирок по 1,5 мл донора 02 цвет плазмы описан как одинаковый в контроле, канале 19 и канале 21, видимой разницы нет.
   type: null-result
   polarity: negative
-  scope_en: Donor 02, tubes photographed about 16 min after the recorded end of irradiation, colour only (clots not scored)
-  scope_ru: Донор 02, пробирки сняты примерно через 16 минут после записанного конца облучения, только цвет (сгустки не оценивались)
+  scope_en: Donor 02, tubes photographed about 16 - 18 min after the recorded end of irradiation (EXIF 21:40:18 and 21:41:52), colour only (clots not scored)
+  scope_ru: Донор 02, пробирки сфотографированы примерно через 16 - 18 мин после записанного конца облучения (EXIF 21:40:18 и 21:41:52), только цвет (сгустки не оценивались)
   record_status: stated
   evidence_level: E1
   design: case
@@ -1032,10 +1068,10 @@
   assumptions_ru:
   - Описания цвета писались без знания ожидаемого эффекта.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1082,10 +1118,10 @@
   assumptions_ru:
   - Описание соответствует изображению.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1134,10 +1170,10 @@
   assumptions_ru:
   - Капли выдерживали рядом в одинаковых условиях.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1182,10 +1218,10 @@
   assumptions_ru:
   - Белёсая оболочка - реальное различие, а не эффект освещения.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1232,10 +1268,10 @@
   assumptions_ru:
   - Времена EXIF верны.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1282,10 +1318,10 @@
   assumptions_ru:
   - Журнал задуман полным в части видимых находок.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1330,10 +1366,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1378,10 +1414,10 @@
   assumptions_ru:
   - Переливание шло до облучения или независимо от него.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1422,10 +1458,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1470,10 +1506,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1528,10 +1564,10 @@
   assumptions_ru:
   - Времена EXIF верны и журнал облучения верен; оба сразу верными быть не могут.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1539,12 +1575,12 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
 - id: f-donor-sessions-d04-ch21-no-clots
-  claim_en: In donor 04 only the channel 21 tube (21.4.1) is described as 'translucent, no clots'; the control (0.4.1) and channel 19 (19.4.1) tubes are described as translucent + clots.
-  claim_ru: У донора 04 только пробирка канала 21 (21.4.1) описана как «translucent, no clots»; контрольная (0.4.1) и канала 19 (19.4.1) - как «translucent + clots».
+  claim_en: In the donor 04 single-tube photographs only the channel 21 tube (21.4.1) is described as 'translucent, no clots', while the control (0.4.1) and channel 19 (19.4.1) tubes are described as translucent + clots; the three-tube photograph IMG_3310, which includes 21.4.1, is described as 'translucent + clots at the bottom'.
+  claim_ru: На одиночных фотографиях пробирок донора 04 только пробирка канала 21 (21.4.1) описана как «прозрачная, без сгустков», а пробирки контроля (0.4.1) и канала 19 (19.4.1) - как «прозрачная + сгустки»; фотография трёх пробирок IMG_3310, где есть 21.4.1, описана как «прозрачная + сгустки на дне».
   type: observation
   polarity: positive
-  scope_en: Donor 04 (blood group IV+), one tube per arm, one photograph per tube, visual description
-  scope_ru: Донор 04 (группа крови IV+), по одной пробирке на группу, по одному снимку на пробирку, визуальное описание
+  scope_en: Donor 04 (blood group IV+), one photographed tube per arm; the arm of each photograph comes from the mapping table; visual description
+  scope_ru: Донор 04 (группа крови IV+), по одной сфотографированной пробирке на группу; группа для каждой фотографии взята из таблицы соответствия; визуальное описание
   record_status: stated
   evidence_level: E1
   design: case
@@ -1556,6 +1592,14 @@
   - source: exp-donor-04-session
     locator: original_research/data/patient-04/en/README.md:44
     quote: '| `IMG_3307.HEIC` | test tube on a lit surface, top-down view | 1 | light yellow with a darker zone in the center, translucent + clots |'
+    relation: qualifies
+  - source: exp-donor-04-session
+    locator: original_research/data/patient-04/en/README.md:30
+    quote: '| `photos/original/IMG_3309.HEIC` | 2026-01-30 17:36:57 (+02:00) | protocol_part-01.pdf | 5 | 21.4.1 | 21.4.1 |'
+    relation: qualifies
+  - source: exp-donor-04-session
+    locator: original_research/data/patient-04/en/README.md:47
+    quote: '| `IMG_3310.HEIC` | three test tubes horizontal on LED panel, side view | 3 | yellow with greenish tint, translucent + clots at the bottom |'
     relation: qualifies
   independence:
     independent_sources: 0
@@ -1580,10 +1624,10 @@
   assumptions_ru:
   - Три снимка сделаны в одинаковых условиях в один момент.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1628,10 +1672,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1672,10 +1716,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1716,10 +1760,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1770,10 +1814,10 @@
   assumptions_ru:
   - Описание писалось по каждому снимку отдельно, без сравнения между группами.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1818,10 +1862,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1862,10 +1906,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1910,10 +1954,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1968,10 +2012,10 @@
   assumptions_ru:
   - Времена EXIF верны.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2012,10 +2056,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2060,10 +2104,10 @@
   assumptions_ru:
   - IMG_3341 и IMG_3347 - контрольные пробирки, как указывают их время EXIF и страницы PDF.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2104,10 +2148,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2156,10 +2200,10 @@
   assumptions_ru:
   - Общие средние в хабе взвешивают доноров по числу снимков или образцов; хаб не говорит, как именно.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2207,10 +2251,10 @@
   assumptions_ru:
   - Доноров отбирали так, как сказано в протоколе.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2258,10 +2302,10 @@
   assumptions_ru:
   - Анкеты скрининга существуют вне этого репозитория.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2309,10 +2353,10 @@
   assumptions_ru:
   - Подписанные формы хранятся в другом месте и могут быть показаны рецензенту.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2363,10 +2407,10 @@
   assumptions_ru:
   - Строка протокола описывает фактически использованные пробирки.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2419,10 +2463,10 @@
   assumptions_ru:
   - Журналы фиксируют то, что реально выполнено.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2475,10 +2519,10 @@
   assumptions_ru:
   - «Irradiation» в журналах означает, что поле действовало на пробирки.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2528,10 +2572,10 @@
   assumptions_ru:
   - Каналы излучателей создают поле, действующее на плазму в пробирке на заявленном расстоянии.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2539,8 +2583,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
 - id: f-donor-sessions-i3-control-distance
-  claim_en: The protocol defines the unexposed control as tubes kept 1.5 m from the emitters, not as shielded tubes.
-  claim_ru: Протокол определяет необлучаемый контроль как пробирки, находящиеся в 1,5 м от излучателей, а не как экранированные пробирки.
+  claim_en: The protocol defines the unexposed control as tubes kept 1.5 m from the emitters; the text describes no shielding.
+  claim_ru: Протокол определяет неэкспонируемый контроль как пробирки на расстоянии 1,5 м от излучателей; экранирование в тексте не описано.
   type: method
   polarity: positive
   scope_en: Protocol step 5
@@ -2581,10 +2625,10 @@
   assumptions_ru:
   - Поле на 1,5 м пренебрежимо мало.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2633,10 +2677,10 @@
   assumptions_ru:
   - Итоги хаба учитывают все фотографии.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2681,10 +2725,10 @@
   assumptions_ru:
   - Статус «Open» в таблице актуален.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2735,10 +2779,10 @@
   assumptions_ru:
   - Ослепление применено до LLM- и CV-анализов, о которых сообщает хаб.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2785,10 +2829,10 @@
   assumptions_ru:
   - Планируемые тесты - те, что использованы для p-значений в хабе.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2825,10 +2869,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2869,10 +2913,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'

@@ -4,8 +4,7 @@
   type: observation
   polarity: positive
   scope_en: 'Photo-based analysis of plasma tubes from 7 donors (40 labelled single-channel photos: 13 control, 14 channel 19, 13 channel 21); no biochemical data; no test statistics reported for this comparison'
-  scope_ru: 'Анализ фотографий пробирок с плазмой от 7 доноров (40 маркированных одноканальных фото: 13 контроль, 14 канал 19, 13 канал 21); биохимических данных нет; статистики критериев для этого сравнения
-    не приведено'
+  scope_ru: 'Анализ фотографий пробирок с плазмой от 7 доноров (40 маркированных одноканальных фото: 13 контроль, 14 канал 19, 13 канал 21); биохимических данных нет; статистики критериев для этого сравнения не приведено'
   record_status: stated
   evidence_level: E1
   design: case-series
@@ -36,8 +35,7 @@
     n: 40 single-channel photos
     p: null
   falsifiable_by_en: Repeat with standardised imaging, blinded counting and at least 30 donors; a clot-count difference near zero, or a difference as large in an unexposed second control, refutes it.
-  falsifiable_by_ru: Повтор со стандартизированной съёмкой, слепым подсчётом и не менее чем 30 донорами; разница числа сгустков около нуля или такая же разница во втором необлучённом контроле опровергает
-    вывод.
+  falsifiable_by_ru: Повтор со стандартизированной съёмкой, слепым подсчётом и не менее чем 30 донорами; разница числа сгустков около нуля или такая же разница во втором необлучённом контроле опровергает вывод.
   alternatives_en: &id001
   - Photo angle, exposure and white balance varied shot to shot (study's own limitation), so differences in measured clot count or area can come from imaging, not plasma.
   - Control tubes stood 1.5 m from the emitters, so control and exposed tubes also differ in position, light and handling.
@@ -55,10 +53,10 @@
   - Модели сегментации и классификации работали с одинаковыми настройками во всех группах.
   - Средние в таблице даны по фото; парного сравнения по донорам не показано.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -71,8 +69,7 @@
   type: observation
   polarity: positive
   scope_en: 'Photo-based analysis of plasma tubes from 7 donors (40 labelled single-channel photos: 13 control, 14 channel 19, 13 channel 21); no biochemical data; no test statistics reported for this comparison'
-  scope_ru: 'Анализ фотографий пробирок с плазмой от 7 доноров (40 маркированных одноканальных фото: 13 контроль, 14 канал 19, 13 канал 21); биохимических данных нет; статистики критериев для этого сравнения
-    не приведено'
+  scope_ru: 'Анализ фотографий пробирок с плазмой от 7 доноров (40 маркированных одноканальных фото: 13 контроль, 14 канал 19, 13 канал 21); биохимических данных нет; статистики критериев для этого сравнения не приведено'
   record_status: stated
   evidence_level: E1
   design: case-series
@@ -109,10 +106,10 @@
   assumptions_en: *id003
   assumptions_ru: *id004
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -170,10 +167,10 @@
   - Единичный случай лизиса подтверждён кем-то, кроме классификатора.
   - Отсутствие лизиса в двух других группах — настоящее отсутствие, а не пропущенная метка.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -186,8 +183,7 @@
   type: observation
   polarity: positive
   scope_en: 'Photo-based analysis of plasma tubes from 7 donors (40 labelled single-channel photos: 13 control, 14 channel 19, 13 channel 21); no biochemical data; no test statistics reported for this comparison'
-  scope_ru: 'Анализ фотографий пробирок с плазмой от 7 доноров (40 маркированных одноканальных фото: 13 контроль, 14 канал 19, 13 канал 21); биохимических данных нет; статистики критериев для этого сравнения
-    не приведено'
+  scope_ru: 'Анализ фотографий пробирок с плазмой от 7 доноров (40 маркированных одноканальных фото: 13 контроль, 14 канал 19, 13 канал 21); биохимических данных нет; статистики критериев для этого сравнения не приведено'
   record_status: stated
   evidence_level: E1
   design: case-series
@@ -225,10 +221,10 @@
   assumptions_ru:
   - Объединённый набор смешивает маркированные, выведенные из EXIF и многоканальные фото; состав смеси одинаков для каждой группы.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -241,8 +237,7 @@
   type: null-result
   polarity: 'null'
   scope_en: 'Photo-based analysis of plasma tubes from 7 donors (40 labelled single-channel photos: 13 control, 14 channel 19, 13 channel 21); no biochemical data; no test statistics reported for this comparison'
-  scope_ru: 'Анализ фотографий пробирок с плазмой от 7 доноров (40 маркированных одноканальных фото: 13 контроль, 14 канал 19, 13 канал 21); биохимических данных нет; статистики критериев для этого сравнения
-    не приведено'
+  scope_ru: 'Анализ фотографий пробирок с плазмой от 7 доноров (40 маркированных одноканальных фото: 13 контроль, 14 канал 19, 13 канал 21); биохимических данных нет; статистики критериев для этого сравнения не приведено'
   record_status: stated
   evidence_level: E1
   design: case-series
@@ -278,10 +273,10 @@
   assumptions_ru:
   - Число сгустков на фото — чувствительная мера замедленного свёртывания.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -294,8 +289,7 @@
   type: observation
   polarity: positive
   scope_en: 'Photo-based analysis of plasma tubes from 7 donors (40 labelled single-channel photos: 13 control, 14 channel 19, 13 channel 21); no biochemical data; no test statistics reported for this comparison'
-  scope_ru: 'Анализ фотографий пробирок с плазмой от 7 доноров (40 маркированных одноканальных фото: 13 контроль, 14 канал 19, 13 канал 21); биохимических данных нет; статистики критериев для этого сравнения
-    не приведено'
+  scope_ru: 'Анализ фотографий пробирок с плазмой от 7 доноров (40 маркированных одноканальных фото: 13 контроль, 14 канал 19, 13 канал 21); биохимических данных нет; статистики критериев для этого сравнения не приведено'
   record_status: stated
   evidence_level: E1
   design: case-series
@@ -331,15 +325,14 @@
   - Угол съёмки, экспозиция и баланс белого менялись от кадра к кадру (ограничение самого исследования), поэтому различия в числе или площади сгустков могут быть из-за съёмки, а не плазмы.
   - Контрольные пробирки стояли в 1,5 м от излучателей, поэтому контроль и облучённые пробирки различаются ещё положением, светом и обращением.
   - Двое пациентов принимали антибиотики; при малых группах один донор может сместить среднее группы.
-  - Каналы 19 и 21 описаны как противоположные по эффекту, но оба дают меньшую площадь сгустков (-42% и -35%); общая неспецифическая причина (обращение, положение, свет) объясняет это не хуже, чем противоположная
-    временная модуляция.
+  - Каналы 19 и 21 описаны как противоположные по эффекту, но оба дают меньшую площадь сгустков (-42% и -35%); общая неспецифическая причина (обращение, положение, свет) объясняет это не хуже, чем противоположная временная модуляция.
   assumptions_en: *id003
   assumptions_ru: *id004
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -352,8 +345,7 @@
   type: observation
   polarity: positive
   scope_en: 'Photo-based analysis of plasma tubes from 7 donors (40 labelled single-channel photos: 13 control, 14 channel 19, 13 channel 21); no biochemical data; no test statistics reported for this comparison'
-  scope_ru: 'Анализ фотографий пробирок с плазмой от 7 доноров (40 маркированных одноканальных фото: 13 контроль, 14 канал 19, 13 канал 21); биохимических данных нет; статистики критериев для этого сравнения
-    не приведено'
+  scope_ru: 'Анализ фотографий пробирок с плазмой от 7 доноров (40 маркированных одноканальных фото: 13 контроль, 14 канал 19, 13 канал 21); биохимических данных нет; статистики критериев для этого сравнения не приведено'
   record_status: stated
   evidence_level: E1
   design: case-series
@@ -387,10 +379,10 @@
   assumptions_ru:
   - Контраст GLCM отражает фрагментацию сгустка, а не резкость или освещение снимка.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -403,8 +395,7 @@
   type: observation
   polarity: positive
   scope_en: 'Photo-based analysis of plasma tubes from 7 donors (40 labelled single-channel photos: 13 control, 14 channel 19, 13 channel 21); no biochemical data; no test statistics reported for this comparison'
-  scope_ru: 'Анализ фотографий пробирок с плазмой от 7 доноров (40 маркированных одноканальных фото: 13 контроль, 14 канал 19, 13 канал 21); биохимических данных нет; статистики критериев для этого сравнения
-    не приведено'
+  scope_ru: 'Анализ фотографий пробирок с плазмой от 7 доноров (40 маркированных одноканальных фото: 13 контроль, 14 канал 19, 13 канал 21); биохимических данных нет; статистики критериев для этого сравнения не приведено'
   record_status: stated
   evidence_level: E1
   design: case-series
@@ -438,10 +429,10 @@
   assumptions_ru:
   - Плотность краёв отражает формирование сгустков, а не фокус или положение пробирки.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -480,10 +471,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -531,10 +522,10 @@
   - Единичный снимок образца можно поместить на временную шкалу свёртывания только по внешнему виду.
   - «Ускорение времени» полем является реальным физическим эффектом (посылка гипотезы).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -587,10 +578,10 @@
   - Доля сгустков на одном снимке отражает время начала свёртывания.
   - «Замедление времени» полем является реальным физическим эффектом.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -633,10 +624,8 @@
     ci: null
     n: null
     p: null
-  falsifiable_by_en: A repeat with at least 30 donors, standardised imaging, blinded analysis and an unexposed second control at the same position in which channel 19 and channel 21 differ from control
-    by no more than the control-control difference.
-  falsifiable_by_ru: Повтор не менее чем с 30 донорами, стандартизированной съёмкой, слепым анализом и вторым необлучённым контролем в том же положении, где каналы 19 и 21 отличаются от контроля не больше,
-    чем контроль от контроля.
+  falsifiable_by_en: A repeat with at least 30 donors, standardised imaging, blinded analysis and an unexposed second control at the same position in which channel 19 and channel 21 differ from control by no more than the control-control difference.
+  falsifiable_by_ru: Повтор не менее чем с 30 донорами, стандартизированной съёмкой, слепым анализом и вторым необлучённым контролем в том же положении, где каналы 19 и 21 отличаются от контроля не больше, чем контроль от контроля.
   alternatives_en:
   - Imaging and handling differences between exposed tubes and the control tube placed 1.5 m away.
   - Non-blinded analysis (blinding is only recommended for future work) and small groups.
@@ -656,10 +645,10 @@
   - Гиперболическое поле действует на плазму через механизм «ускорения/замедления времени» (сама гипотеза).
   - Различия между группами вызваны полем, а не различиями условий опыта.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -671,8 +660,8 @@
   claim_ru: 'Основная гипотеза исследования: воздействие гиперболического поля влияет на динамику свёртывания плазмы через временную модуляцию (канал 19 — ускорение времени, канал 21 — замедление времени).'
   type: prediction
   polarity: 'null'
-  scope_en: Hypothesis stated before the analysis in the protocol; the same document later declares it supported
-  scope_ru: Гипотеза сформулирована в протоколе до анализа; тот же документ позже объявляет её подтверждённой
+  scope_en: Hypothesis stated in section 3.1 of the master protocol; the same document later declares it supported
+  scope_ru: Гипотеза сформулирована в разделе 3.1 мастер-протокола; тот же документ позже объявляет её подтверждённой
   record_status: stated
   evidence_level: E0
   design: theoretical
@@ -685,6 +674,11 @@
   - source: issue-1-protocol
     locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:109
     quote: Faster coagulation lifecycle — rapid clot formation progressing to lysis
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:110
+    quote: Slower coagulation onset — delayed but dense clot formation
     quote_lang: en
     relation: supports
   independence:
@@ -708,10 +702,10 @@
   assumptions_ru:
   - Каналы 19 и 21 гиперболического поля действуют как ускорение и замедление времени (посылка из смежных работ об излучателях, здесь не показана).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -744,6 +738,16 @@
     quote: Model not trained on blood plasma; scores are relative
     quote_lang: en
     relation: qualifies
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:495
+    quote: ↑ +14%
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:495
+    quote: ↑ +23%
+    quote_lang: en
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -759,17 +763,16 @@
   alternatives_en:
   - A lysis rise in both channels, one meant as acceleration and one as deceleration, does not match the stated opposite-effect hypothesis; it fits a non-specific exposure-setup effect or classifier bias.
   alternatives_ru:
-  - Рост лизиса в обоих каналах (один задуман как ускорение, другой как замедление) не соответствует заявленной гипотезе противоположных эффектов; он согласуется с неспецифическим эффектом условий облучения
-    или смещением классификатора.
+  - Рост лизиса в обоих каналах (один задуман как ускорение, другой как замедление) не соответствует заявленной гипотезе противоположных эффектов; он согласуется с неспецифическим эффектом условий облучения или смещением классификатора.
   assumptions_en:
   - Zero-shot SigLIP2 scores are comparable between groups.
   assumptions_ru:
   - Оценки SigLIP2 zero-shot сопоставимы между группами.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -808,10 +811,10 @@
     n: 7
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -850,10 +853,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -900,10 +903,10 @@
   assumptions_ru:
   - Шум от угла и экспозиции одинаков в контроле, канале 19 и канале 21.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -942,10 +945,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -973,6 +976,11 @@
     quote: 'Total irradiation duration: ~1 hour 12 minutes per patient'
     quote_lang: en
     relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:174
+    quote: Time acceleration mode (~35-40 min)
+    quote_lang: en
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -992,10 +1000,10 @@
   assumptions_ru:
   - На расстоянии 1,5 м контроль не получает воздействия поля.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1023,6 +1031,26 @@
     quote: 7 donors (patients 01-07)
     quote_lang: en
     relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:136
+    quote: 101 images
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:257
+    quote: 15 EXIF-inferred single-channel
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:258
+    quote: 34 multi-channel comparison
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:259
+    quote: 12 unclassified
+    quote_lang: en
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1034,10 +1062,10 @@
     n: 101
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1086,10 +1114,10 @@
   assumptions_ru:
   - Содержимое изображений не несёт информации о канале, доступной модели.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1097,12 +1125,12 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
 - id: f-issues-protocol-and-publication-perplexity-blinding-reversal-53-to-0
-  claim_en: The study reports that Perplexity accuracy fell from 53% to 0% when blinding was applied, and takes this as proof that blinding works and prevents hallucination.
-  claim_ru: Исследование сообщает, что точность Perplexity упала с 53% до 0% при применении ослепления, и считает это доказательством работы ослепления и защиты от галлюцинаций.
+  claim_en: The study reports a 'Perplexity reversal' from 53% to 0% and takes it as proof that blinding works and prevents hallucination.
+  claim_ru: Исследование приводит «обратимость перплексии» с 53% до 0% и считает это доказательством того, что ослепление работает и предотвращает галлюцинации.
   type: observation
   polarity: positive
-  scope_en: Single model, one comparison; no run details in these files
-  scope_ru: Одна модель, одно сравнение; деталей запусков в этих файлах нет
+  scope_en: Single model, one comparison; the source does not say which metric fell (accuracy is assumed) and gives no run details in these files
+  scope_ru: Одна модель, одно сравнение; источник не уточняет, какая метрика упала (предполагается точность), деталей прогона в этих файлах нет
   record_status: stated
   evidence_level: E1
   design: n/a
@@ -1140,10 +1168,10 @@
   assumptions_ru:
   - Неслепые 53% получены из-за утечки меток, а не из-за сигнала в изображениях.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1186,10 +1214,8 @@
     ci: null
     n: 19
     p: 0.027
-  falsifiable_by_en: A pre-registered repeat on new donors with the model version and prompt fixed, where accuracy is not above 33% at the planned alpha; or the same p after correction for the number of
-    models tried.
-  falsifiable_by_ru: Предрегистрированный повтор на новых донорах с зафиксированными версией модели и промптом, где точность не выше 33% при плановом alpha; или тот же p после поправки на число испытанных
-    моделей.
+  falsifiable_by_en: A pre-registered repeat on new donors with the model version and prompt fixed, where accuracy is not above 33% at the planned alpha; or the same p after correction for the number of models tried.
+  falsifiable_by_ru: Предрегистрированный повтор на новых донорах с зафиксированными версией модели и промптом, где точность не выше 33% при плановом alpha; или тот же p после поправки на число испытанных моделей.
   alternatives_en:
   - Gemini was one of about 8 providers and several model types tried; the best of many looks significant by chance (no multiple-testing correction shown).
   - The model can read non-biological cues (tube position, image order, lighting) that differ between groups.
@@ -1207,10 +1233,10 @@
   - Фото не несут небиологического признака канала.
   - p-значение предполагает независимые триплеты, но фото получены от 5 доноров.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1259,10 +1285,10 @@
   assumptions_ru:
   - Случайный уровень — 33%.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1309,10 +1335,10 @@
   assumptions_ru:
   - Пакетные запуски были слепыми.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1320,8 +1346,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
 - id: f-issues-protocol-and-publication-medical-models-at-chance
-  claim_en: 'Specialised medical models perform at chance level: BiomedCLIP 36.8%, SigLIP2 zero-shot 26-37%; MedSigLIP is reported as out-of-distribution.'
-  claim_ru: 'Специализированные медицинские модели работают на уровне случайности: BiomedCLIP 36,8%, SigLIP2 zero-shot 26-37%; MedSigLIP описан как «вне распределения».'
+  claim_en: The study reports chance-level results for BiomedCLIP (36.8%) and SigLIP2 zero-shot (26-37%; a general CV model in the study's table), and calls MedSigLIP out-of-distribution.
+  claim_ru: Исследование сообщает результаты на уровне случайности для BiomedCLIP (36,8%) и SigLIP2 zero-shot (26-37%; в таблице исследования это общая CV-модель) и называет MedSigLIP вне распределения.
   type: null-result
   polarity: 'null'
   scope_en: Same photo set; chance level 33% is used by the study
@@ -1371,10 +1397,10 @@
   assumptions_ru:
   - Модели запускались с корректной предобработкой.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1382,10 +1408,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
 - id: f-issues-protocol-and-publication-llm-signal-not-proof-of-effect
-  claim_en: 'The study''s own conclusion on the model results: multiple architectures give 46-58% accuracy against about 33% chance; this is ''not proof of effect, but reproducible signal across different
-    models''.'
-  claim_ru: 'Собственный вывод исследования по результатам моделей: разные архитектуры дают точность 46-58% при случайном уровне около 33%; это «не доказательство эффекта, но воспроизводимый сигнал на разных
-    моделях».'
+  claim_en: 'The study''s own conclusion on the model results: multiple architectures give 46-58% accuracy against about 33% chance; this is ''not proof of effect, but reproducible signal across different models''.'
+  claim_ru: 'Собственный вывод исследования по результатам моделей: разные архитектуры дают точность 46-58% при случайном уровне около 33%; это «не доказательство эффекта, но воспроизводимый сигнал на разных моделях».'
   type: review-statement
   polarity: positive
   scope_en: FAQ Q5 of the publication issue; accuracy figures come from the same 5 patients / 19 triplets
@@ -1429,10 +1453,10 @@
   - Модели независимы друг от друга.
   - Случайный уровень равен 33% для каждой модели.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1486,10 +1510,10 @@
   assumptions_ru:
   - Исследование искало такие модели.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1498,8 +1522,7 @@
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
 - id: f-issues-protocol-and-publication-publication-claims-significant-findings-ready
   claim_en: The publication issue states that the channel 19 results (37% fewer clots, 42% smaller area, one lysis case) and Gemini 57.9% (p=0.027) are 'statistically significant findings ready for publication'.
-  claim_ru: Задача о публикации заявляет, что результаты канала 19 (на 37% меньше сгустков, на 42% меньше площадь, один случай лизиса) и Gemini 57,9% (p=0,027) — «статистически значимые находки, готовые
-    к публикации».
+  claim_ru: Задача о публикации заявляет, что результаты канала 19 (на 37% меньше сгустков, на 42% меньше площадь, один случай лизиса) и Gemini 57,9% (p=0,027) — «статистически значимые находки, готовые к публикации».
   type: review-statement
   polarity: positive
   scope_en: Only the Gemini result carries a p-value; the master protocol itself says significance needs at least 30 patients; no test for the clot metrics is shown in these files
@@ -1544,10 +1567,10 @@
   assumptions_ru:
   - Процентные различия средних групп осмысленны без указания дисперсии.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1575,6 +1598,21 @@
     quote: ASRP.science
     quote_lang: en
     relation: supports
+  - source: issue-8-publication
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:35
+    quote: External Peer Review / Внешнее Рецензирование
+    quote_lang: en
+    relation: supports
+  - source: issue-8-publication
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:35
+    quote: (April 14 - May 13, 2026)
+    quote_lang: en
+    relation: supports
+  - source: issue-8-publication
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:389
+    quote: In Production / В Производстве
+    quote_lang: en
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1594,10 +1632,10 @@
   assumptions_ru:
   - Рецензенты независимы от ASRP.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'

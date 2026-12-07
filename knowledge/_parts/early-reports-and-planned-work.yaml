@@ -1,6 +1,6 @@
 - id: f-early-reports-and-planned-work-channel-meaning-definition
-  claim_en: The study defines emitter channel 19 as "acceleration of biological time" and channel 21 as "deceleration of biological time"; the whole experiment design rests on this premise, and no source in this part measures biological time directly.
-  claim_ru: Исследование определяет канал 19 излучателя как «ускорение биологического времени», а канал 21 как «замедление биологического времени»; весь дизайн эксперимента опирается на эту посылку, и ни один источник этой части не измеряет биологическое время напрямую.
+  claim_en: The study defines emitter channel 19 as "acceleration of biological time" and channel 21 as "deceleration of biological time".
+  claim_ru: Исследование определяет канал 19 излучателя как «ускорение биологического времени», а канал 21 как «замедление биологического времени».
   type: definition
   polarity: 'null'
   scope_en: Study premise, plasma of 7 donors, 40 labelled single-channel photos
@@ -10,11 +10,11 @@
   design: theoretical
   evidence:
   - source: report-2026-02-25-ai-analysis
-    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:25
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:24
     quote: '| Channel 19 | `19.X.X` | Acceleration of biological time |'
     relation: supports
   - source: report-2026-02-25-ai-analysis
-    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:26
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:25
     quote: '| Channel 21 | `21.X.X` | Deceleration of biological time |'
     relation: supports
   independence:
@@ -42,10 +42,10 @@
   - Гиперболический излучатель меняет темп биологических процессов в плазме крови in vitro.
   - Каналы 19 и 21 действуют в противоположных направлениях на одной шкале времени.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -92,10 +92,10 @@
   assumptions_ru:
   - Вид на фото отражает стадию свёртывания на одной оси времени.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -129,6 +129,14 @@
     locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:36
     quote: '- **34** multi-channel comparison shots (2–6 tubes per photo, 75 tubes total)'
     relation: qualifies
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:33
+    quote: '- **Patients:** 7'
+    relation: supports
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:34
+    quote: '- **Total photos:** 101'
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -140,10 +148,10 @@
     n: 40
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
     notes: 02-25 report calls all 61 excluded photos multi-channel; 02-26 report splits them into 15 inferred, 34 multi-channel, 12 unclassified
@@ -185,10 +193,10 @@
     n: 40
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -222,6 +230,10 @@
     locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:228
     quote: '| **CV segment analysis** (SAM-2 + HSV) | 95%+ false positive rate | Glass tube walls detected as plasma; IoU = 48% |'
     relation: undermines
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:76
+    quote: '| Total clot area | 0.90% | 0.52% | 0.58% |'
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -247,10 +259,10 @@
   - Детектор считает сгустки фибрина, а не артефакты стекла или мениска.
   - Фото разных групп сопоставимы по геометрии.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -301,10 +313,10 @@
   assumptions_ru:
   - Тёмные области в маске плазмы — это сгустки фибрина.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -359,10 +371,10 @@
   - Число сгустков отражает продвижение стадии, а не количество образованных сгустков.
   - Детектор применим к пробиркам с плазмой.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -413,10 +425,10 @@
   assumptions_ru:
   - Баллы меток SigLIP2 сопоставимы между фото с разными ракурсами.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -467,10 +479,10 @@
   assumptions_ru:
   - Более высокий балл «нет фибрина» означает меньше фибрина в пробирке.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -489,7 +501,7 @@
   design: case-series
   evidence:
   - source: report-2026-02-25-ai-analysis
-    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:109
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:110
     quote: '| GLCM contrast | 4.12 | **5.26** | 4.16 | **+27.6%** | +1.0% |'
     relation: supports
   - source: report-2026-02-25-ai-analysis
@@ -517,10 +529,10 @@
   assumptions_ru:
   - Контраст GLCM отражает фрагментацию сгустков в данной постановке.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -567,10 +579,10 @@
   assumptions_ru:
   - Края в кадре создаёт фибрин, а не стекло или этикетки.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -617,10 +629,10 @@
   assumptions_ru:
   - Фото — независимые наблюдения.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -643,7 +655,7 @@
     quote: '**within each patient** angles are consistent across all three channels (control, ch19, ch21 photographed in the same session), so **relative comparisons between channels are valid**'
     relation: supports
   - source: report-2026-02-26-llm-vision
-    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:245
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:247
     quote: '6. **Photography variation**: No standardized camera distance, angle, or lighting intensity. Some photos are macro close-ups, others show full tubes.'
     relation: qualifies
   independence:
@@ -667,10 +679,10 @@
   assumptions_ru:
   - Фото одной сессии имеют одинаковые ракурс, расстояние и освещение.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -707,10 +719,10 @@
     n: 2
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -743,10 +755,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -754,8 +766,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
 - id: f-early-reports-and-planned-work-recommend-timelapse-shots-every-10-min
-  claim_en: In February 2026 the study listed time-lapse photography with a shot every 10 minutes as a recommended addition for the next experiment, which means no time-lapse series existed at that date.
-  claim_ru: В феврале 2026 исследование указало покадровую съёмку с кадром каждые 10 минут как рекомендуемое дополнение к следующему эксперименту, то есть на ту дату покадровой серии не существовало.
+  claim_en: In February 2026 the study listed time-lapse photography with a shot every 10 minutes as a recommended addition for the next experiment.
+  claim_ru: В феврале 2026 исследование указало покадровую съёмку с кадром каждые 10 минут как рекомендуемое дополнение к следующему эксперименту.
   type: observation
   polarity: 'null'
   scope_en: Recommendation list of the 2026-02-25 report
@@ -783,10 +795,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -832,10 +844,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -890,10 +902,10 @@
   - Метка LLM «сгусток виден» — валидная мера свёртывания.
   - Ракурс не влияет на видимость сгустка.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -948,10 +960,10 @@
   - Вывод канала по времени EXIF верен.
   - Видимость сгустка на фото не зависит от ракурса.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -998,10 +1010,10 @@
   assumptions_ru:
   - Фотограф снимал по одной пробирке и не перемежал пробирки.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1063,10 +1075,10 @@
   - Метка LLM «лизис» описывает реальный фибринолиз, а не высыхание.
   - Одно фото представляет состояние образца.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1121,10 +1133,10 @@
   - Бесклеточная плазма в контрольном состоянии показывает фибринолиз в наблюдаемом окне с меньшей скоростью.
   - Излучатель способен сдвигать биологическое время.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1132,8 +1144,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
 - id: f-early-reports-and-planned-work-patient02-ch19-lifecycle-composite
-  claim_en: The study states that patient 02 channel 19 shows the complete coagulation lifecycle (none, early fibrin, full coagulation, lysis) across photos IMG_3265 to IMG_3288, although the photos come from different samples or timepoints and no other channel progresses beyond full coagulation.
-  claim_ru: Исследование утверждает, что канал 19 пациента 02 показывает полный жизненный цикл свёртывания (нет, ранний фибрин, полная коагуляция, лизис) на фото IMG_3265–IMG_3288, хотя фото относятся к разным образцам или моментам, а другие каналы не заходят дальше полной коагуляции.
+  claim_en: The study states that patient 02 channel 19 shows the complete coagulation lifecycle (none, early fibrin, full coagulation, lysis) across photos IMG_3265 to IMG_3288, although it marks IMG_3288 as a different sample or timepoint, and that no other channel progresses beyond full coagulation.
+  claim_ru: Исследование утверждает, что канал 19 пациента 02 показывает полный жизненный цикл свёртывания (нет, ранний фибрин, полная коагуляция, лизис) на фото IMG_3265–IMG_3288, хотя само помечает IMG_3288 как другой образец или момент времени, и что другие каналы не заходят дальше полной коагуляции.
   type: observation
   polarity: positive
   scope_en: Patient 02, channel 19, 6 photos, one LLM rater
@@ -1175,10 +1187,10 @@
   assumptions_ru:
   - Фото разных пробирок одного канала представляют последовательные состояния одного процесса.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1208,6 +1220,18 @@
     locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:212
     quote: '| 05 | **full_coag** | none | **full_coag** | Poured samples; ch21 dense dome |'
     relation: qualifies
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:103
+    quote: '| Stage: none | 7 | 4 | 6 |'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:104
+    quote: '| Stage: early_fibrin | 2 | 4 | 7 |'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:106
+    quote: '| Stage: full_coagulation | 3 | 3 | 3 |'
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1225,10 +1249,10 @@
   - Канал 19 пациента 05 тоже full_coag (вылитый), поэтому плотные сгустки после выливания не специфичны для канала 21.
   - «Вылитые» образцы отличаются по подготовке от образцов в пробирках.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1275,10 +1299,10 @@
   assumptions_ru:
   - Существует порог концентрации фибрина, и время съёмки одинаково для каналов.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1286,8 +1310,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
 - id: f-early-reports-and-planned-work-patient02-petri-series-21h
-  claim_en: A patient 02 Petri dish series with all three channels shows visible coagulation progression over 21 hours (poured, +6 h, +16 h, +21 h) under identical ambient conditions, from small clot cores to dried reticulated fibrin.
-  claim_ru: Серия пациента 02 в чашке Петри со всеми тремя каналами показывает видимое продвижение свёртывания за 21 час (сразу, +6 ч, +16 ч, +21 ч) при одинаковых условиях среды, от малых ядер сгустков до высохших сетчатых структур фибрина.
+  claim_en: The report states that a patient 02 Petri dish series with all three channels side by side shows visible coagulation progression over 21 hours under identical ambient conditions, from small clot cores right after pouring to reticulated fibrin at +21 h.
+  claim_ru: 'Отчёт утверждает, что серия пациента 02 в чашке Петри с тремя каналами рядом показывает видимое продвижение свёртывания за 21 час при одинаковых условиях среды: от малых ядер сгустков сразу после заливки до сетчатого фибрина через 21 ч.'
   type: observation
   polarity: 'null'
   scope_en: One donor, 4 photos, Petri dish, three channels together
@@ -1304,6 +1328,14 @@
     locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:196
     quote: This series demonstrates visible coagulation progression over 21 hours under identical ambient conditions.
     relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:191
+    quote: Small clot cores with thin plasma films
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:194
+    quote: reticulated fibrin with scale-like nodules
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1315,10 +1347,10 @@
     n: 1
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1371,10 +1403,10 @@
   assumptions_ru:
   - Фото одной пробирки считаются независимыми доказательствами.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1425,10 +1457,10 @@
   assumptions_ru:
   - «Различимость» оценивает та же неслепая LLM.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1475,10 +1507,10 @@
   assumptions_ru:
   - Метки и подсказки нулевого обучения в прогоне были пригодны для фото плазмы.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1525,10 +1557,10 @@
   alternatives_ru:
   - Классификатор без дообучения не читает стадии (см. отдельное наблюдение), поэтому нулевой результат ничего не говорит о поле.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1569,10 +1601,10 @@
     n: 26
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1613,10 +1645,10 @@
   alternatives_ru:
   - Полная коагуляция — по 3 фото в каждой группе (15 %, 17 %, 17 %); доля 22 % возникает из-за одного добавленного фото с лизисом.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1673,10 +1705,10 @@
   assumptions_ru:
   - Согласие с ожидаемым порядком — мера правильной классификации.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1713,10 +1745,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1753,10 +1785,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1789,10 +1821,10 @@
     n: 55
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1847,10 +1879,10 @@
   assumptions_ru:
   - Уровень ложных срабатываний 95 % и IoU = 48 % получены на фото; цифры заявлены, таблицы оценки в этом файле нет.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1858,8 +1890,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
 - id: f-early-reports-and-planned-work-issue5-pt-aptt-platelets-marked-complete
-  claim_en: Issue 5 marks the PT, APTT and platelet count analyses as "Complete", while its data locations for raw and processed biochemical data, scripts and results are all marked "(planned)"; no biochemical data exist in the repository text read here.
-  claim_ru: Задача 5 отмечает анализы ПВ, АЧТВ и подсчёта тромбоцитов как «Завершено», но места данных (сырые и обработанные биохимические данные, скрипты, результаты) помечены «(planned)»; в прочитанном тексте репозитория биохимических данных нет.
+  claim_en: Issue 5 marks the PT, APTT and platelet count analyses as "Complete", while its data locations for raw and processed biochemical data, scripts and results are all marked "(planned)"; the issue gives no raw biochemical measurements.
+  claim_ru: Задача 5 отмечает анализы ПВ, АЧТВ и подсчёта тромбоцитов как «Завершено», но места данных (сырые и обработанные биохимические данные, скрипты, результаты) помечены «(planned)»; сырых биохимических измерений в задаче не приведено.
   type: observation
   polarity: 'null'
   scope_en: Issue 5 of 2026-03-26; no values in the file
@@ -1901,10 +1933,10 @@
   falsifiable_by_en: Raw PT, APTT and platelet values per donor and sample are published in the repository.
   falsifiable_by_ru: Сырые значения ПВ, АЧТВ и тромбоцитов по донорам и образцам опубликованы в репозитории.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1943,10 +1975,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2009,10 +2041,10 @@
   - Фибриноген измерен в тех же пробирках, что и снимались.
   - Площадь сгустка — валидная мера размера сгустка.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2070,10 +2102,10 @@
   - D-димер измерен в тех же пробирках плазмы, что и снимались.
   - Более высокий D-димер в одном канале показывает фибринолиз в этом канале.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2107,10 +2139,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2144,10 +2176,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2181,10 +2213,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2218,10 +2250,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2229,8 +2261,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
 - id: f-early-reports-and-planned-work-issue6-timelapse-spec-19-triplets
-  claim_en: Issue 6 states that a time-lapse system with one frame per 5 minutes for 24 to 48 hours per sample recorded 19 triplets from 5 patients (about 500 to 1000 frames per sample); the raw time-lapse frames location is marked "(planned)" and the 2026-02 report recommended starting time-lapse with 10-minute shots.
-  claim_ru: Задача 6 утверждает, что система покадровой съёмки с кадром раз в 5 минут в течение 24–48 часов на образец записала 19 триплетов от 5 пациентов (около 500–1000 кадров на образец); место сырых покадровых кадров помечено «(planned)», а отчёт от 02-2026 рекомендовал только начать покадровую съёмку с кадром раз в 10 минут.
+  claim_en: Issue 6 states that a time-lapse system with one frame per 5 minutes for 24 to 48 hours per sample lists 19 triplets from 5 patients (about 500 to 1000 frames per sample); the raw time-lapse frames location is marked "(planned)" and the 2026-02 report recommended starting time-lapse with 10-minute shots.
+  claim_ru: Задача 6 утверждает, что система покадровой съёмки с кадром раз в 5 минут в течение 24–48 часов на образец указывает 19 триплетов от 5 пациентов (около 500–1000 кадров на образец); место сырых покадровых кадров помечено «(planned)», а отчёт от 02-2026 рекомендовал только начать покадровую съёмку с кадром раз в 10 минут.
   type: observation
   polarity: 'null'
   scope_en: 19 triplets, 5 patients; no frames in the repository text read here
@@ -2276,10 +2308,10 @@
   falsifiable_by_en: The time-lapse frames of the 19 triplets are published (about 500 to 1000 frames per sample) and match the stated rate and duration.
   falsifiable_by_ru: Кадры покадровой съёмки 19 триплетов опубликованы (около 500–1000 кадров на образец) и соответствуют заявленной частоте и длительности.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2342,10 +2374,10 @@
   - Покадровые кадры существуют и анализировались для этого утверждения.
   - Время до свёртывания равно виду стадии на фото.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2399,10 +2431,10 @@
   assumptions_ru:
   - Покадровые данные существуют и проанализированы.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2410,8 +2442,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
 - id: f-early-reports-and-planned-work-issue6-photo-counts-101
-  claim_en: Issue 6 gives the photo gallery counts as 101 photographs for 7 patients, split into 40 labelled single-channel, 15 EXIF-inferred, 34 multi-channel and 12 unclassified photos.
-  claim_ru: 'Задача 6 приводит число фото галереи — 101 фотография для 7 пациентов: 40 маркированных одноканальных, 15 выведенных по EXIF, 34 многоканальных и 12 неклассифицированных.'
+  claim_en: Issue 6 gives the photo gallery as 101 photographs for 7 patients; the LLM vision report splits them into 40 labelled single-channel, 15 EXIF-inferred, 34 multi-channel and 12 unclassified photos.
+  claim_ru: Задача 6 приводит галерею из 101 фотографии для 7 пациентов; отчёт LLM-зрения делит их на 40 маркированных одноканальных, 15 выведенных по EXIF, 34 многоканальных и 12 неклассифицированных.
   type: observation
   polarity: 'null'
   scope_en: 7 patients, 101 photos
@@ -2433,6 +2465,14 @@
     locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:37
     quote: '- **12** truly unclassified (no protocol label available)'
     relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:34
+    quote: '- **40** labeled single-channel (13 control, 14 ch19, 13 ch21)'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:36
+    quote: '- **34** multi-channel comparison shots'
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -2444,10 +2484,10 @@
     n: 101
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'

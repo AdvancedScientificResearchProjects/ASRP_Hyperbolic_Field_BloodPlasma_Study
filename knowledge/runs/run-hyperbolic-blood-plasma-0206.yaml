@@ -1,0 +1,26 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-blood-plasma-0206
+date: '2026-12-07'
+corner: hyperbolic-blood-plasma
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic/1.0
+inputs:
+- path: archive/README_2026-11-19_pre-showcase.md
+  sha256: c60b19904d7917a4deb05eed620a40fc27244022bfeebf7ee7ba9a7b988dc7fa
+- path: guide/EVIDENCE.md
+  sha256: 20be62f691350016493b43ebeb33cd53bd40ee7bdc2cef4c6155b027f0a87dde
+- path: guide/ECOSYSTEM.md
+  sha256: 8dc0af225c9886125c0e97f42faca677cb9d6a7dda521eff87c7d0ad08c70972
+- path: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_2_UPDATED.md
+  sha256: 00346a63d35d6a951ffe948e33cc6276a176c2965b79a06f5cf2ee5bbfaea251
+- path: knowledge/sources.yaml
+  sha256: f6f142d17cc1bd1a0eab3795557814fe99883db09eae35e12b9e8814f793997f
+outputs:
+- path: knowledge/_parts/claimed-vs-shown-and-ecosystem.yaml
+  sha256: 5c967426e2d7cd798ca02eea1fb01b7467daf8ab53c7109ed7e140a8f71759be
+counts:
+  sources: 0
+  findings: 50
+notes: 'Verification of part claimed-vs-shown-and-ecosystem. Mechanical 50/50 pass. Semantic 50/50 pass after wording edits: audit/guide-derived statements re-phrased as "The study''s audit/ecosystem guide states ..."; unsupported scope (CV detector provenance), unquoted clauses (README update date, frame count, report table) removed; findings 5 and 6 CV-detector evidence relation changed to qualifies. No stored source texts, so record_status stays stated; evidence_level unchanged (E0/E1).'

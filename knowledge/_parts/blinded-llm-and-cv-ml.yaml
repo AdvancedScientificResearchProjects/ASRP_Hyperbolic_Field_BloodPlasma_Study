@@ -17,6 +17,10 @@
     locator: guide/METHODS.md:36
     quote: Earlier report versions (1.0-3.0) were computed on images wrongly downscaled to 512×512 pixels; Mistral stayed at that size.
     relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:9
+    quote: Original photos are 3024×4032 (12 MP). All experiments re-run at full resolution. Mistral data remains at 512px (free-tier rate limit).
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -33,10 +37,10 @@
   assumptions_ru:
   - Автор отчёта верно определил причину прежних результатов.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -78,10 +82,10 @@
   assumptions_ru:
   - Отчёт верно указывает разрешение Mistral.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -93,8 +97,8 @@
   claim_ru: 'Перезапуск в полном разрешении заметно изменил результаты: доля ch19 выросла у Gemini (47,4% до 57,9%) и Perplexity (14,3% до 35,7%) и снизилась у GPT-5 в сравнительном режиме (31,6% до 26,3%) и Groq в multi-tube (50,0% до 38,1%).'
   type: observation
   polarity: positive
-  scope_en: Blinded runs, 19 comparative sets and 22 multi-tube sets, one run per cell at 512 px
-  scope_ru: Слепые прогоны, 19 сравнительных и 22 multi-tube наборов, по одному прогону на ячейку при 512 px
+  scope_en: Blinded runs, 19 comparative sets and 22 multi-tube sets; 512 px (v1.0-3.0) vs full resolution (v4.0+)
+  scope_ru: Слепые прогоны, 19 сравнительных и 22 multi-tube наборов; 512 px (v1.0-3.0) против полного разрешения (v4.0+)
   record_status: stated
   evidence_level: E1
   design: observational
@@ -111,6 +115,10 @@
     locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:251
     quote: '| MT blinded | Groq | 50.0% | 38.1% | −11.9 pp |'
     relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:249
+    quote: '| Comp. blinded | GPT-5 | 31.6% | 26.3% | −5.3 pp |'
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -119,20 +127,20 @@
   falsifiable_by_en: Repeated runs at each resolution (>=3 per cell) showing run-to-run spread as large as the reported deltas would refute a resolution effect.
   falsifiable_by_ru: Повторные прогоны при каждом разрешении (>=3 на ячейку) с разбросом, сопоставимым с дельтами, опровергли бы эффект разрешения.
   alternatives_en:
-  - 'Stochastic LLM variation: the 512 px and full-res cells are single runs, and the report itself shows 3-run spread of 5-20 pp for the same provider (e.g. Perplexity 22.2-41.7%).'
+  - 'Stochastic LLM variation: the 512 px cells may be single runs, and the report itself shows 3-run spread of 5-20 pp for the same provider (e.g. Perplexity 22.2-41.7%).'
   - Provider model versions changed between runs.
   alternatives_ru:
-  - 'Стохастичность LLM: ячейки по 512 px и полному разрешению - одиночные прогоны, а разброс трёх прогонов одного провайдера 5-20 п.п. (Perplexity 22,2-41,7%).'
+  - 'Стохастичность LLM: ячейки при 512 px могут быть одиночными прогонами, а разброс трёх прогонов одного провайдера в самом отчёте 5-20 п.п. (Perplexity 22,2-41,7%).'
   - Версии моделей провайдеров менялись между прогонами.
   assumptions_en:
   - The 512 px and full-res runs used identical prompts, sets and model versions.
   assumptions_ru:
   - Прогоны 512 px и полного разрешения использовали одинаковые промпты, наборы и версии моделей.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -142,7 +150,7 @@
 - id: f-blinded-llm-and-cv-ml-resolution-critical-variable
   claim_en: 'The report concludes that image resolution is a critical variable: full resolution helps models sensitive to fine fibrin structure (Gemini, Perplexity) but adds noise for others (Groq multi-tube).'
   claim_ru: 'Отчёт заключает, что разрешение изображения - критическая переменная: полное разрешение помогает моделям, чувствительным к тонкой структуре фибрина (Gemini, Perplexity), но добавляет шум для других (Groq multi-tube).'
-  type: mechanism
+  type: review-statement
   polarity: positive
   scope_en: Mechanistic reading of the 512 px vs full-res table
   scope_ru: Механистическое прочтение таблицы 512 px и полного разрешения
@@ -174,10 +182,10 @@
   assumptions_ru:
   - Детали фибрина есть на фото и именно их используют провайдеры.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -219,10 +227,10 @@
   assumptions_ru:
   - Руководство верно читает BLIND_MAP.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -266,10 +274,10 @@
   assumptions_ru:
   - Смешение возможно по построению, но его наличие не показано.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -322,10 +330,10 @@
   - 19 наборов считаются независимыми (они от 5 доноров).
   - Разобранный вердикт верно сопоставлен каналам.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -355,6 +363,10 @@
     locator: guide/METHODS.md:95
     quote: No script computes the p-values quoted in the reports; they appear only in report text.
     relation: qualifies
+  - source: guide-results
+    locator: guide/RESULTS.md:93
+    quote: It is one test among many, uncorrected for multiple testing.
+    relation: qualifies
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -378,10 +390,10 @@
   assumptions_ru:
   - 19 наборов - независимые испытания Бернулли с вероятностью 1/3.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -430,10 +442,10 @@
   assumptions_ru:
   - Разобранные вердикты репрезентативны для всех вердиктов.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -480,10 +492,10 @@
   assumptions_ru:
   - Три прогона сведены в общий пул, хотя наборы повторяются.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -538,10 +550,10 @@
   assumptions_ru:
   - Три прогона - повторные измерения одного и того же поведения.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -584,10 +596,10 @@
   assumptions_ru:
   - Разбор вердиктов корректен.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -633,10 +645,10 @@
   assumptions_ru:
   - Каждый прогон использует те же 19 наборов.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -674,10 +686,10 @@
   assumptions_ru:
   - Цифра 74% относится ко всем прогонам Perplexity.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -720,10 +732,10 @@
   assumptions_ru:
   - Нейтральные подписи ("B / A / C") полностью ослепляют модель.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -753,6 +765,10 @@
     locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:134
     quote: '| **Perplexity** | 4/16 | 1/16 | 2/16 | **25.0%** |'
     relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:136
+    quote: ⁰ 512px data. Gemini excluded (only 3/22 due to quota).
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -769,10 +785,10 @@
   assumptions_ru:
   - Ничьи и пустые вердикты в опубликованных долях исключены.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -810,10 +826,10 @@
   assumptions_ru:
   - Режимы сопоставимы по сложности, кроме числа изображений.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -861,10 +877,10 @@
   assumptions_ru:
   - Провайдеры 2-го уровня не справляются из-за ограничений модели, а не из-за отсутствия сигнала.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -910,10 +926,10 @@
   - Метка стадии модели отражает коагуляцию, а не артефакты изображения.
   - Эталонной оценки человека нет (ограничение, указанное в отчёте).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -957,10 +973,10 @@
   assumptions_ru:
   - Ничьи и пустые вердикты не несут информации о канале.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1017,10 +1033,10 @@
   - 15 вердиктов на провайдера считаются независимыми.
   - Соответствие букв и каналов применено верно.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1066,10 +1082,10 @@
   assumptions_ru:
   - Сравнительный и batch-режимы измеряют один и тот же конструкт.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1111,10 +1127,10 @@
   assumptions_ru:
   - Цитированные фразы репрезентативны.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1162,10 +1178,10 @@
   assumptions_ru:
   - Между слепыми и неслепыми прогонами различается только текст промпта.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1213,10 +1229,10 @@
   assumptions_ru:
   - Число неслепых прогонов и доля разбора сопоставимы со слепыми (в отчёте не указано).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1256,10 +1272,10 @@
   assumptions_ru:
   - Модель рассуждает о тексте метки именно так.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1305,10 +1321,10 @@
   assumptions_ru:
   - Выводы о прайминге обобщаются за пределы этого набора данных и этих моделей.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1338,6 +1354,10 @@
     locator: guide/RESULTS.md:95
     quote: '"Reproducible signal across models" holds only if these runs are left out.'
     relation: qualifies
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:312
+    quote: '| Gemini comparative blinded (full-res) | **57.9%** |'
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1356,10 +1376,10 @@
   assumptions_ru:
   - '"Устойчивость к слепоте" определена независимо от исхода.'
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1369,7 +1389,7 @@
 - id: f-blinded-llm-and-cv-ml-ordering-ch19-ch21-control
   claim_en: The report concludes the coagulation ordering is CH19 > CH21 > Control, confirmed by blinded analysis across providers; but its own Gemini row has control (26.3%) above ch21 (15.8%), so the ordering rests on Mistral and the Mistral stage ratings only.
   claim_ru: Отчёт заключает, что порядок коагуляции CH19 > CH21 > Control подтверждён слепым анализом у разных провайдеров; но в его же строке Gemini контроль (26,3%) выше ch21 (15,8%), так что порядок опирается лишь на Mistral и оценки стадий Mistral.
-  type: causal
+  type: review-statement
   polarity: positive
   scope_en: Tier 1 blinded providers (Gemini, Mistral at 512 px)
   scope_ru: Слепые провайдеры 1-го уровня (Gemini, Mistral при 512 px)
@@ -1415,10 +1435,10 @@
   - Вердикты LLM о коагуляции измеряют реальную коагуляцию.
   - Каналы сопоставимы по обращению, времени и освещению.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1444,6 +1464,10 @@
     locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:351
     quote: '| **Claude single-photo** (Feb 2026) | 78% clot rate (unblinded) | ~100 | Full |'
     relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:21
+    quote: '**Not blinded** — the model knew which sample was control/ch19/ch21, potentially introducing confirmation bias'
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1460,10 +1484,10 @@
   assumptions_ru:
   - Описание прежнего анализа точно.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1505,10 +1529,10 @@
   assumptions_ru:
   - Список ограничений полон и актуален.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1550,10 +1574,10 @@
   assumptions_ru:
   - Доноры - значимые независимые единицы.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1599,10 +1623,10 @@
   assumptions_ru:
   - Результат 57,9% получен на варианте flash-lite, как сказано в таблице отчёта.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1644,10 +1668,10 @@
   assumptions_ru:
   - Руководство верно считает слепые прогоны (tools/facts.py).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1661,7 +1685,7 @@
   polarity: positive
   scope_en: Previous README conclusion
   scope_ru: Вывод прежнего README
-  record_status: open
+  record_status: stated
   evidence_level: E1
   design: observational
   evidence:
@@ -1689,10 +1713,10 @@
   assumptions_ru:
   - Набор моделей для "46-58%" выбран независимо от исхода.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1718,6 +1742,14 @@
     locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:31
     quote: 34 additional multi-tube photos (multiple channels visible) excluded from analysis.
     relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:4
+    quote: '**Dataset**: 101 photographs, 7 donors (67 single-channel, 34 multi-tube)'
+    relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:33
+    quote: Channel assignment derived from `samples_shown` field in [`processed/en/all_patients.json`](../../processed/en/all_patients.json).
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1734,10 +1766,10 @@
   assumptions_ru:
   - Метки samples_shown верны.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1790,10 +1822,10 @@
   - Отложенные наборы независимы от обучающих фото.
   - Зонд предсказывает канал, что трактуется как оценка коагуляции.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1850,10 +1882,10 @@
   assumptions_ru:
   - 19 наборов - независимые испытания Бернулли с вероятностью 1/3.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1905,10 +1937,10 @@
   assumptions_ru:
   - Оценка по вероятностям меток аппроксимирует коагуляцию.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1946,10 +1978,10 @@
   assumptions_ru:
   - Кроме указанных чисел, допущений нет.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1979,6 +2011,10 @@
     locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:216
     quote: All models score 0% ch19 for P05 (3 sets).
     relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:216
+    quote: This patient may have weaker visual differences between channels, or the photos may have confounding factors (lighting, timing).
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1997,10 +2033,10 @@
   assumptions_ru:
   - Пофотографическая таблица по пациентам рассчитана верно.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2042,10 +2078,10 @@
   assumptions_ru:
   - Список "аргументов против" в отчёте не исчерпывающий.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2104,10 +2140,10 @@
   - Кропы корректно содержат область плазмы.
   - 5-fold CV не разделяет доноров.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2133,6 +2169,10 @@
     locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:290
     quote: '**Plasma in isolation looks identical.** The subtle differences between channels disappear when only the liquid region is visible.'
     relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:291
+    quote: '**Domain mismatch.** Multi-chain pipelines work for clinical imaging (CT/MRI) where pathology is visually distinct.'
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -2153,10 +2193,10 @@
   - Сигнал DINOv2 на полном фото реален.
   - Отчётом не проверено (абляции нет).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2198,10 +2238,10 @@
   assumptions_ru:
   - Вывод о выходе за распределение основан на домене обучения модели (КТ, МРТ, рентген, патология).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2227,6 +2267,14 @@
     locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:300
     quote: 'Single GPU constraint**: All models run on RTX 3060 Laptop (6 GB VRAM)'
     relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:299
+    quote: Alternative label formulations were not systematically tested.
+    relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:300
+    quote: limiting model sizes testable (e.g., SigLIP2-SO400M-896 excluded)
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -2243,10 +2291,10 @@
   assumptions_ru:
   - Список ограничений полон.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2290,10 +2338,10 @@
   - Фиксированный порядок букв не завышает оценки LLM.
   - Доли сопоставимы между CV- и LLM-методами.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2331,10 +2379,10 @@
   assumptions_ru:
   - Оба метода измеряют коагуляцию.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2372,10 +2420,10 @@
   assumptions_ru:
   - Фолды 5-fold сгруппированы по набору или донору.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2424,10 +2472,10 @@
   assumptions_ru:
   - Используются те же 19 наборов и то же правило победы.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2469,10 +2517,10 @@
   assumptions_ru:
   - HSV 100% означает, что маска получена, а не что она верна.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'

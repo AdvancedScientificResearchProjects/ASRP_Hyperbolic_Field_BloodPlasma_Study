@@ -1,6 +1,6 @@
 - id: f-claimed-vs-shown-and-ecosystem-readme-p-0027-significant
-  claim_en: The archived README (last updated 26 March 2026) lists "p = 0.027 (Gemini)" as its statistical significance and labels it "Significant".
-  claim_ru: В архивном README (обновлён 26 марта 2026) указано "p = 0.027 (Gemini)" как статистическая значимость с пометкой "Значимо".
+  claim_en: The archived README lists "p = 0.027 (Gemini)" as its statistical significance and labels it "Significant".
+  claim_ru: В архивном README указано "p = 0.027 (Gemini)" как статистическая значимость с пометкой "Значимо".
   type: review-statement
   polarity: positive
   scope_en: Archived README key-metrics table; one Gemini run on 19 triplets
@@ -38,10 +38,10 @@
   assumptions_ru:
   - Один прогон одной модели принимается за независимый тест; тест односторонний, без поправок; уровень случайности 1/3.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -84,10 +84,10 @@
   assumptions_ru:
   - '"Верно" означает выбор канала 19 как наиболее свёрнутого; уровень случайности 1/3.'
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -130,10 +130,10 @@
   assumptions_en: &id002 []
   assumptions_ru: *id002
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -176,10 +176,10 @@
   assumptions_en: &id004 []
   assumptions_ru: *id004
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -226,10 +226,10 @@
   assumptions_ru:
   - Уровень случайности 33 % для каждой модели и режима; перечисленные прогоны сопоставимы.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -241,8 +241,8 @@
   claim_ru: Архивный README сообщает среднее число сгустков 8,92 в контроле и 5,64 в канале 19 ("-37 %"), 8,69 в канале 21 ("-3 %").
   type: observation
   polarity: positive
-  scope_en: Comparative results table; counts come from the study's CV clot detector
-  scope_ru: Таблица сравнительных результатов; счёт получен детектором сгустков CV исследования
+  scope_en: Comparative results table; no test or n given in the table
+  scope_ru: Таблица сравнительных результатов; в таблице нет теста и n
   record_status: stated
   evidence_level: E0
   design: n/a
@@ -254,7 +254,7 @@
   - source: guide-evidence
     locator: guide/EVIDENCE.md:28
     quote: 'The repository rejects its own CV clot detector: over <!--n:cv_false_pos-->95<!--/n-->% false positives, glass artefacts detected'
-    relation: undermines
+    relation: qualifies
   - source: guide-evidence
     locator: guide/EVIDENCE.md:40
     quote: No test stands behind the -37% and -42% clot figures
@@ -282,10 +282,10 @@
   assumptions_ru:
   - Детектор измеряет сгустки, а не артефакты стекла; три группы сняты одинаково и взаимозаменяемы.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -297,8 +297,8 @@
   claim_ru: Архивный README сообщает суммарную площадь сгустков 0,90 % в контроле, 0,52 % в канале 19 ("-42 %") и 0,58 % в канале 21 ("-35 %").
   type: observation
   polarity: positive
-  scope_en: Comparative results table; CV segmentation, no inferential test
-  scope_ru: Таблица сравнительных результатов; CV-сегментация, без проверки значимости
+  scope_en: Comparative results table; no test or n given in the table
+  scope_ru: Таблица сравнительных результатов; в таблице нет теста и n
   record_status: stated
   evidence_level: E0
   design: n/a
@@ -332,10 +332,10 @@
   assumptions_ru:
   - Маски сегментации покрывают только сгустки.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -374,10 +374,10 @@
   assumptions_en: &id006 []
   assumptions_ru: *id006
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -424,10 +424,10 @@
   assumptions_ru:
   - Метка лизиса присвоена верно и вслепую.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -466,10 +466,10 @@
   assumptions_en: &id008 []
   assumptions_ru: *id008
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -508,10 +508,10 @@
   assumptions_en: &id010 []
   assumptions_ru: *id010
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -562,10 +562,10 @@
   - Число и площадь сгустков и лизис на фотографиях являются валидными прокси стадии свёртывания.
   - Канал 19 с меткой "ускорение времени" действует на плазму.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -612,10 +612,10 @@
   assumptions_ru:
   - Доля фото со сгустками - валидный прокси времени начала свёртывания; канал 21 с меткой "замедление времени" действует на плазму.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -662,10 +662,10 @@
   assumptions_en: &id012 []
   assumptions_ru: *id012
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -712,10 +712,10 @@
   assumptions_ru:
   - Заявка KZ 2025/1095.1 описывает излучатели, использованные в этом исследовании.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -762,10 +762,10 @@
   assumptions_en: &id014 []
   assumptions_ru: *id014
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -808,10 +808,10 @@
   assumptions_en: &id016 []
   assumptions_ru: *id016
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -862,10 +862,10 @@
   assumptions_ru:
   - Дата OSF - отметка времени регистрации, даты в журналах доноров - даты сессий.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -908,10 +908,10 @@
   assumptions_ru:
   - Даты в журналах доноров - реальные даты сессий.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -919,8 +919,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-readme-timelapse-5min-24-48h
-  claim_en: The archived README specifies imaging of 1 frame per 5 minutes for 24-48 hours per sample, about 500-1000 frames per sample.
-  claim_ru: Архивный README указывает съёмку 1 кадр в 5 минут в течение 24-48 часов на образец, около 500-1000 кадров на образец.
+  claim_en: The archived README specifies imaging of 1 frame per 5 minutes for 24-48 hours per sample.
+  claim_ru: Архивный README указывает съёмку 1 кадр в 5 минут в течение 24-48 часов на образец.
   type: method
   polarity: positive
   scope_en: Imaging specifications table
@@ -958,10 +958,10 @@
   assumptions_en: &id018 []
   assumptions_ru: *id018
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1000,10 +1000,10 @@
   assumptions_en: &id020 []
   assumptions_ru: *id020
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1046,10 +1046,10 @@
   assumptions_en: &id022 []
   assumptions_ru: *id022
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1100,10 +1100,10 @@
   assumptions_en: &id024 []
   assumptions_ru: *id024
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1142,10 +1142,10 @@
   assumptions_en: &id026 []
   assumptions_ru: *id026
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1188,10 +1188,10 @@
   assumptions_en: &id028 []
   assumptions_ru: *id028
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1238,10 +1238,10 @@
   assumptions_en: &id030 []
   assumptions_ru: *id030
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1249,8 +1249,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-readme-reports-5-complete-vs-4
-  claim_en: 'The archived README is internally inconsistent on report count: the navigation says "5 complete analysis reports, 1 in progress", the data-volume table says "4 complete + 1 in progress", and the report table lists five reports marked Complete and one In Production.'
-  claim_ru: 'Архивный README внутренне противоречив по числу отчётов: навигация говорит "5 завершённых отчётов, 1 в работе", таблица объёма данных - "4 завершённых + 1 в работе", таблица отчётов - пять с пометкой Complete и один In Production.'
+  claim_en: 'The archived README is internally inconsistent on report count: the navigation says "5 complete analysis reports, 1 in progress" and the data-volume table says "4 complete + 1 in progress"; the report table lists a sixth report as In Progress / In Production.'
+  claim_ru: 'Архивный README внутренне противоречив по числу отчётов: навигация говорит "5 завершённых отчётов, 1 в работе", таблица объёма данных - "4 завершённых + 1 в работе"; таблица отчётов указывает шестой отчёт как In Progress / In Production.'
   type: observation
   polarity: negative
   scope_en: Three places in the archived README
@@ -1288,10 +1288,10 @@
   assumptions_en: &id032 []
   assumptions_ru: *id032
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1338,10 +1338,10 @@
   assumptions_ru:
   - Аудит охватил весь репозиторий; предрегистрированные первичные исходы - времена свёртывания.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1388,10 +1388,10 @@
   assumptions_ru:
   - Файл сырых результатов Gemini - полный прогон.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1434,10 +1434,10 @@
   assumptions_ru:
   - Случайный уровень 1/3; вердикты независимы.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1445,8 +1445,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-audit-no-cv-model-significant
-  claim_en: No computer-vision model reaches p below 0.05 on the 19 triplets; zero-shot models sit at or below chance (26-37%).
-  claim_ru: Ни одна модель компьютерного зрения не достигает p ниже 0,05 на 19 триплетах; zero-shot модели на уровне случайности или ниже (26-37 %).
+  claim_en: The study's audit states that no computer-vision model reaches p below 0.05 on the 19 triplets and that zero-shot models sit at or below chance (26-37%).
+  claim_ru: Аудит исследования сообщает, что ни одна модель компьютерного зрения не достигает p ниже 0,05 на 19 триплетах, а zero-shot модели на уровне случайности или ниже (26-37 %).
   type: null-result
   polarity: negative
   scope_en: CV/ML report of 2026-03-14, 19 triplets
@@ -1476,10 +1476,10 @@
   assumptions_en: &id034 []
   assumptions_ru: *id034
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1487,8 +1487,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-audit-dino-signal-is-tube-context
-  claim_en: Cropping to the plasma removes the DINOv2 signal (47.8% on the full photo, 34.3% on the SAM-2 crop), so the signal is tube context.
-  claim_ru: Обрезка до плазмы убирает сигнал DINOv2 (47,8 % на полном фото, 34,3 % на кропе SAM-2), поэтому сигнал - контекст пробирки.
+  claim_en: The study's audit states that cropping to the plasma removes the DINOv2 signal (47.8% on the full photo, 34.3% on the SAM-2 crop) and concludes that the signal is tube context.
+  claim_ru: Аудит исследования сообщает, что обрезка до плазмы убирает сигнал DINOv2 (47,8 % на полном фото, 34,3 % на кропе SAM-2), и делает вывод, что сигнал - контекст пробирки.
   type: observation
   polarity: negative
   scope_en: DINOv2 probe on full photo versus SAM-2 plasma crop, 19 triplets
@@ -1522,10 +1522,10 @@
   assumptions_ru:
   - 47,8 % и 34,3 % сравниваются со случайным уровнем 33 % на одном и том же разбиении; один пробник на условие.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1533,8 +1533,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-audit-perplexity-prompt-priming
-  claim_en: On identical photos Perplexity gave 0% channel 19 when unblinded and 53% when blinded, so prompt priming is real.
-  claim_ru: На одинаковых фотографиях Perplexity давал 0 % канала 19 в неслепом режиме и 53 % в слепом, поэтому влияние подсказки в промпте реально.
+  claim_en: The study's audit states that on identical photos Perplexity gave 0% channel 19 when unblinded and 53% when blinded, and concludes that prompt priming is real.
+  claim_ru: Аудит исследования сообщает, что на одинаковых фотографиях Perplexity давал 0 % канала 19 в неслепом режиме и 53 % в слепом, и делает вывод, что влияние подсказки в промпте реально.
   type: observation
   polarity: positive
   scope_en: Perplexity, same photos, blinded versus unblinded prompt
@@ -1564,10 +1564,10 @@
   assumptions_en: &id036 []
   assumptions_ru: *id036
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1575,8 +1575,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-audit-cv-clot-detector-rejected
-  claim_en: 'The repository rejects its own CV clot detector: over 95% false positives, glass artefacts detected.'
-  claim_ru: 'Репозиторий отвергает собственный CV-детектор сгустков: более 95 % ложных срабатываний, детектируются артефакты стекла.'
+  claim_en: 'The study''s audit states that the repository rejects its own CV clot detector: over 95% false positives, glass artefacts detected.'
+  claim_ru: 'Аудит исследования сообщает, что репозиторий отвергает собственный CV-детектор сгустков: более 95 % ложных срабатываний, детектируются артефакты стекла.'
   type: null-result
   polarity: negative
   scope_en: LLM vision report of 2026-02-26
@@ -1610,10 +1610,10 @@
   assumptions_ru:
   - Ложные срабатывания в отчёте подсчитаны по надёжному ручному эталону.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1621,8 +1621,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-audit-one-lysis-photo-n1
-  claim_en: 'Exactly one photograph of 101 shows lysis (channel 19): an n=1 observation.'
-  claim_ru: 'Ровно одна фотография из 101 показывает лизис (канал 19): наблюдение при n=1.'
+  claim_en: 'The study''s audit states that exactly one photograph of 101 shows lysis (channel 19): an n=1 observation.'
+  claim_ru: 'Аудит исследования сообщает, что ровно одна фотография из 101 показывает лизис (канал 19): наблюдение при n=1.'
   type: observation
   polarity: positive
   scope_en: LLM vision report of 2026-02-26
@@ -1652,10 +1652,10 @@
   assumptions_en: &id038 []
   assumptions_ru: *id038
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1663,8 +1663,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-audit-report-1-3-downscaled-512
-  claim_en: Report versions 1.0-3.0 of the comparative LLM report used images wrongly downscaled to 512x512 (a preprocessing bug).
-  claim_ru: Версии 1.0-3.0 сравнительного отчёта LLM использовали ошибочно уменьшенные до 512x512 изображения (ошибка предобработки).
+  claim_en: The study's audit states that report versions 1.0-3.0 of the comparative LLM report used images wrongly downscaled to 512x512 (a preprocessing bug).
+  claim_ru: Аудит исследования сообщает, что версии 1.0-3.0 сравнительного отчёта LLM использовали ошибочно уменьшенные до 512x512 изображения (ошибка предобработки).
   type: observation
   polarity: negative
   scope_en: Comparative LLM report versions 1.0-3.0
@@ -1694,10 +1694,10 @@
   assumptions_en: &id040 []
   assumptions_ru: *id040
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1705,8 +1705,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-audit-blinding-labels-fixed-order
-  claim_en: Blinding labels are in fixed order (A control, B channel 19, C channel 21); there is no shuffle anywhere in the analysis code.
-  claim_ru: Метки ослепления идут в фиксированном порядке (A контроль, B канал 19, C канал 21); нигде в коде анализа нет перемешивания.
+  claim_en: The study's audit states that blinding labels are in fixed order (A control, B channel 19, C channel 21) and that there is no shuffle anywhere in the analysis code.
+  claim_ru: Аудит исследования сообщает, что метки ослепления идут в фиксированном порядке (A контроль, B канал 19, C канал 21) и что нигде в коде анализа нет перемешивания.
   type: observation
   polarity: negative
   scope_en: LLM analysis scripts (data.py)
@@ -1740,10 +1740,10 @@
   assumptions_ru:
   - data.py - код, использованный для всех слепых прогонов.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1782,10 +1782,10 @@
   assumptions_en: &id042 []
   assumptions_ru: *id042
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1824,10 +1824,10 @@
   assumptions_en: &id044 []
   assumptions_ru: *id044
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1866,10 +1866,10 @@
   assumptions_en: &id046 []
   assumptions_ru: *id046
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1912,10 +1912,10 @@
   assumptions_ru:
   - Аудит искал по всему репозиторию, включая папки issue.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1923,8 +1923,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-audit-biochem-panel-not-done
-  claim_en: The biochemical panel (fibrinogen, D-dimer, PT, APTT) and the preregistered clotting-time primary outcomes are not in the repository.
-  claim_ru: Биохимическая панель (фибриноген, D-димер, ПВ, АЧТВ) и предрегистрированные первичные исходы по времени свёртывания в репозитории отсутствуют.
+  claim_en: The study's audit states that the biochemical panel (fibrinogen, D-dimer, PT, APTT) and the preregistered clotting-time primary outcomes are not in the repository.
+  claim_ru: Аудит исследования сообщает, что биохимическая панель (фибриноген, D-димер, ПВ, АЧТВ) и предрегистрированные первичные исходы по времени свёртывания в репозитории отсутствуют.
   type: observation
   polarity: negative
   scope_en: Repository state as audited
@@ -1958,10 +1958,10 @@
   assumptions_en: &id048 []
   assumptions_ru: *id048
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2000,10 +2000,10 @@
   assumptions_en: &id050 []
   assumptions_ru: *id050
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2011,8 +2011,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-audit-issue-docs-only-6-of-9
-  claim_en: Issue documents exist in the repository for issues 1, 2, 3, 5, 6 and 8 only (6 files); issues 4, 7 and 9 exist only as table rows.
-  claim_ru: Документы issue есть в репозитории только для issue 1, 2, 3, 5, 6 и 8 (6 файлов); issue 4, 7 и 9 существуют только как строки таблицы.
+  claim_en: The ecosystem guide states that issue documents exist in the repository for issues 1, 2, 3, 5, 6 and 8 only (6 files) and that issues 4, 7 and 9 exist only as table rows.
+  claim_ru: Руководство по экосистеме сообщает, что документы issue есть в репозитории только для issue 1, 2, 3, 5, 6 и 8 (6 файлов), а issue 4, 7 и 9 существуют только как строки таблицы.
   type: observation
   polarity: 'null'
   scope_en: Nine issues listed in the programme table
@@ -2042,10 +2042,10 @@
   assumptions_en: &id052 []
   assumptions_ru: *id052
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2104,10 +2104,10 @@
   assumptions_en: &id054 []
   assumptions_ru: *id054
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2162,10 +2162,10 @@
   assumptions_en: &id056 []
   assumptions_ru: *id056
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2208,10 +2208,10 @@
   assumptions_en: &id058 []
   assumptions_ru: *id058
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2254,10 +2254,10 @@
   assumptions_en: &id060 []
   assumptions_ru: *id060
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2265,8 +2265,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-eco-siblings-no-shared-code-or-data
-  claim_en: 'The studies of the ecosystem are siblings: no code or data from one is imported into another, and the emitter control software is not part of this repository.'
-  claim_ru: 'Исследования экосистемы - родственные: код и данные одного не импортируются в другое, а ПО управления излучателями не входит в этот репозиторий.'
+  claim_en: 'The ecosystem guide states that the studies of the ecosystem are siblings: no code or data from one is imported into another, and the emitter control software is not part of this repository.'
+  claim_ru: 'Руководство по экосистеме сообщает, что исследования экосистемы - родственные: код и данные одного не импортируются в другое, а ПО управления излучателями не входит в этот репозиторий.'
   type: observation
   polarity: negative
   scope_en: As stated by the study for this repository
@@ -2300,10 +2300,10 @@
   assumptions_ru:
   - Утверждение охватывает все файлы, включая ноутбуки и скрипты.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2311,8 +2311,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-eco-data-imported-from-earlier-repo
-  claim_en: The data and code of this study were imported from an earlier working repository (HyperbolicField-BloodPlasma-Study).
-  claim_ru: Данные и код этого исследования импортированы из более раннего рабочего репозитория (HyperbolicField-BloodPlasma-Study).
+  claim_en: The ecosystem guide states that the data and code of this study were imported from an earlier working repository (HyperbolicField-BloodPlasma-Study).
+  claim_ru: Руководство по экосистеме сообщает, что данные и код этого исследования импортированы из более раннего рабочего репозитория (HyperbolicField-BloodPlasma-Study).
   type: observation
   polarity: positive
   scope_en: Provenance statement of the ecosystem guide
@@ -2342,10 +2342,10 @@
   assumptions_en: &id062 []
   assumptions_ru: *id062
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
+    verified_at: 2026-12-07
     signed_by: []
     spot_checked: 'no'
   external: 'no'
