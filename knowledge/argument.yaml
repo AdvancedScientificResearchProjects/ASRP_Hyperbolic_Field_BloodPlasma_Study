@@ -5,6 +5,43 @@ thesis:
   claim_en: 'An exploratory pilot (7 donors, 101 smartphone photographs of plasma split into control, hyperbolic-emitter channel 19 and channel 21) asks whether the field changes plasma coagulation. The study''s own reports do not show it: the best blinded LLM run picked channel 19 in 11 of 19 triplets (exact one-sided p about 0.024, but letter B is always channel 19), the other LLM providers and every CV/ML model are at or below chance (best CV result "suggestive but inconclusive", p=0.1462), and no clotting-time, fibrinogen, D-dimer, PT or APTT measurement exists. The preregistered primary outcomes (OSF, 2026-01-25) were never measured. The patent link is a filed application, not a granted patent.'
   claim_ru: 'Исследовательский пилот (7 доноров, 101 фотография плазмы на смартфон: контроль, гиперболический излучатель канал 19 и канал 21) спрашивает, меняет ли поле свёртывание плазмы. Собственные отчёты исследования этого не показывают: лучший слепой запуск LLM выбрал канал 19 в 11 из 19 триплетов (точное одностороннее p около 0,024, но буква B всегда означает канал 19), остальные LLM-провайдеры и все модели CV/ML на уровне случайного или ниже (лучший результат CV — «наводящий, но неубедительный», p=0,1462), а измерений времени свёртывания, фибриногена, D-димера, ПВ и АЧТВ нет. Предрегистрированные первичные исходы (OSF, 25.01.2026) так и не были измерены. Патентная ссылка — поданная заявка, а не выданный патент.'
   source_locator: guide/STUDY.md:13
+  context:
+    for:
+    - title: Large Language Models Are Not Robust Multiple Choice Selectors
+      doi: 10.48550/arXiv.2309.03882
+      year: 2023
+      relation: supports
+      note_en: 'Abstract read: LLMs prefer particular option IDs (such as "A") regardless of content; supports the reading that a fixed letter map (B always channel 19) confounds position with channel.'
+      note_ru: 'Прочитана аннотация: LLM предпочитают определённые идентификаторы вариантов (например «A») независимо от содержания; поддерживает вывод, что фиксированная карта букв (B всегда канал 19) смешивает позицию и канал.'
+    - title: Large Language Models Sensitivity to The Order of Options in Multiple-Choice Questions
+      doi: 10.48550/arXiv.2308.11483
+      year: 2023
+      relation: supports
+      note_en: 'Abstract read: LLM answers are sensitive to the order of options; same point, a second independent group.'
+      note_ru: 'Прочитана аннотация: ответы LLM чувствительны к порядку вариантов; тот же довод, вторая независимая группа.'
+    - title: Large Language Models are not Fair Evaluators
+      doi: 10.48550/arXiv.2305.17926
+      year: 2023
+      relation: supports
+      note_en: 'Abstract read: ranking by an LLM judge can be changed by reordering the candidates; supports caution about order effects in LLM verdicts.'
+      note_ru: 'Прочитана аннотация: ранжирование LLM-судьёй можно изменить перестановкой кандидатов; поддерживает осторожность к эффектам порядка в вердиктах LLM.'
+    - title: Why most published research findings are false
+      doi: 10.1371/journal.pmed.0020124
+      year: 2005
+      relation: supports
+      note_en: 'Abstract read: with low power and many analyses probed, a nominally significant result is often false; relevant to one uncorrected p = 0.027 from 19 triplets among many runs.'
+      note_ru: 'Прочитана аннотация: при малой мощности и множестве проверок номинально значимый результат часто ложен; относится к одному нескорректированному p = 0,027 на 19 триплетах среди многих запусков.'
+    - title: 'False-positive psychology: undisclosed flexibility in data collection and analysis allows presenting anything as significant'
+      doi: 10.1177/0956797611417632
+      year: 2011
+      relation: supports
+      note_en: 'Abstract read: flexible analysis raises the false-positive rate well above 5%; relevant to choosing the best of several providers, runs and modes.'
+      note_ru: 'Прочитана аннотация: гибкость анализа поднимает долю ложных срабатываний намного выше 5%; относится к выбору лучшего из нескольких провайдеров, запусков и режимов.'
+    against: []
+    summary_en: 'No independent literature exists on hyperbolic-field emitters, "time acceleration" or their effect on plasma; the OSF registration and the patent application are by the same group. The supporting works are general: LLM option-order bias and false-positive risk from small, flexible analyses back the corner''s reading that a fixed A/B/C map and one uncorrected p = 0.027 do not show an effect. No work against the thesis is listed: studies of other fields and exposures on coagulation or fibrinolysis (occupational, static magnetic) do not bear on whether this study shows an effect and were removed on review. OpenAlex was unavailable (daily budget used), so the search used PubMed, arXiv and DataCite only.'
+    summary_ru: 'Независимой литературы о гиперболических излучателях, «ускорении времени» и их влиянии на плазму нет; регистрация OSF и патентная заявка принадлежат той же группе. Поддерживающие работы общие: смещение LLM по порядку вариантов и риск ложных срабатываний при малых гибких анализах подтверждают вывод корпуса, что фиксированная карта A/B/C и одно нескорректированное p = 0,027 не показывают эффекта. Работ против тезиса нет: исследования других полей и экспозиций на свёртывание или фибринолиз (профессиональные, статическое магнитное поле) не относятся к вопросу, показывает ли это исследование эффект, и убраны при проверке. OpenAlex был недоступен (дневной лимит исчерпан), поэтому поиск шёл только по PubMed, arXiv и DataCite.'
+    checked_by: agent:sonnet:run-hyperbolic-blood-plasma-0801
+    checked_at: '2026-12-07'
 premises:
 - id: p-direct-measurement-absent
   claim_en: No direct coagulation measurement (clotting time, fibrinogen, D-dimer, PT, APTT) exists in the study; the effect is judged only from photographs.

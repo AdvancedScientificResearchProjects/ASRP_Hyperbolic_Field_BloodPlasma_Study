@@ -2,13 +2,15 @@ standard: asrp-knowledge/1.0
 corner: hyperbolic-blood-plasma
 findings:
 - id: f-blinded-llm-and-cv-ml-resize-bug-512px
+  tier: core
+  basis: source-text
   claim_en: Report versions 1.0-3.0 of the comparative LLM analysis used images wrongly downscaled to 512x512 px (a preprocessing bug); the original photos are 3024x4032, and all experiments except Mistral were re-run at full resolution.
   claim_ru: В версиях 1.0-3.0 отчёта о сравнительном анализе LLM изображения по ошибке уменьшались до 512x512 px (ошибка предобработки); исходные фото 3024x4032, и все эксперименты, кроме Mistral, перезапущены в полном разрешении.
   type: observation
   polarity: negative
   scope_en: Comparative LLM report v1.0-3.0 vs v4.0+; 101 photographs
   scope_ru: Отчёт о сравнительном LLM-анализе v1.0-3.0 и v4.0+; 101 фото
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -53,13 +55,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
 - id: f-blinded-llm-and-cv-ml-mistral-stays-512px
+  tier: core
+  basis: source-text
   claim_en: The Mistral (pixtral-large-2411) results stayed at 512 px because the free-tier rate limit prevented a full-resolution re-run, so provider comparisons mix two resolutions.
   claim_ru: Результаты Mistral (pixtral-large-2411) остались на 512 px, потому что лимит бесплатного тарифа не позволил перезапуск в полном разрешении; сравнение провайдеров смешивает два разрешения.
   type: observation
   polarity: negative
   scope_en: Mistral blinded and unblinded runs
   scope_ru: Слепые и неслепые прогоны Mistral
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -100,13 +104,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
 - id: f-blinded-llm-and-cv-ml-resolution-changes-results
+  tier: core
+  basis: source-text
   claim_en: 'Re-running at full resolution changed provider results substantially: ch19 identification rose for Gemini (47.4% to 57.9%) and Perplexity (14.3% to 35.7%) and fell for GPT-5 comparative (31.6% to 26.3%) and Groq multi-tube (50.0% to 38.1%).'
   claim_ru: 'Перезапуск в полном разрешении заметно изменил результаты: доля ch19 выросла у Gemini (47,4% до 57,9%) и Perplexity (14,3% до 35,7%) и снизилась у GPT-5 в сравнительном режиме (31,6% до 26,3%) и Groq в multi-tube (50,0% до 38,1%).'
   type: observation
   polarity: positive
   scope_en: Blinded runs, 19 comparative sets and 22 multi-tube sets; 512 px (v1.0-3.0) vs full resolution (v4.0+)
   scope_ru: Слепые прогоны, 19 сравнительных и 22 multi-tube наборов; 512 px (v1.0-3.0) против полного разрешения (v4.0+)
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -200,13 +206,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
 - id: f-blinded-llm-and-cv-ml-blind-mapping-fixed
+  tier: core
+  basis: source-text
   claim_en: The blinded protocol maps control to Sample A, ch19 to Sample B and ch21 to Sample C in a fixed order, and labels are remapped to real channels after analysis; the label order is not randomised.
   claim_ru: Слепой протокол жёстко сопоставляет control с Sample A, ch19 с Sample B, ch21 с Sample C, метки затем переводятся в реальные каналы; порядок меток не рандомизирован.
   type: method
   polarity: 'null'
   scope_en: All blinded comparative, multi-tube and batch runs
   scope_ru: Все слепые сравнительные, multi-tube и batch прогоны
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -217,6 +225,10 @@ findings:
   - source: guide-methods
     locator: guide/METHODS.md:36
     quote: '**The label order is fixed, not randomised:** A is always control, B always channel 19, C always channel 21'
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:59
+    quote: Blinded labels were programmatically remapped to real channels after analysis.
     relation: supports
   independence:
     independent_sources: 0
@@ -247,13 +259,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
 - id: f-blinded-llm-and-cv-ml-position-confounded-with-channel
+  tier: core
+  basis: source-text
   claim_en: Because channel 19 is always letter B, a provider leaning toward the second position looks as if it recognises channel 19; Gemini's 11 B-picks cannot be told apart from a position preference.
   claim_ru: Так как канал 19 всегда обозначен буквой B, провайдер, склонный выбирать вторую позицию, выглядит так, будто распознаёт канал 19; 11 выборов B у Gemini нельзя отличить от предпочтения позиции.
   type: mechanism
   polarity: negative
   scope_en: Blinded comparative runs, Gemini 11 of 19
   scope_ru: Слепые сравнительные прогоны, Gemini 11 из 19
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: theoretical
   evidence:
@@ -294,13 +308,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
 - id: f-blinded-llm-and-cv-ml-gemini-comp-blinded-57-9
+  tier: core
+  basis: source-text
   claim_en: In blinded comparative analysis at full resolution (one run, 19 sets), Gemini 2.5 chose ch19 as most coagulated in 11 of 19 sets (57.9%) against a 33.3% chance baseline; ch21 3 and control 5.
   claim_ru: В слепом сравнительном анализе в полном разрешении (один прогон, 19 наборов) Gemini 2.5 назвал ch19 самым коагулированным в 11 из 19 наборов (57,9%) при случайном уровне 33,3%; ch21 - 3, контроль - 5.
   type: observation
   polarity: positive
   scope_en: One run, 19 triplets from 5 donors; gemini-2.5-flash-lite
   scope_ru: Один прогон, 19 триплетов от 5 доноров; gemini-2.5-flash-lite
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -346,13 +362,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
 - id: f-blinded-llm-and-cv-ml-gemini-p-0027-reported
+  tier: core
+  basis: source-text
   claim_en: The reports state that Gemini's 11 of 19 (57.9%) gives p = 0.027 against chance and call it significant at 5%; the study guide recomputes the exact one-sided binomial p at 0.024, notes no script in the repository derives 0.027, and notes it is one uncorrected test among many.
   claim_ru: Отчёты утверждают, что 11 из 19 (57,9%) у Gemini даёт p = 0,027 относительно случайного уровня и значимо на 5%; руководство пересчитывает точное одностороннее биномиальное p как 0,024, отмечает, что ни один скрипт не выводит 0,027, и что это один из многих тестов без поправки.
   type: observation
   polarity: positive
   scope_en: One-sided binomial test, H0 = 1/3, n = 19
   scope_ru: Односторонний биномиальный тест, H0 = 1/3, n = 19
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -406,13 +424,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
 - id: f-blinded-llm-and-cv-ml-perplexity-comp-blinded-36-4
+  tier: core
+  basis: source-text
   claim_en: In blinded comparative analysis at full resolution (3 runs, 33 parsed verdicts) Perplexity sonar-pro chose ch19 in 12 verdicts (36.4%), control 8, ch21 13 - slightly above the 33.3% chance rate.
   claim_ru: В слепом сравнительном анализе в полном разрешении (3 прогона, 33 разобранных вердикта) Perplexity sonar-pro выбрал ch19 в 12 вердиктах (36,4%), контроль 8, ch21 13 - чуть выше случайных 33,3%.
   type: observation
   polarity: 'null'
   scope_en: 3 runs x 19 sets; only 33 verdicts parsed (~74% parse rate)
   scope_ru: 3 прогона x 19 наборов; разобрано лишь 33 вердикта (~74%)
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -458,13 +478,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
 - id: f-blinded-llm-and-cv-ml-groq-comp-blinded-chance
+  tier: core
+  basis: source-text
   claim_en: In blinded comparative analysis at full resolution (3 runs, 57 verdicts) Groq Llama 4 Scout chose ch19 in 19 verdicts (33.3%, exactly the chance rate), control 26 (45.6%), ch21 12 - a control bias, not a ch19 signal.
   claim_ru: В слепом сравнительном анализе в полном разрешении (3 прогона, 57 вердиктов) Groq Llama 4 Scout выбрал ch19 в 19 вердиктах (33,3%, ровно случайный уровень), контроль в 26 (45,6%), ch21 в 12 - смещение к контролю, а не сигнал ch19.
   type: null-result
   polarity: 'null'
   scope_en: 3 runs x 19 sets; llama-4-scout-17b-16e-instruct
   scope_ru: 3 прогона x 19 наборов; llama-4-scout-17b-16e-instruct
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -510,13 +532,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
 - id: f-blinded-llm-and-cv-ml-gpt5-comp-blinded-ch21-bias
+  tier: core
+  basis: source-text
   claim_en: In blinded comparative analysis at full resolution (3 runs, 55 verdicts) GPT-5 chose ch19 in only 13 verdicts (23.6%, below chance) and ch21 in 29 (52.7%); the ch21 preference holds in all three runs (50-61%).
   claim_ru: В слепом сравнительном анализе в полном разрешении (3 прогона, 55 вердиктов) GPT-5 выбрал ch19 лишь в 13 вердиктах (23,6%, ниже случая) и ch21 в 29 (52,7%); предпочтение ch21 сохраняется во всех трёх прогонах (50-61%).
   type: null-result
   polarity: negative
   scope_en: 3 runs x 19 sets; gpt-5
   scope_ru: 3 прогона x 19 наборов; gpt-5
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -566,13 +590,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
 - id: f-blinded-llm-and-cv-ml-mistral-comp-blinded-44-4
+  tier: core
+  basis: source-text
   claim_en: In blinded comparative analysis at 512 px (1 run, 18 verdicts) Mistral Pixtral chose ch19 in 8 verdicts (44.4%), ch21 4, control 2, above the 33.3% chance rate.
   claim_ru: В слепом сравнительном анализе при 512 px (1 прогон, 18 вердиктов) Mistral Pixtral выбрал ch19 в 8 вердиктах (44,4%), ch21 в 4, контроль в 2, выше случайных 33,3%.
   type: observation
   polarity: positive
   scope_en: One run, 18 verdicts, 512 px input, deprecated model
   scope_ru: Один прогон, 18 вердиктов, вход 512 px, устаревшая модель
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -754,13 +780,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
 - id: f-blinded-llm-and-cv-ml-multitube-others-near-chance
+  tier: core
+  basis: source-text
   claim_en: In blinded multi-tube analysis at full resolution, Groq (8/21, 38.1%), GPT-5 (8/22, 36.4%) and Perplexity (4/16, 25.0%) chose ch19 near or below the chance rate of 33.3%; Gemini was excluded (3/22 due to quota).
   claim_ru: В слепом multi-tube анализе в полном разрешении Groq (8/21, 38,1%), GPT-5 (8/22, 36,4%) и Perplexity (4/16, 25,0%) выбирали ch19 около или ниже случайных 33,3%; Gemini исключён (3/22 из-за квоты).
   type: null-result
   polarity: 'null'
   scope_en: 22 sets; Groq, GPT-5, Perplexity, full resolution
   scope_ru: 22 набора; Groq, GPT-5, Perplexity, полное разрешение
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -997,13 +1025,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
 - id: f-blinded-llm-and-cv-ml-batch-blinded-gpt5-perplexity
+  tier: core
+  basis: source-text
   claim_en: In blinded batch mode (all 5 donors, 15 images per call, 3 runs each) GPT-5 chose ch19 in 7 of 15 patient-verdicts (46.7%) and Perplexity in 8 of 15 (53.3%); combined 15 of 30 (50.0%) against a 33% chance rate, and Perplexity never chose control (0 of 15).
   claim_ru: В слепом batch-режиме (все 5 доноров, 15 изображений за вызов, по 3 прогона) GPT-5 выбрал ch19 в 7 из 15 вердиктов по пациентам (46,7%), Perplexity в 8 из 15 (53,3%); вместе 15 из 30 (50,0%) при случайных 33%; Perplexity ни разу не выбрал контроль (0 из 15).
   type: observation
   polarity: positive
   scope_en: 15 patient-verdicts per provider (5 donors x 3 runs); only GPT-5 and Perplexity accept 15 images
   scope_ru: 15 вердиктов по пациентам на провайдера (5 доноров x 3 прогона); 15 изображений принимают только GPT-5 и Perplexity
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -1502,13 +1532,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
 - id: f-blinded-llm-and-cv-ml-llm-no-human-ground-truth
+  tier: core
+  basis: source-text
   claim_en: 'Neither the LLM report nor the CV/ML report has a human ground truth: no hematologist reviewed the photographs, and CV labels come from the experimental protocol rather than independent clinical assessment.'
   claim_ru: 'Ни в LLM-отчёте, ни в CV/ML-отчёте нет эталонной оценки человека: гематолог фото не оценивал, а метки CV взяты из протокола эксперимента, а не из независимой клинической оценки.'
   type: observation
   polarity: negative
   scope_en: Reports of 2026-03-12 and 2026-03-14
   scope_ru: Отчёты от 2026-03-12 и 2026-03-14
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -1549,13 +1581,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
 - id: f-blinded-llm-and-cv-ml-llm-small-sample-no-test
+  tier: core
+  basis: source-text
   claim_en: 'The comparative LLM report states that 7 donors and 41 unique sets are not sufficient for formal significance testing; the guide adds that the unit is the donor: 19 triplets come from 5 donors and repeated runs add no donors.'
   claim_ru: 'Отчёт по LLM указывает, что 7 доноров и 41 набор недостаточны для формального теста значимости; руководство добавляет, что единица анализа - донор: 19 триплетов от 5 доноров, повторные прогоны доноров не добавляют.'
   type: observation
   polarity: negative
   scope_en: 'LLM report: 7 donors, 41 sets; comparative subset: 19 sets, 5 donors'
   scope_ru: 'LLM-отчёт: 7 доноров, 41 набор; сравнительная часть: 19 наборов, 5 доноров'
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -1596,13 +1630,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
 - id: f-blinded-llm-and-cv-ml-gemini-model-split
+  tier: core
+  basis: source-text
   claim_en: 'The Gemini results mix two model variants: unblinded runs used gemini-2.5-flash and blinded runs used gemini-2.5-flash-lite; the CV/ML report labels the 57.9% figure "Gemini 2.5 Flash", while the guide labels it flash-lite.'
   claim_ru: 'Результаты Gemini смешивают два варианта модели: неслепые прогоны на gemini-2.5-flash, слепые на gemini-2.5-flash-lite; CV/ML-отчёт называет цифру 57,9% "Gemini 2.5 Flash", а руководство - flash-lite.'
   type: observation
   polarity: negative
   scope_en: Gemini blinded vs unblinded runs; naming of the 57.9% result
   scope_ru: Слепые и неслепые прогоны Gemini; название результата 57,9%
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -1647,13 +1683,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
 - id: f-blinded-llm-and-cv-ml-providers-count-overstated
+  tier: core
+  basis: source-text
   claim_en: The previous README counted "8 LLM + CV models" as AI providers; the blinded comparison actually used 4 provider families in 10 runs, and the status column records that a run finished, not that its result is a finding.
   claim_ru: Прежний README считал "8 моделей LLM + CV" провайдерами ИИ; слепое сравнение фактически использовало 4 семейства провайдеров в 10 прогонах, а колонка статуса фиксирует завершение прогона, а не то, что результат - находка.
   type: observation
   polarity: negative
   scope_en: Previous README claim vs blinded comparison
   scope_ru: Утверждение прежнего README и слепое сравнение
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -1694,13 +1732,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
 - id: f-blinded-llm-and-cv-ml-previous-readme-reproducible-signal
+  tier: core
+  basis: source-text
   claim_en: The previous README claimed that if no effect existed all models would show about 33%, that multiple architectures show 46-58% accuracy, and that this is a reproducible signal across different models; the guide checks this against the raw files and finds it holds only if the below-chance runs are left out.
   claim_ru: 'Прежний README утверждал: если бы эффекта не было, все модели показывали бы около 33%, а разные архитектуры показывают 46-58% точности, то есть воспроизводимый сигнал на разных моделях; руководство сверяет это с сырыми файлами и находит, что это верно лишь без прогонов ниже случая.'
   type: review-statement
   polarity: positive
   scope_en: Previous README conclusion
   scope_ru: Вывод прежнего README
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -1712,6 +1752,14 @@ findings:
     locator: guide/RESULTS.md:95
     quote: '"Reproducible signal across models" holds only if these runs are left out.'
     relation: undermines
+  - source: study-readme-archive-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:446
+    quote: Instead, multiple architectures show 46-58% accuracy
+    relation: supports
+  - source: study-readme-archive-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:448
+    quote: This is not proof of effect, but reproducible signal across different models
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1794,13 +1842,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
 - id: f-blinded-llm-and-cv-ml-dino-probe-9-of-19
+  tier: core
+  basis: source-text
   claim_en: A frozen DINOv2-large linear probe (leave-one-set-out CV, 19 sets) picked ch19 as the winner in 9 of 19 sets (47.4%), ch21 in 4 and control in 6; 10 random seeds gave the identical result.
   claim_ru: Линейный пробинг замороженного DINOv2-large (leave-one-set-out CV, 19 наборов) выбрал ch19 победителем в 9 из 19 наборов (47,4%), ch21 в 4, контроль в 6; 10 случайных seed дали тот же результат.
   type: observation
   polarity: positive
   scope_en: 19 sets from 5 donors; probe trained on 64 photos per fold; 1024-dim embeddings
   scope_ru: 19 наборов от 5 доноров; зонд обучался на 64 фото на фолд; эмбеддинги 1024
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -1846,13 +1896,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
 - id: f-blinded-llm-and-cv-ml-dino-probe-not-significant
+  tier: core
+  basis: source-text
   claim_en: 'The DINOv2 probe result (9/19, 47.4%) is not statistically significant: one-sided binomial p = 0.1462 against 33.3%; no CV model reaches p < 0.05, and the authors call the signal suggestive but inconclusive.'
   claim_ru: 'Результат зонда DINOv2 (9/19, 47,4%) статистически не значим: односторонний биномиальный p = 0,1462 против 33,3%; ни одна CV-модель не достигает p < 0,05, авторы называют сигнал наводящим, но не окончательным.'
   type: null-result
   polarity: 'null'
   scope_en: Binomial test, 19 sets
   scope_ru: Биномиальный тест, 19 наборов
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -1906,13 +1958,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
 - id: f-blinded-llm-and-cv-ml-zero-shot-models-at-chance
+  tier: core
+  basis: source-text
   claim_en: 'Zero-shot CV models cannot distinguish the experimental channels: ch19 win rates are SigLIP2-base 6/19 (31.6%), SigLIP2-SO400M 5/19 (26.3%) and BiomedCLIP 7/19 (36.8%) against 33.3% chance; scaling model size 5x or using biomedical pre-training did not help.'
   claim_ru: 'Zero-shot CV-модели не различают экспериментальные каналы: доля побед ch19: SigLIP2-base 6/19 (31,6%), SigLIP2-SO400M 5/19 (26,3%), BiomedCLIP 7/19 (36,8%) при случайных 33,3%; увеличение модели в 5 раз и биомедицинское предобучение не помогли.'
   type: null-result
   polarity: negative
   scope_en: 19 sets; 11-label prompt "A photo of {label}"; coagulation score = sum of clot/fibrin label probabilities
   scope_ru: 19 наборов; промпт из 11 меток "A photo of {label}"; оценка коагуляции = сумма вероятностей меток сгустка/фибрина
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -2104,13 +2158,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
 - id: f-blinded-llm-and-cv-ml-multichain-sam2-degrades
+  tier: core
+  basis: source-text
   claim_en: 'Cropping to the plasma before DINOv2 degraded the probe: 5-fold CV accuracy was 47.8% on the full photo, 34.3% on the SAM-2 crop and 32.8% on the HSV crop (chance 33.3%); SigLIP2-SO400M on cropped plasma showed no channel discrimination (coag scores control 0.31, ch19 0.28, ch21 0.34).'
   claim_ru: 'Обрезка до плазмы перед DINOv2 ухудшила зонд: точность 5-fold CV 47,8% на полном фото, 34,3% на SAM-2 кропе и 32,8% на HSV кропе (случай 33,3%); SigLIP2-SO400M на кропе плазмы не различал каналы (оценки: контроль 0,31, ch19 0,28, ch21 0,34).'
   type: null-result
   polarity: negative
   scope_en: 98 photos; SAM-2 hiera-tiny segmentation (~70% coverage, HSV fallback)
   scope_ru: 98 фото; сегментация SAM-2 hiera-tiny (~70% охват, остальное HSV)
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -2541,13 +2597,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
 - id: f-claimed-vs-shown-and-ecosystem-readme-p-0027-significant
+  tier: core
+  basis: source-text
   claim_en: The archived README lists "p = 0.027 (Gemini)" as its statistical significance and labels it "Significant".
   claim_ru: В архивном README указано "p = 0.027 (Gemini)" как статистическая значимость с пометкой "Значимо".
   type: review-statement
   polarity: positive
   scope_en: Archived README key-metrics table; one Gemini run on 19 triplets
   scope_ru: Таблица ключевых метрик архивного README; один прогон Gemini на 19 триплетах
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: n/a
   evidence:
@@ -2783,13 +2841,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-readme-clot-count-minus-37
+  tier: core
+  basis: source-text
   claim_en: The archived README reports mean clot count 8.92 in control and 5.64 in channel 19 ("-37%"), and 8.69 in channel 21 ("-3%").
   claim_ru: Архивный README сообщает среднее число сгустков 8,92 в контроле и 5,64 в канале 19 ("-37 %"), 8,69 в канале 21 ("-3 %").
   type: observation
   polarity: positive
   scope_en: Comparative results table; no test or n given in the table
   scope_ru: Таблица сравнительных результатов; в таблице нет теста и n
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: n/a
   evidence:
@@ -2839,13 +2899,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-readme-clot-area-minus-42
+  tier: core
+  basis: source-text
   claim_en: The archived README reports total clot area 0.90% in control, 0.52% in channel 19 ("-42%") and 0.58% in channel 21 ("-35%").
   claim_ru: Архивный README сообщает суммарную площадь сгустков 0,90 % в контроле, 0,52 % в канале 19 ("-42 %") и 0,58 % в канале 21 ("-35 %").
   type: observation
   polarity: positive
   scope_en: Comparative results table; no test or n given in the table
   scope_ru: Таблица сравнительных результатов; в таблице нет теста и n
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: n/a
   evidence:
@@ -3423,6 +3485,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-audit-prereg-after-first-session
+  tier: core
+  basis: study-text
   claim_en: The study's own audit states that the OSF preregistration is dated 25 January 2026 while the donor logs include a session dated earlier, so "preregistered before data collection" is claimed but not shown.
   claim_ru: Собственный аудит исследования указывает, что предрегистрация OSF датирована 25 января 2026, а в журналах доноров есть более ранняя сессия, поэтому "предрегистрация до сбора данных" заявлена, но не показана.
   type: review-statement
@@ -3521,19 +3585,25 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-audit-dataset-is-101-stills
+  tier: core
+  basis: source-text
   claim_en: The study's own audit states that the dataset is 101 still photographs, not a time-lapse series.
   claim_ru: Собственный аудит исследования указывает, что набор данных - 101 неподвижная фотография, а не покадровая серия.
   type: review-statement
   polarity: negative
   scope_en: Whole dataset
   scope_ru: Весь набор данных
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
   - source: guide-evidence
     locator: guide/EVIDENCE.md:44
     quote: The dataset is <!--n:photos-->101<!--/n--> stills; time-lapse is also listed as a future recommendation
+    relation: supports
+  - source: study-readme-original-research
+    locator: original_research/README.md:77
+    quote: '**Total: 101 photographs, 11 PDF protocols, 7 patients**'
     relation: supports
   independence:
     independent_sources: 0
@@ -3907,13 +3977,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-audit-gemini-11-of-19-position
+  tier: core
+  basis: source-text
   claim_en: One blinded Gemini run picked channel 19 in 11 of 19 triplets (B=11, A=5, C=3 recounted from raw results); the audit says this cannot be separated from a position preference.
   claim_ru: Один слепой прогон Gemini выбрал канал 19 в 11 из 19 триплетов (B=11, A=5, C=3 по пересчёту сырых результатов); аудит указывает, что это нельзя отделить от предпочтения позиции.
   type: observation
   polarity: 'null'
   scope_en: One Gemini run, 19 triplets, fixed label order
   scope_ru: Один прогон Gemini, 19 триплетов, фиксированный порядок меток
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -3925,6 +3997,14 @@ findings:
     locator: guide/EVIDENCE.md:17
     quote: that cannot be separated from a position preference
     relation: qualifies
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:114
+    quote: '| **Gemini 2.5** | 1 | 19 | 11 | 5 | 3 | **57.9%**'
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:57
+    quote: 'Blind mapping (fixed): **0 → A** (control), **19 → B** (ch19), **21 → C** (ch21).'
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -3959,13 +4039,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-audit-gemini-p-exact-0024
+  tier: core
+  basis: source-text
   claim_en: 'The study''s audit states that the exact binomial p for the Gemini run is 0.024 (README: 0.027), one run of 19 verdicts, one-sided, uncorrected, with letter position confounded with channel.'
   claim_ru: Аудит исследования указывает, что точное биномиальное p для прогона Gemini равно 0,024 (в README - 0,027), это один прогон из 19 вердиктов, односторонний, без поправок, с позицией буквы, смешанной с каналом.
   type: observation
   polarity: positive
   scope_en: Gemini run, 19 verdicts
   scope_ru: Прогон Gemini, 19 вердиктов
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -4007,13 +4089,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-audit-no-cv-model-significant
+  tier: core
+  basis: source-text
   claim_en: The study's audit states that no computer-vision model reaches p below 0.05 on the 19 triplets and that zero-shot models sit at or below chance (26-37%).
   claim_ru: Аудит исследования сообщает, что ни одна модель компьютерного зрения не достигает p ниже 0,05 на 19 триплетах, а zero-shot модели на уровне случайности или ниже (26-37 %).
   type: null-result
   polarity: negative
   scope_en: CV/ML report of 2026-03-14, 19 triplets
   scope_ru: Отчёт CV/ML от 2026-03-14, 19 триплетов
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -4059,19 +4143,29 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-audit-dino-signal-is-tube-context
+  tier: core
+  basis: source-text
   claim_en: The study's audit states that cropping to the plasma removes the DINOv2 signal (47.8% on the full photo, 34.3% on the SAM-2 crop) and concludes that the signal is tube context.
   claim_ru: Аудит исследования сообщает, что обрезка до плазмы убирает сигнал DINOv2 (47,8 % на полном фото, 34,3 % на кропе SAM-2), и делает вывод, что сигнал - контекст пробирки.
   type: observation
   polarity: negative
   scope_en: DINOv2 probe on full photo versus SAM-2 plasma crop, 19 triplets
   scope_ru: Пробник DINOv2 на полном фото и на кропе плазмы SAM-2, 19 триплетов
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
   - source: guide-evidence
     locator: guide/EVIDENCE.md:26
     quote: 'Cropping to the plasma removes the DINOv2 signal (<!--n:dino_full-->47.8<!--/n-->% on the full photo, <!--n:dino_sam-->34.3<!--/n-->% on the SAM-2 crop): the signal is tube context'
+    relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:276
+    quote: '| DINOv2-large **full photo** | **47.8%** | **+14.5 pp** |'
+    relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:289
+    quote: '**Tube context carries signal.**'
     relation: supports
   independence:
     independent_sources: 0
@@ -4149,19 +4243,25 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-audit-cv-clot-detector-rejected
+  tier: core
+  basis: source-text
   claim_en: 'The study''s audit states that the repository rejects its own CV clot detector: over 95% false positives, glass artefacts detected.'
   claim_ru: 'Аудит исследования сообщает, что репозиторий отвергает собственный CV-детектор сгустков: более 95 % ложных срабатываний, детектируются артефакты стекла.'
   type: null-result
   polarity: negative
   scope_en: LLM vision report of 2026-02-26
   scope_ru: Отчёт LLM vision от 2026-02-26
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
   - source: guide-evidence
     locator: guide/EVIDENCE.md:28
     quote: 'The repository rejects its own CV clot detector: over <!--n:cv_false_pos-->95<!--/n-->% false positives, glass artefacts detected'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:228
+    quote: 95%+ false positive rate
     relation: supports
   independence:
     independent_sources: 0
@@ -4197,13 +4297,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-audit-one-lysis-photo-n1
+  tier: core
+  basis: source-text
   claim_en: 'The study''s audit states that exactly one photograph of 101 shows lysis (channel 19): an n=1 observation.'
   claim_ru: 'Аудит исследования сообщает, что ровно одна фотография из 101 показывает лизис (канал 19): наблюдение при n=1.'
   type: observation
   polarity: positive
   scope_en: LLM vision report of 2026-02-26
   scope_ru: Отчёт LLM vision от 2026-02-26
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: case
   evidence:
@@ -4291,19 +4393,25 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-audit-blinding-labels-fixed-order
+  tier: core
+  basis: source-text
   claim_en: The study's audit states that blinding labels are in fixed order (A control, B channel 19, C channel 21) and that there is no shuffle anywhere in the analysis code.
   claim_ru: Аудит исследования сообщает, что метки ослепления идут в фиксированном порядке (A контроль, B канал 19, C канал 21) и что нигде в коде анализа нет перемешивания.
   type: observation
   polarity: negative
   scope_en: LLM analysis scripts (data.py)
   scope_ru: Скрипты анализа LLM (data.py)
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
   - source: guide-evidence
     locator: guide/EVIDENCE.md:31
     quote: Blinding labels are in fixed order (A control, B channel 19, C channel 21); there is no shuffle anywhere
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:57
+    quote: 'Blind mapping (fixed): **0 → A** (control), **19 → B** (ch19), **21 → C** (ch21).'
     relation: supports
   independence:
     independent_sources: 0
@@ -4339,19 +4447,29 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-audit-issue1-hypothesis-supported-no-test
+  tier: core
+  basis: source-text
   claim_en: Issue 1 declares "Hypothesis Supported"; the study's audit finds the analysis behind it is unblinded CV and LLM description with no inferential test.
   claim_ru: Issue 1 объявляет "Hypothesis Supported"; аудит исследования находит, что за ним стоит неслепой CV- и LLM-анализ без проверки значимости.
   type: review-statement
   polarity: negative
   scope_en: Issue 1 protocol document
   scope_ru: Документ протокола Issue 1
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
   - source: guide-evidence
     locator: guide/EVIDENCE.md:38
     quote: '| Issue 1 declares "Hypothesis Supported" | The analysis behind it is unblinded CV and LLM description with no inferential test |'
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:482
+    quote: '**Hypothesis Supported / Гипотеза Подтверждена:**'
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:484
+    quote: 'Automated AI analysis found statistically distinguishable patterns between the three sample groups:'
     relation: supports
   independence:
     independent_sources: 0
@@ -4387,13 +4505,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-audit-issue8-significant-no-test
+  tier: core
+  basis: source-text
   claim_en: Issue 8 says "statistically significant findings ready for publication"; the study's audit finds no test behind the -37% and -42% clot figures.
   claim_ru: Issue 8 говорит о "статистически значимых результатах, готовых к публикации"; аудит исследования не находит теста за цифрами -37 % и -42 %.
   type: review-statement
   polarity: negative
   scope_en: Issue 8 publication preparation document
   scope_ru: Документ подготовки публикации Issue 8
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -4481,13 +4601,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-audit-fibrinogen-r072-no-data
+  tier: core
+  basis: source-text
   claim_en: Issue 5 reports fibrinogen r = 0.72 and D-dimer only on channel 19 as preliminary, with no data, n or method; the data folders are marked planned and are absent.
   claim_ru: Issue 5 сообщает о фибриногене r = 0,72 и D-димере только в канале 19 как о предварительных результатах без данных, n и метода; папки данных помечены как плановые и отсутствуют.
   type: observation
   polarity: negative
   scope_en: Biochemistry claim in Issue 5, as audited
   scope_ru: Биохимическое заявление в Issue 5 по аудиту
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -4529,13 +4651,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-audit-biochem-panel-not-done
+  tier: core
+  basis: source-text
   claim_en: The study's audit states that no biochemical-panel data (fibrinogen, D-dimer, PT, APTT) and no clotting-time data, the preregistered primary outcomes, are in the repository.
   claim_ru: Аудит исследования сообщает, что в репозитории нет ни данных биохимической панели (фибриноген, D-димер, ПВ, АЧТВ), ни данных о времени свёртывания — предрегистрированных первичных исходов.
   type: observation
   polarity: negative
   scope_en: Repository state as audited
   scope_ru: Состояние репозитория по аудиту
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -4546,6 +4670,10 @@ findings:
   - source: guide-evidence
     locator: guide/EVIDENCE.md:57
     quote: '| Biochemical panel (fibrinogen, D-dimer, PT, APTT) | "In progress" / "In production"; no data |'
+    relation: supports
+  - source: issue-5-biochem
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md:151
+    quote: '`data/biochemical/`'
     relation: supports
   independence:
     independent_sources: 0
@@ -5482,13 +5610,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0101
 - id: f-design-protocol-prereg-null-no-coagulation-measurement
+  tier: core
+  basis: source-text
   claim_en: The study states that there is no clotting-time, fibrinogen, D-dimer, PT or APTT measurement anywhere in the repository and that everything below the photographs is computed from pictures.
   claim_ru: Исследование заявляет, что нигде в репозитории нет измерений времени свёртывания, фибриногена, D-димера, ПВ или АЧТВ, а всё, что ниже фотографий, вычислено по снимкам.
   type: null-result
   polarity: negative
   scope_en: Whole repository as of 26 March 2026 content.
   scope_ru: Весь репозиторий по содержимому на 26 марта 2026.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -5499,6 +5629,10 @@ findings:
   - source: study-readme
     locator: README.md:249
     quote: 'Nothing here shows that the field affects coagulation, and nothing shows that it does not: the experiment never measured clotting.'
+    relation: supports
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:145
+    quote: '**No biochemical data:** analysis is based solely on visual features'
     relation: supports
   independence:
     independent_sources: 0
@@ -5676,6 +5810,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0101
 - id: f-design-protocol-prereg-prereg-primary-outcomes-clot-time-degradation
+  tier: core
+  basis: study-text
   claim_en: The registered primary outcomes are fibrin clot formation time and fibrin clot degradation rate.
   claim_ru: Зарегистрированные основные исходы — время образования фибринового сгустка и скорость деградации сгустка.
   type: method
@@ -5724,6 +5860,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0101
 - id: f-design-protocol-prereg-prereg-statistical-criteria
+  tier: core
+  basis: study-text
   claim_en: The registered analysis is ANOVA with two-tailed p < .05 and Tukey-Kramer post-hoc comparison.
   claim_ru: Зарегистрированный анализ — ANOVA с двусторонним p < 0,05 и пост-хок сравнением Тьюки–Крамера.
   type: method
@@ -5911,6 +6049,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0101
 - id: f-design-protocol-prereg-refuted-prereg-before-data-collection
+  tier: core
+  basis: study-text
   claim_en: 'The registration claim that the study was preregistered before data collection does not hold for at least one donor: the donor 01 session is dated 2026-01-24, one day before the registration date.'
   claim_ru: 'Утверждение, что исследование зарегистрировано до сбора данных, не выполняется минимум для одного донора: сессия донора 01 датирована 24.01.2026, за день до даты регистрации.'
   type: observation
@@ -5971,6 +6111,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0101
 - id: f-design-protocol-prereg-null-registered-outcomes-not-measured
+  tier: core
+  basis: study-text
   claim_en: The registered primary outcomes (clot-formation time, clot degradation rate) were never measured; photographs stand in for them.
   claim_ru: Зарегистрированные основные исходы (время образования сгустка, скорость деградации сгустка) никогда не измерялись; их заменяют фотографии.
   type: null-result
@@ -6023,6 +6165,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0101
 - id: f-design-protocol-prereg-review-prereg-title-general-theme
+  tier: core
+  basis: study-text
   claim_en: 'The study guide notes that the registration title ("Chrono-Regulatory and Biochronal Therapeutics: A Framework for Temporal Regulation in Human Physiology") names a general theme, not plasma, and that the repository cites no published article under that title.'
   claim_ru: 'Путеводитель исследования отмечает, что название регистрации («Chrono-Regulatory and Biochronal Therapeutics: A Framework for Temporal Regulation in Human Physiology») описывает общую тему, а не плазму, и что репозиторий не ссылается ни на одну опубликованную статью с таким названием.'
   type: observation
@@ -6075,6 +6219,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0101
 - id: f-design-protocol-prereg-open-osf-contents-not-verified
+  tier: core
+  basis: study-text
   claim_en: The contents of the OSF registration were not verified against the OSF record; the registration is treated as an external record.
   claim_ru: Содержание регистрации OSF не сверено с записью OSF; регистрация рассматривается как внешняя запись.
   type: review-statement
@@ -6719,13 +6865,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0101
 - id: f-design-protocol-prereg-obs-independent-unit-is-donor
+  tier: core
+  basis: source-text
   claim_en: The study guide states that the independent units of the pilot are the donors (7), not the photographs or the triplets (19 from 5 donors).
   claim_ru: Путеводитель исследования указывает, что независимые единицы пилота — доноры (7), а не фотографии и не триплеты (19 от 5 доноров).
   type: definition
   polarity: positive
   scope_en: Statistical unit of analysis.
   scope_ru: Статистическая единица анализа.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -7099,13 +7247,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0101
 - id: f-design-protocol-prereg-obs-p-value-0027-vs-exact-0024
+  tier: core
+  basis: source-text
   claim_en: The study reports p = 0.027 for the best blinded Gemini run (11 of 19 triplets picking channel 19) next to a one-sided binomial test against 1/3, but the exact one-sided binomial probability for 11 of 19 at 1/3 is 0.024; no original analysis script computes the 0.027.
   claim_ru: Исследование приводит p = 0,027 для лучшего ослеплённого прогона Gemini (11 из 19 триплетов с выбором канала 19) рядом с односторонним биномиальным тестом против 1/3, но точная односторонняя биномиальная вероятность для 11 из 19 при 1/3 равна 0,024; ни один исходный скрипт анализа не вычисляет 0,027.
   type: observation
   polarity: positive
   scope_en: One run, 19 triplets from 5 donors; uncorrected for multiple testing.
   scope_ru: Один прогон, 19 триплетов от 5 доноров; без поправки на множественные сравнения.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -7159,13 +7309,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0101
 - id: f-design-protocol-prereg-obs-blind-map-fixed-letter-b-is-ch19
+  tier: core
+  basis: source-text
   claim_en: The blinded prompts use a fixed letter map (A control, B channel 19, C channel 21) that no run shuffles, so a preference of a model for letter B is confounded with channel 19.
   claim_ru: В ослеплённых промптах карта букв фиксирована (A контроль, B канал 19, C канал 21), ни один прогон её не перемешивает, поэтому предпочтение моделью буквы B смешивается с каналом 19.
   type: observation
   polarity: positive
   scope_en: All blinded LLM runs.
   scope_ru: Все ослеплённые прогоны LLM.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -7631,13 +7783,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
 - id: f-donor-sessions-hub-ch19-clot-count
+  tier: core
+  basis: source-text
   claim_en: The hub reports a mean clot count by channel of 8.92 in control, 5.64 in channel 19 (-37 %) and 8.69 in channel 21 (-3 %).
   claim_ru: 'Хаб сообщает среднее число сгустков по каналам: 8,92 в контроле, 5,64 в канале 19 (-37 %) и 8,69 в канале 21 (-3 %).'
   type: correlation
   polarity: positive
   scope_en: Hub summary table; the unit of count, the method (probably computer vision on photographs) and the number of donors behind it are not stated in that table; no raw counts, spread or test
   scope_ru: Сводная таблица хаба; единица подсчёта, метод (вероятно, компьютерное зрение по фотографиям) и число доноров в этой таблице не указаны; нет ни сырых значений, ни разброса, ни теста
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: case-series
   evidence:
@@ -7652,6 +7806,10 @@ findings:
   - source: exp-cv-ml-per-photo-results
     locator: original_research/data/README.md:39
     quote: '| Ch21 (−3%) | 8.69 |'
+    relation: supports
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:75
+    quote: '| Clot count (mean) | **8.92** | **5.64** | **8.69** | **−36.8%** | −2.6% |'
     relation: supports
   independence:
     independent_sources: 0
@@ -7995,19 +8153,29 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
 - id: f-donor-sessions-hub-gemini-ch19-significant
+  tier: core
+  basis: source-text
   claim_en: The hub reports that a Gemini LLM analysis gave 57.9 % for channel 19 with p = 0.027 and calls it significant.
   claim_ru: Хаб сообщает, что анализ Gemini дал для канала 19 значение 57,9 % при p = 0,027 и называет результат значимым.
   type: correlation
   polarity: positive
   scope_en: One LLM, 7 donors; the hub does not say which test, what the 57.9 % measures (likely a hit rate of picking channel 19 among three arms), or whether the p-value was corrected for the many analyses run
   scope_ru: Одна LLM, 7 доноров; хаб не говорит, какой тест применён, что именно измеряют 57,9 % (вероятно, доля выбора канала 19 среди трёх групп) и вводилась ли поправка на множество проведённых анализов
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: case-series
   evidence:
   - source: report-2026-03-12-comparative-llm
     locator: original_research/data/README.md:130
     quote: '| Gemini LLM | 57.9% ch19 | p = 0.027 |'
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:114
+    quote: '| **Gemini 2.5** | 1 | 19 | 11 | 5 | 3 | **57.9%** | Full |'
+    relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:233
+    quote: For comparison, Gemini's 11/19 (57.9%) gives p = 0.027 (significant at 5%)
     relation: supports
   independence:
     independent_sources: 0
@@ -10607,13 +10775,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
 - id: f-early-reports-and-planned-work-cv-clot-count-ch19-minus-37
+  tier: core
+  basis: source-text
   claim_en: The automated clot detector (SAM-2 plus OpenCV) counted a mean of 5.64 clots per channel 19 photo against 8.92 for control (-36.8%), and a total clot area 42.2% smaller than control; channel 21 clot count was 8.69 (-2.6%).
   claim_ru: Автоматический детектор сгустков (SAM-2 и OpenCV) насчитал в среднем 5,64 сгустка на фото канала 19 против 8,92 в контроле (-36,8 %), а суммарная площадь сгустков меньше контроля на 42,2 %; в канале 21 — 8,69 (-2,6 %).
   type: observation
   polarity: positive
   scope_en: 13 control, 14 channel 19, 13 channel 21 photos; smartphone, mixed angles
   scope_ru: 13 контрольных, 14 фото канала 19, 13 фото канала 21; смартфон, разные ракурсы
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: case-series
   evidence:
@@ -10725,13 +10895,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
 - id: f-early-reports-and-planned-work-interp-fewer-clots-means-faster-lysis
+  tier: core
+  basis: source-text
   claim_en: 'The study interprets the 37% lower clot count and 42% smaller clot area in channel 19 as support for the accelerated-time hypothesis: clots pass through formation, maturation and lysis faster, so most have already broken down at fixation.'
   claim_ru: 'Исследование трактует на 37 % меньшее число сгустков и на 42 % меньшую площадь в канале 19 как подтверждение гипотезы ускоренного времени: сгустки быстрее проходят образование, созревание и лизис, и к моменту фиксации большая часть уже разрушена.'
   type: mechanism
   polarity: positive
   scope_en: Interpretation of the CV clot detector output, 40 photos
   scope_ru: Трактовка вывода CV-детектора сгустков, 40 фото
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: theoretical
   evidence:
@@ -10989,13 +11161,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
 - id: f-early-reports-and-planned-work-claim-statistically-distinguishable
+  tier: core
+  basis: source-text
   claim_en: The AI report states that the automated analysis found "statistically distinguishable patterns" between the three groups, while the same report reports no significance test and says significance needs at least 30 patients.
   claim_ru: ИИ-отчёт утверждает, что автоматический анализ нашёл «статистически различимые паттерны» между тремя группами, при этом тот же отчёт не приводит ни одного теста значимости и говорит, что для значимости нужно не менее 30 пациентов.
   type: review-statement
   polarity: positive
   scope_en: Seven patients, 40 photos, no p-values in the report
   scope_ru: Семь пациентов, 40 фото, в отчёте нет p-значений
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: case-series
   evidence:
@@ -11091,13 +11265,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
 - id: f-early-reports-and-planned-work-antibiotics-patients-artifact
+  tier: core
+  basis: source-text
   claim_en: The 2026-02-25 report lists two patients on antibiotics as a possible artefact of accelerated clotting, and the 2026-02-26 report links fast coagulation during collection in patient 03 to antibiotics; the plasma protocol excludes donors who took antibiotics in the last 14 days.
   claim_ru: Отчёт от 25.02.2026 называет двух пациентов на антибиотиках возможным источником артефакта ускоренного свёртывания, а отчёт от 26.02.2026 связывает быстрое свёртывание при заборе у пациента 03 с антибиотиками; протокол плазмы исключает доноров, принимавших антибиотики в последние 14 дней.
   type: observation
   polarity: negative
   scope_en: Two of seven donors, no donor-level data shown
   scope_ru: Два из семи доноров, данных по донорам нет
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: case-series
   evidence:
@@ -11147,13 +11323,15 @@ findings:
   - Связь антибиотиков и быстрого свёртывания в отчёте - собственная гипотеза.
   - Исключение по протоколу не применялось к этим двум донорам.
 - id: f-early-reports-and-planned-work-no-biochemical-data-in-early-report
+  tier: core
+  basis: source-text
   claim_en: The early AI analysis is based solely on visual features of photographs and has no biochemical data.
   claim_ru: Ранний ИИ-анализ основан только на визуальных признаках фотографий и не содержит биохимических данных.
   type: observation
   polarity: negative
   scope_en: Report of 2026-02-25
   scope_ru: Отчёт от 2026-02-25
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -12145,13 +12323,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
 - id: f-early-reports-and-planned-work-llm-not-blinded-context-given
+  tier: core
+  basis: source-text
   claim_en: The LLM rater received the experiment context (channel meanings and expected effects), which the study itself says may introduce confirmation bias.
   claim_ru: LLM-оценщик получил контекст эксперимента (смысл каналов и ожидаемые эффекты), что, по словам самого исследования, может вносить смещение подтверждения.
   type: method
   polarity: negative
   scope_en: All LLM vision results of the 2026-02-26 report
   scope_ru: Все результаты LLM vision отчёта от 2026-02-26
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -12197,13 +12377,15 @@ findings:
   - Все 14 батчей получили одинаковые инструкции.
   - Собственное предупреждение отчёта о предвзятости точно.
 - id: f-early-reports-and-planned-work-llm-single-model-no-interrater
+  tier: core
+  basis: source-text
   claim_en: In the 2026-02-26 LLM vision report only one model (Claude Opus 4.6) rated the photos and no inter-rater reliability metric exists; multi-model consensus is listed as pending.
   claim_ru: В отчёте LLM vision от 26.02.2026 фото оценивала только одна модель (Claude Opus 4.6), метрики согласия оценщиков нет; консенсус нескольких моделей указан как ожидаемый.
   type: method
   polarity: negative
   scope_en: LLM vision results of the 2026-02-26 report only; later reports use several providers
   scope_ru: Только результаты LLM vision отчёта от 26.02.2026; поздние отчёты используют нескольких провайдеров
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -12249,13 +12431,15 @@ findings:
   - '''Использован только Claude Opus 4.6'' относится к классификации 101 фото.'
   - Более поздние провайдеры - отдельные анализы.
 - id: f-early-reports-and-planned-work-llm-small-sample-no-significance-test
+  tier: core
+  basis: source-text
   claim_en: The LLM vision report states that with 7 donors and 55 single-channel photos, statistical significance testing is not applicable.
   claim_ru: Отчёт LLM vision сообщает, что при 7 донорах и 55 одноканальных фото проверка статистической значимости неприменима.
   type: method
   polarity: negative
   scope_en: 7 donors, 55 photos
   scope_ru: 7 доноров, 55 фото
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -12297,13 +12481,15 @@ findings:
   - 7 доноров и 55 одноканальных фото - числа этого отчёта.
   - Утверждение относится лишь к LLM vision анализу.
 - id: f-early-reports-and-planned-work-cv-segment-analysis-rejected-95-false-positive
+  tier: core
+  basis: source-text
   claim_en: 'The classical CV segment analysis (SAM-2 plus HSV) is rejected by the later report: 95% or more false positives, glass tube walls detected as plasma, and an IoU of 48%; its clot counts (control 8.9, channel 19 5.6, channel 21 8.7) are called counter-intuitive and driven by glass artefacts.'
   claim_ru: 'Классический CV-анализ сегментов (SAM-2 и HSV) отвергнут поздним отчётом: 95 % и более ложных срабатываний, стенки стеклянных пробирок распознаны как плазма, IoU 48 %; его числа сгустков (контроль 8,9, канал 19 5,6, канал 21 8,7) названы контринтуитивными и вызванными артефактами стекла.'
   type: null-result
   polarity: negative
   scope_en: The 40-photo CV pipeline; no per-photo validation data are shown in this file
   scope_ru: Конвейер CV на 40 фото; в этом файле нет данных валидации по фото
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: case-series
   evidence:
@@ -12453,13 +12639,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
 - id: f-early-reports-and-planned-work-issue5-fibrinogen-clot-area-r-072
+  tier: core
+  basis: source-text
   claim_en: Issue 5 reports a preliminary correlation between fibrinogen level and clot area (higher fibrinogen, larger clots) with r = 0.72, without sample size, p-value, data files or the sample unit; fibrinogen is listed as still in progress.
   claim_ru: Задача 5 сообщает предварительную корреляцию уровня фибриногена с площадью сгустка (выше фибриноген — больше сгустки) с r = 0,72 без объёма выборки, p-значения, файлов данных и единицы наблюдения; фибриноген при этом указан как ещё в работе.
   type: correlation
   polarity: positive
   scope_en: Samples and n not stated; preliminary
   scope_ru: Образцы и n не указаны; предварительно
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: observational
   evidence:
@@ -12517,13 +12705,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
 - id: f-early-reports-and-planned-work-issue5-ddimer-only-ch19-elevated
+  tier: core
+  basis: source-text
   claim_en: Issue 5 states that only channel 19 shows elevated D-dimer and that this confirms the visual lysis detection, with no values, units, reference range or number of samples given.
   claim_ru: Задача 5 утверждает, что повышенный D-димер показывает только канал 19 и что это подтверждает визуальное обнаружение лизиса, при этом не приведены значения, единицы, референсный диапазон и число образцов.
   type: correlation
   polarity: positive
   scope_en: Samples and n not stated; D-dimer marked "In Progress"
   scope_ru: Образцы и n не указаны; D-димер отмечен как «В Производстве»
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: observational
   evidence:
@@ -12958,13 +13148,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
 - id: f-issues-protocol-and-publication-ch19-clot-count-minus-37
+  tier: core
+  basis: source-text
   claim_en: Channel 19 samples show 37% fewer clots than control (mean clot count 5.64 vs 8.92).
   claim_ru: В образцах канала 19 на 37% меньше сгустков, чем в контроле (среднее число сгустков 5,64 против 8,92).
   type: observation
   polarity: positive
   scope_en: 'Photo-based analysis of plasma tubes from 7 donors (40 labelled single-channel photos: 13 control, 14 channel 19, 13 channel 21); no biochemical data; no test statistics reported for this comparison'
   scope_ru: 'Анализ фотографий пробирок с плазмой от 7 доноров (40 маркированных одноканальных фото: 13 контроль, 14 канал 19, 13 канал 21); биохимических данных нет; статистики критериев для этого сравнения не приведено'
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: case-series
   evidence:
@@ -13017,13 +13209,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
 - id: f-issues-protocol-and-publication-ch19-clot-area-minus-42
+  tier: core
+  basis: source-text
   claim_en: Channel 19 samples show 42% smaller total clot area than control (0.52% vs 0.90%).
   claim_ru: В образцах канала 19 общая площадь сгустков на 42% меньше, чем в контроле (0,52% против 0,90%).
   type: observation
   polarity: positive
   scope_en: 'Photo-based analysis of plasma tubes from 7 donors (40 labelled single-channel photos: 13 control, 14 channel 19, 13 channel 21); no biochemical data; no test statistics reported for this comparison'
   scope_ru: 'Анализ фотографий пробирок с плазмой от 7 доноров (40 маркированных одноканальных фото: 13 контроль, 14 канал 19, 13 канал 21); биохимических данных нет; статистики критериев для этого сравнения не приведено'
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: case-series
   evidence:
@@ -13076,13 +13270,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
 - id: f-issues-protocol-and-publication-ch19-only-lysis-one-case
+  tier: core
+  basis: source-text
   claim_en: 'Lysis (clot decomposition) appears in channel 19 only: 1 case, against 0 in control and 0 in channel 21.'
   claim_ru: 'Лизис (разложение сгустка) виден только в канале 19: 1 случай против 0 в контроле и 0 в канале 21.'
   type: observation
   polarity: positive
   scope_en: One lysis case in 40 labelled single-channel photos
   scope_ru: Один случай лизиса на 40 маркированных одноканальных фото
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: case-series
   evidence:
@@ -13189,13 +13385,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
 - id: f-issues-protocol-and-publication-ch21-clot-count-unchanged
+  tier: core
+  basis: source-text
   claim_en: Channel 21 shows no change in clot count against control (8.69 vs 8.92, -3%).
   claim_ru: В канале 21 число сгустков не отличается от контроля (8,69 против 8,92, -3%).
   type: null-result
   polarity: 'null'
   scope_en: 'Photo-based analysis of plasma tubes from 7 donors (40 labelled single-channel photos: 13 control, 14 channel 19, 13 channel 21); no biochemical data; no test statistics reported for this comparison'
   scope_ru: 'Анализ фотографий пробирок с плазмой от 7 доноров (40 маркированных одноканальных фото: 13 контроль, 14 канал 19, 13 канал 21); биохимических данных нет; статистики критериев для этого сравнения не приведено'
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: case-series
   evidence:
@@ -13560,13 +13758,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
 - id: f-issues-protocol-and-publication-hypothesis-supported
+  tier: core
+  basis: source-text
   claim_en: 'The master protocol declares the hypothesis supported: hyperbolic field exposure produces measurable, distinguishable effects on plasma coagulation dynamics, consistent with temporal modulation.'
   claim_ru: 'Мастер-протокол объявляет гипотезу подтверждённой: воздействие гиперболического поля даёт измеримые, различимые эффекты на динамику свёртывания плазмы, согласующиеся с временной модуляцией.'
   type: causal
   polarity: positive
   scope_en: 7 donors, photo-derived metrics only, no biochemical data, no inferential statistics reported for the group comparison; the same document lists 'statistical significance requires ≥30 patients'
   scope_ru: '7 доноров, только метрики по фото, биохимии нет, выводных статистик для сравнения групп не приведено; тот же документ указывает: «статистическая значимость требует ≥30 пациентов»'
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: case-series
   evidence:
@@ -13743,13 +13943,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
 - id: f-issues-protocol-and-publication-limitation-small-sample-significance
+  tier: core
+  basis: source-text
   claim_en: The master protocol issue states that statistical significance requires at least 30 patients against its sample of 7 patients and 40 single-channel photos; its own recommendation in the same section targets at least 20 patients.
   claim_ru: Мастер-протокол указывает, что для статистической значимости нужно не менее 30 пациентов, тогда как выборка — 7 пациентов и 40 одноканальных фото; его же рекомендация в том же разделе ставит цель не менее 20 пациентов.
   type: observation
   polarity: negative
   scope_en: Own limitation of the master protocol
   scope_ru: Собственное ограничение мастер-протокола
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -13797,13 +13999,15 @@ findings:
   - Выборка - 7 пациентов и 40 одноканальных фото.
   - Оба порога указаны в одном issue.
 - id: f-issues-protocol-and-publication-limitation-visual-only-no-biochem
+  tier: core
+  basis: source-text
   claim_en: The master protocol issue states that its analysis rests solely on visual features with no biochemical data, and recommends adding at least a basic panel and fibrinogen.
   claim_ru: Мастер-протокол указывает, что анализ основан только на визуальных признаках без биохимических данных, и рекомендует добавить как минимум базовую панель и фибриноген.
   type: observation
   polarity: negative
   scope_en: Own limitation of the master protocol
   scope_ru: Собственное ограничение мастер-протокола
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -13851,13 +14055,15 @@ findings:
   - Ограничение верно для всех анализов issue.
   - '''Базовая панель + фибриноген'' - минимум.'
 - id: f-issues-protocol-and-publication-limitation-photo-angles-noise
+  tier: core
+  basis: source-text
   claim_en: Non-standardised photo angles add noise to absolute metrics; the study holds that relative comparisons remain valid.
   claim_ru: Нестандартизированные углы съёмки добавляют шум в абсолютные метрики; исследование считает относительные сравнения допустимыми.
   type: observation
   polarity: negative
   scope_en: Own limitation; 'relative comparisons valid' is an unproved assumption
   scope_ru: Собственное ограничение; «относительные сравнения допустимы» — недоказанное допущение
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -13905,13 +14111,15 @@ findings:
   falsifiable_by_en: A standardised photo set, or a test showing relative comparisons are also distorted by angle, would refute or qualify the claim.
   falsifiable_by_ru: Стандартизированный набор фото либо тест, показывающий, что относительные сравнения тоже искажены углом, опроверг бы или уточнил бы утверждение.
 - id: f-issues-protocol-and-publication-limitation-antibiotics-two-patients
+  tier: core
+  basis: source-text
   claim_en: The master protocol issue lists two of its seven patients as on antibiotics, notes possible artefacts of accelerated clotting, and recommends excluding such patients; the plasma protocol already excludes antibiotics in the last 14 days.
   claim_ru: Мастер-протокол отмечает, что двое из семи пациентов принимали антибиотики, указывает на возможные артефакты ускоренного свёртывания и рекомендует исключать таких пациентов; протокол плазмы уже исключает приём антибиотиков в последние 14 дней.
   type: observation
   polarity: negative
   scope_en: Own limitation; the identity of the two patients is not given in these files
   scope_ru: Собственное ограничение; в этих файлах не указано, кто эти двое
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -14186,13 +14394,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
 - id: f-issues-protocol-and-publication-gemini-25-flash-accuracy-57-9
+  tier: core
+  basis: source-text
   claim_en: The publication issue reports that Gemini 2.5 Flash reaches 57.9% 'accuracy' (p=0.027) against a 33% chance level and calls it statistically significant; the figure is one blinded run in which the model picked the channel 19 tube in 11 of 19 triplets.
   claim_ru: Задача о публикации сообщает, что Gemini 2.5 Flash достигает «точности» 57,9% (p=0,027) при случайном уровне 33%, и называет это статистически значимым; за цифрой стоит один ослеплённый прогон, где модель выбрала пробирку канала 19 в 11 из 19 триплетов.
   type: observation
   polarity: positive
   scope_en: One blinded comparative run, 19 triplets from 5 donors; 'accuracy' is the channel 19 win rate; no correction for the several models tried; the exact one-sided binomial for 11/19 at 1/3 is 0.024, not 0.027
   scope_ru: Один ослеплённый сравнительный прогон, 19 триплетов от 5 доноров; «точность» — доля побед канала 19; поправки на несколько опробованных моделей нет; точный односторонний биномиальный p для 11/19 при 1/3 равен 0,024, а не 0,027
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -14249,13 +14459,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
 - id: f-issues-protocol-and-publication-dinov2-linear-probe-47-4-not-significant
+  tier: core
+  basis: source-text
   claim_en: The study reports that a DINOv2 linear probe picks the channel 19 sample in 47.4% of sets (9 of 19, one-sided binomial p=0.15) and labels this suggestive; it is not significant at the 0.05 level.
   claim_ru: Исследование сообщает, что линейный зонд DINOv2 выбирает образец канала 19 в 47,4% наборов (9 из 19, односторонний биномиальный p=0,15), и называет это «наводящим»; на уровне 0,05 результат незначим.
   type: null-result
   polarity: 'null'
   scope_en: Linear probe on the same small photo set
   scope_ru: Линейный пробинг на том же малом наборе фото
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -14369,13 +14581,15 @@ findings:
   falsifiable_by_en: Raw batch result files showing a channel 19 count other than 7 of 15 (GPT-5) or 8 of 15 (Perplexity) would refute the reported figures.
   falsifiable_by_ru: Сырые файлы пакетных результатов с числом побед канала 19, отличным от 7 из 15 (GPT-5) или 8 из 15 (Perplexity), опровергли бы приведённые цифры.
 - id: f-issues-protocol-and-publication-medical-models-at-chance
+  tier: core
+  basis: source-text
   claim_en: The study reports chance-level results for BiomedCLIP (36.8%) and SigLIP2 zero-shot (26-37%; a general CV model in the study's table), and calls MedSigLIP out-of-distribution.
   claim_ru: Исследование сообщает результаты на уровне случайности для BiomedCLIP (36,8%) и SigLIP2 zero-shot (26-37%; в таблице исследования это общая CV-модель) и называет MedSigLIP вне распределения.
   type: null-result
   polarity: 'null'
   scope_en: Same photo set; chance level 33% is used by the study
   scope_ru: Тот же набор фото; исследование использует случайный уровень 33%
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -14433,13 +14647,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
 - id: f-issues-protocol-and-publication-llm-signal-not-proof-of-effect
+  tier: core
+  basis: source-text
   claim_en: 'The study''s own conclusion on the model results: multiple architectures give 46-58% accuracy against about 33% chance; this is ''not proof of effect, but reproducible signal across different models''.'
   claim_ru: 'Собственный вывод исследования по результатам моделей: разные архитектуры дают точность 46-58% при случайном уровне около 33%; это «не доказательство эффекта, но воспроизводимый сигнал на разных моделях».'
   type: review-statement
   polarity: positive
   scope_en: FAQ Q5 of the publication issue; accuracy figures come from the same 5 patients / 19 triplets
   scope_ru: Q5 в задаче о публикации; цифры точности получены на тех же 5 пациентах / 19 триплетах
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:

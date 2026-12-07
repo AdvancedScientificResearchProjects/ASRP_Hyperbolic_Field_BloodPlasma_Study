@@ -251,6 +251,23 @@ sources:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+  appraisal:
+    basis: full-text
+    design: case-series
+    n: 101
+    control: 'yes'
+    blinding: none
+    preregistered: 'no'
+    coi: 'yes'
+    effect:
+      size: mean detector clot count 5.64 (ch19) vs 8.92 (control) vs 8.69 (ch21); clot area 0.52% vs 0.90% vs 0.58%
+      p: null
+    level: E0
+    citation_fidelity: matches
+    notes_en: 'Read the data hub README (clot-count and clot-area tables) and the machine output folder: 101 per-photo model files and all_results.json (101 entries of embedding norms and zero-shot label scores). The tables repeat the 2026-02-25 report numbers exactly. The clot detector behind them is rejected by the study''s own later report (95%+ false positives), no raw clot counts per photo are in the hub table, the analyst knew the channel, and photos are not independent units (7 donors).'
+    notes_ru: 'Прочитан README хаба данных (таблицы числа и площади сгустков) и папка машинных результатов: 101 файл по фото и all_results.json (101 запись с нормами эмбеддингов и оценками zero-shot). Таблицы точно повторяют числа отчёта от 25.02.2026. Детектор сгустков за ними отвергнут более поздним отчётом самого исследования (95%+ ложных срабатываний), в таблице хаба нет сырых счётов по фото, аналитик знал канал, а фото не независимы (7 доноров).'
+    appraised_by: agent:sonnet:run-hyperbolic-blood-plasma-0801
+    appraised_at: '2026-12-07'
 - id: exp-all-patients-json
   kind: dataset
   title: Merged per-donor structured analysis (processed/en/all_patients.json)
@@ -301,6 +318,23 @@ sources:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+  appraisal:
+    basis: full-text
+    design: case-series
+    n: 40
+    control: 'yes'
+    blinding: none
+    preregistered: 'no'
+    coi: 'yes'
+    effect:
+      size: clot count -36.8% and total clot area -42.2% in ch19 vs control; ch21 -2.6% and -35.3%
+      p: null
+    level: E0
+    citation_fidelity: matches
+    notes_en: Read the whole report. It compares 40 labelled single-channel photos from 7 donors (13 control, 14 ch19, 13 ch21) with an automated SAM-2 plus OpenCV clot detector, SigLIP2 zero-shot scores and texture metrics. It states 'statistically distinguishable patterns' but gives no test, no variance and no confidence interval; its own limits section asks for 30 or more patients and notes 2 donors on antibiotics, no biochemistry and non-standard angles. The findings quote its numbers accurately.
+    notes_ru: Прочитан весь отчёт. Сравниваются 40 размеченных одноканальных фото 7 доноров (13 контроль, 14 к19, 13 к21) автоматическим детектором сгустков SAM-2 + OpenCV, оценками SigLIP2 zero-shot и текстурными метриками. Заявлены «статистически различимые паттерны», но нет ни теста, ни разброса, ни доверительного интервала; в ограничениях нужны 30+ пациентов, указаны 2 донора на антибиотиках, нет биохимии и углы съёмки нестандартны. Находки цитируют числа точно.
+    appraised_by: agent:sonnet:run-hyperbolic-blood-plasma-0801
+    appraised_at: '2026-12-07'
 - id: report-2026-02-26-llm-vision
   kind: own-publication
   title: Blood Plasma Coagulation Analysis Report, v2.0 (2026-02-26, Claude Opus 4.6 direct vision)
@@ -326,6 +360,23 @@ sources:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+  appraisal:
+    basis: full-text
+    design: case-series
+    n: 55
+    control: 'yes'
+    blinding: none
+    preregistered: 'no'
+    coi: 'yes'
+    effect:
+      size: photos with clots ch19 78% vs control 65% vs ch21 41% (55 single-channel photos); one lysis photo, in ch19
+      p: null
+    level: E0
+    citation_fidelity: matches
+    notes_en: Read the whole report. One LLM (Claude Opus 4.6) rated 101 photographs with the channel meanings and expected effects in the prompt; the 55 single-channel photos include 15 whose channel was inferred from EXIF time proximity. The report itself states it is not blinded, single-model, has no inter-rater measure and that significance testing is not applicable; it also rejects the earlier CV clot detector (95%+ false positives). Its conclusion 'supports the hypothesis' goes beyond this design; the findings quote what it says.
+    notes_ru: 'Прочитан весь отчёт. Одна LLM (Claude Opus 4.6) оценила 101 фото, получив в промпте смысл каналов и ожидаемый эффект; в 55 одноканальных фото 15 имеют канал, выведенный по близости времени EXIF. Отчёт сам указывает: нет ослепления, одна модель, нет межэкспертной оценки, проверка значимости неприменима; он также отвергает прежний CV-детектор (95%+ ложных срабатываний). Вывод «поддерживает гипотезу» выходит за рамки такого дизайна; находки цитируют сказанное.'
+    appraised_by: agent:sonnet:run-hyperbolic-blood-plasma-0801
+    appraised_at: '2026-12-07'
 - id: report-2026-02-26-cv-ml-comparison
   kind: own-publication
   title: CV/ML comparison note (2026-02-26)
@@ -351,6 +402,23 @@ sources:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+  appraisal:
+    basis: full-text
+    design: case-series
+    n: 40
+    control: 'yes'
+    blinding: none
+    preregistered: 'no'
+    coi: 'yes'
+    effect:
+      size: clot count ch19 -36.77%, clot area -42.18%; SigLIP2 top stage 'none' in all three groups
+      p: null
+    level: E0
+    citation_fidelity: matches
+    notes_en: Read the whole 68-line auto-generated summary (2026-02-25 run). It repeats the clot-count and area deltas of the 2026-02-25 report and adds that the top SigLIP2 stage is 'none' for control, ch19 and ch21, so its own hypothesis check expects lysis or late stage for ch19 and finds none. It has no test and no uncertainty; it is a machine log, not an analysis.
+    notes_ru: Прочитана вся автоматическая сводка (68 строк, запуск 25.02.2026). Она повторяет дельты числа и площади сгустков из отчёта от 25.02.2026 и добавляет, что верхняя стадия SigLIP2 — «none» для контроля, к19 и к21; собственная проверка гипотезы ждёт для к19 лизис или поздние стадии и их не находит. Нет ни теста, ни неопределённости; это машинный журнал, а не анализ.
+    appraised_by: agent:sonnet:run-hyperbolic-blood-plasma-0801
+    appraised_at: '2026-12-07'
 - id: report-2026-03-12-comparative-llm
   kind: own-publication
   title: 'Multi-Provider Comparative LLM Vision Analysis: Blood Plasma Coagulation, v5.1 (2026-03-12)'
@@ -376,6 +444,23 @@ sources:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+  appraisal:
+    basis: full-text
+    design: case-series
+    n: 19
+    control: 'yes'
+    blinding: single
+    preregistered: 'no'
+    coi: 'yes'
+    effect:
+      size: Gemini picked ch19 in 11 of 19 triplets (57.9%) vs 33.3% chance; Perplexity 36.4%, Groq 33.3%, GPT-5 23.6%
+      p: 0.027
+    level: E0
+    citation_fidelity: matches
+    notes_en: 'Read the whole report (v5.1). Five LLM providers were run blinded (A/B/C) on 19 triplets from 5 donors, plus multi-tube and batch modes; the models are blind to the channel but the analysts are not, and the label order is fixed (A control, B ch19, C ch21), so letter B equals ch19. Only one Gemini run (11 of 19) clearly exceeds chance; I recomputed the exact one-sided binomial p at 0.024 (report: 0.027, method not stated); GPT-5 and Groq sit at or below chance. Mistral is at 512 px, versions 1.0-3.0 had a resizing bug, and the conclusion ''consistently identified'' is stronger than its own table. Level lowered to E0 on second reading: the only above-chance run is confounded by the fixed letter order, so the report shows no valid test of an effect. The findings quote the tables correctly.'
+    notes_ru: 'Прочитан весь отчёт (v5.1). Пять LLM-провайдеров запущены вслепую (A/B/C) на 19 триплетах 5 доноров, плюс режимы multi-tube и batch; модели не знают канал, аналитики знают, порядок меток фиксирован (A контроль, B к19, C к21), поэтому буква B равна к19. Заметно выше случайного только один запуск Gemini (11 из 19); точное одностороннее биномиальное p я пересчитал: 0,024 (в отчёте 0,027, метод не указан); GPT-5 и Groq на уровне случайного или ниже. Mistral на 512 px, в версиях 1.0-3.0 была ошибка уменьшения, а вывод «стабильно определяется» сильнее собственной таблицы. Уровень снижен до E0 при повторном чтении: единственный запуск выше случайного смешан с фиксированным порядком букв, поэтому отчёт не показывает валидной проверки эффекта. Находки цитируют таблицы верно.'
+    appraised_by: agent:sonnet:run-hyperbolic-blood-plasma-0801
+    appraised_at: '2026-12-07'
 - id: report-2026-03-14-cv-ml
   kind: own-publication
   title: 'Computer Vision & ML Model Analysis: Blood Plasma Coagulation (2026-03-14)'
@@ -401,6 +486,23 @@ sources:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+  appraisal:
+    basis: full-text
+    design: case-series
+    n: 19
+    control: 'yes'
+    blinding: single
+    preregistered: 'no'
+    coi: 'yes'
+    effect:
+      size: DINOv2-large linear probe picked ch19 in 9 of 19 sets (47.4%) vs 33.3% chance; zero-shot models 26-37%
+      p: 0.1462
+    level: E1
+    citation_fidelity: matches
+    notes_en: Read the whole report. CV models (DINOv2-large probe with leave-one-set-out CV, SigLIP2, BiomedCLIP) were run on the same 19 triplets (5 donors, 67 labelled photos); models do not see the channel, labels come from the protocol. No CV model reaches p<0.05 (best 0.1462, which I recomputed and confirm); the authors call the probe result 'suggestive but inconclusive', and cropping to the plasma removes the signal (47.8% to 34.3%), pointing to tube context. It is the most careful source in the corner, with limits stated (19 sets, no human ground truth).
+    notes_ru: Прочитан весь отчёт. CV-модели (линейный пробник DINOv2-large с leave-one-set-out, SigLIP2, BiomedCLIP) запущены на тех же 19 триплетах (5 доноров, 67 размеченных фото); модели не видят канал, метки берутся из протокола. Ни одна CV-модель не достигает p<0,05 (лучшее 0,1462 — я пересчитал и подтверждаю); авторы называют результат пробника «наводящим, но неубедительным», а обрезка до плазмы убирает сигнал (47,8% до 34,3%), что указывает на контекст пробирки. Это самый аккуратный источник корпуса, ограничения названы (19 наборов, нет эталона эксперта).
+    appraised_by: agent:sonnet:run-hyperbolic-blood-plasma-0801
+    appraised_at: '2026-12-07'
 - id: experiment-protocol-summary
   kind: own-publication
   title: 'Experiment Protocol: Hyperbolic Field Blood Plasma Study (summary)'
@@ -451,6 +553,23 @@ sources:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+  appraisal:
+    basis: full-text
+    design: n/a
+    n: 7
+    control: 'yes'
+    blinding: none
+    preregistered: 'no'
+    coi: 'yes'
+    effect:
+      size: reported ch19 clots -37%, area -42%, one lysis case; no inferential test
+      p: null
+    level: E0
+    citation_fidelity: matches
+    notes_en: Read the whole master protocol (bilingual). It describes the protocol (7 donors, control 1.5 m from emitters, channels 19 and 21), the analysis pipeline and the results table copied from the first CV report, then declares 'Hypothesis Supported' on descriptive differences with no test. Its limits section admits that significance needs 30 or more patients, that there is no biochemistry and that 2 donors took antibiotics. It also states anticoagulant-free tubes and 35-40 min per channel, which other protocol documents contradict.
+    notes_ru: 'Прочитан весь мастер-протокол (двуязычный). Описаны протокол (7 доноров, контроль в 1,5 м от излучателей, каналы 19 и 21), конвейер анализа и таблица результатов, скопированная из первого CV-отчёта; затем заявлено «Гипотеза подтверждена» по описательным различиям без теста. В ограничениях признано: для значимости нужно 30+ пациентов, нет биохимии, 2 донора принимали антибиотики. Указаны пробирки без антикоагулянта и 35-40 мин на канал, чему противоречат другие документы протокола.'
+    appraised_by: agent:sonnet:run-hyperbolic-blood-plasma-0801
+    appraised_at: '2026-12-07'
 - id: issue-2-program-hub
   kind: own-publication
   title: 'ASRP Hyperbolic Field Research Program 2026-2027: Master Project Hub (issue 2)'
@@ -501,6 +620,20 @@ sources:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+  appraisal:
+    basis: full-text
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: 'no'
+    coi: 'yes'
+    level: E0
+    citation_fidelity: matches
+    notes_en: Read the whole document. It is a prescriptive protocol (screening with no antibiotics for 14 days and signed consent, EDTA tubes, 3000 rpm for 10 min, 30 min exposure, time-lapse every 5 min, PT, APTT, fibrinogen, D-dimer and platelet count, blinded LLM analysis, ANOVA) marked 'Complete' and opened 2026-03-18, after all donor sessions. It states what should be done, not what was done, and several steps disagree with the data logs; it holds no results.
+    notes_ru: Прочитан весь документ. Это предписывающий протокол (скрининг без антибиотиков 14 дней и подписанное согласие, пробирки ЭДТА, 3000 об/мин 10 мин, экспозиция 30 мин, покадровая съёмка каждые 5 мин, ПВ, АЧТВ, фибриноген, D-димер и тромбоциты, слепой анализ LLM, ANOVA) со статусом «Завершено», открытый 18.03.2026, после всех сессий доноров. Он говорит, что нужно делать, а не что сделано, и ряд шагов расходится с журналами данных; результатов нет.
+    appraised_by: agent:sonnet:run-hyperbolic-blood-plasma-0801
+    appraised_at: '2026-12-07'
 - id: issue-5-biochem
   kind: own-publication
   title: Biochemical Analysis Integration (issue 5)
@@ -526,6 +659,23 @@ sources:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+  appraisal:
+    basis: full-text
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: 'no'
+    coi: 'yes'
+    effect:
+      size: fibrinogen vs clot area r = 0.72 (reported, no data); D-dimer 'only channel 19 elevated' (no values)
+      p: null
+    level: E0
+    citation_fidelity: matches
+    notes_en: Read the whole issue. It lists PT, APTT and platelet count as 'Complete' and fibrinogen and D-dimer as 'In Progress', yet the data, scripts, results and reports locations are all marked planned, and it reports r = 0.72 and 'only channel 19 shows elevated D-dimer' with no n, no values, no method detail and no data file. These statements cannot be checked and the findings correctly record them as claims without data.
+    notes_ru: Прочитан весь issue. ПВ, АЧТВ и тромбоциты помечены «Завершено», фибриноген и D-димер «В производстве», но расположения данных, скриптов, результатов и отчётов помечены как planned; при этом приведены r = 0,72 и «только канал 19 показывает повышенный D-димер» без n, значений, деталей метода и файла данных. Эти утверждения проверить нельзя; находки верно фиксируют их как заявления без данных.
+    appraised_by: agent:sonnet:run-hyperbolic-blood-plasma-0801
+    appraised_at: '2026-12-07'
 - id: issue-6-timelapse
   kind: own-publication
   title: Time-Lapse Photography System (issue 6)
@@ -576,6 +726,23 @@ sources:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+  appraisal:
+    basis: full-text
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: 'no'
+    coi: 'yes'
+    effect:
+      size: reported Gemini 57.9% (p = 0.027) 'statistically significant'; ch19 clots -37%, area -42% 'ready for publication'
+      p: 0.027
+    level: E0
+    citation_fidelity: matches
+    notes_en: Read the whole issue. It is a publication plan (draft March 2026, journal ASRP.science, expected April-May 2026) plus an FAQ and a 'Key results for publication' block that calls clot count -37%, area -42% and Gemini p = 0.027 'statistically significant'. No test stands behind the clot figures, the Gemini result is one blinded run, and the FAQ says results were 'reproduced across different architectures' although most blinded runs are at or below chance. No manuscript is in it.
+    notes_ru: Прочитан весь issue. Это план публикации (черновик март 2026, журнал ASRP.science, ожидаемо апрель-май 2026), FAQ и блок «Ключевые результаты для публикации», где число сгустков -37%, площадь -42% и p = 0,027 для Gemini названы «статистически значимыми». За цифрами по сгусткам нет теста, результат Gemini — один слепой запуск, а FAQ говорит о воспроизведении «на разных архитектурах», хотя большинство слепых запусков на уровне случайного или ниже. Рукописи нет.
+    appraised_by: agent:sonnet:run-hyperbolic-blood-plasma-0801
+    appraised_at: '2026-12-07'
 - id: study-readme
   kind: own-publication
   title: 'Hyperbolic Field Blood Plasma Study: repository README (current showcase version, EN)'
@@ -601,6 +768,20 @@ sources:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+  appraisal:
+    basis: full-text
+    design: n/a
+    n: 7
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E0
+    citation_fidelity: matches
+    notes_en: 'Read the current root README (showcase version of 2026-11). It is a reader-facing summary of the pilot (7 donors, 101 photographs, blinded runs) that states the limits plainly: no clotting-time, fibrinogen, D-dimer, PT or APTT measurement, fixed A/B/C label order, p = 0.027 labelled as previously ''Significant''. Much of its text repeats the guide pages as excerpts; it adds no data of its own.'
+    notes_ru: 'Прочитан текущий корневой README (витринная версия 2026-11). Это обзор пилота для читателя (7 доноров, 101 фото, слепые запуски) с прямым описанием ограничений: нет измерений времени свёртывания, фибриногена, D-димера, ПВ и АЧТВ, фиксированный порядок меток A/B/C, p = 0,027 ранее помечено «Значимо». Значительная часть текста повторяет страницы руководства как выдержки; собственных данных нет.'
+    appraised_by: agent:sonnet:run-hyperbolic-blood-plasma-0801
+    appraised_at: '2026-12-07'
 - id: study-readme-archive-2026-11-19
   kind: own-publication
   title: 'Hyperbolic Field Blood Plasma Study: previous README (archived 2026-11-19)'
@@ -626,6 +807,23 @@ sources:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+  appraisal:
+    basis: full-text
+    design: n/a
+    n: 7
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    effect:
+      size: clots -37%, area -42%, Gemini 57.9% (p = 0.027) 'Statistically significant', 'reproducible signal across different models'
+      p: 0.027
+    level: E0
+    citation_fidelity: matches
+    notes_en: 'Read the archived pre-showcase README (2026-11-19). It is the self-promotional version: it states preregistration ''before data collection'', lists ''p = 0.027 (Gemini)'' as ''Significant'', copies the clot tables (-37%, -42%) and concludes ''reproducible signal across different models'' although the same page''s own table has no p for GPT-5 and Perplexity batch runs. It is useful as the record of what the study claimed; it is not evidence of an effect.'
+    notes_ru: 'Прочитан архивный README до витрины (2026-11-19). Это версия в рекламном тоне: заявлена предрегистрация «до сбора данных», «p = 0,027 (Gemini)» помечено «Значимо», скопированы таблицы сгустков (-37%, -42%) и сделан вывод о «воспроизводимом сигнале на разных моделях», хотя в таблице той же страницы для пакетных запусков GPT-5 и Perplexity нет p. Полезен как запись того, что заявляло исследование; доказательством эффекта не является.'
+    appraised_by: agent:sonnet:run-hyperbolic-blood-plasma-0801
+    appraised_at: '2026-12-07'
 - id: study-readme-original-research
   kind: own-publication
   title: 'original_research/README.md: data and code overview'
@@ -651,6 +849,20 @@ sources:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+  appraisal:
+    basis: full-text
+    design: n/a
+    n: 7
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E0
+    citation_fidelity: matches
+    notes_en: Read the whole 85-line README of original_research. It is a file-structure index with the donor table (dates 2026-01-24 to 2026-02-07, blood groups, photos per donor 13, 25, 16, 4, 10, 3, 30 = 101, 11 PDF protocols) and the sample ID format (channel 0 control, 19 acceleration, 21 deceleration). It is a bookkeeping record, the table agrees with the other documents, and it contains no result.
+    notes_ru: Прочитан весь README папки original_research (85 строк). Это индекс структуры файлов с таблицей доноров (даты 2026-01-24 — 2026-02-07, группы крови, фото по донорам 13, 25, 16, 4, 10, 3, 30 = 101, 11 PDF-протоколов) и форматом ID образцов (канал 0 контроль, 19 ускорение, 21 замедление). Это учётная запись, таблица согласуется с остальными документами, результатов нет.
+    appraised_by: agent:sonnet:run-hyperbolic-blood-plasma-0801
+    appraised_at: '2026-12-07'
 - id: guide-study
   kind: own-publication
   title: 'Study guide page: The study: hypothesis, design and protocol'
@@ -676,6 +888,20 @@ sources:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+  appraisal:
+    basis: full-text
+    design: n/a
+    n: 7
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E0
+    citation_fidelity: matches
+    notes_en: 'Read the whole page. It is the repository''s own audit-style description of the pilot: 7 donors, split plasma, channels 19 and 21 as labels only, no emitter specification, no clotting-time, fibrinogen, D-dimer, PT or APTT measurement, hypothesis-generating at most; it lists the protocol summary and notes that protocol documents disagree. Its statements match the primary reports and issues I read.'
+    notes_ru: 'Прочитана вся страница. Это аудиторское описание пилота самим репозиторием: 7 доноров, разделённая плазма, каналы 19 и 21 только как метки, нет спецификации излучателей, нет измерений времени свёртывания, фибриногена, D-димера, ПВ и АЧТВ, в лучшем случае порождает гипотезу; даны сводка протокола и отметка о расхождении протокольных документов. Утверждения согласуются с прочитанными первичными отчётами и issue.'
+    appraised_by: agent:sonnet:run-hyperbolic-blood-plasma-0801
+    appraised_at: '2026-12-07'
 - id: guide-data
   kind: own-publication
   title: 'Study guide page: Data and photographs'
@@ -726,6 +952,20 @@ sources:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+  appraisal:
+    basis: full-text
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E0
+    citation_fidelity: matches
+    notes_en: Read the whole page. It describes the three kinds of reader (classical CV, CV and zero-shot models, LLM vision providers), states that the blinded label order is fixed and not randomised, that the 'previous README' counted '8 LLM + CV models' while 4 provider families ran blinded in 10 runs, and gives the stage scale. Statements about the fixed A/B/C order and the 1.0-3.0 resizing bug agree with the 2026-03-12 report.
+    notes_ru: Прочитана вся страница. Описаны три вида «читателей» (классический CV, CV и zero-shot модели, LLM-провайдеры), указано, что порядок слепых меток фиксирован и не рандомизирован, что «прежний README» считал «8 LLM + CV моделей», тогда как слепо запускались 4 семейства провайдеров в 10 запусках, и дана шкала стадий. Утверждения о фиксированном порядке A/B/C и ошибке уменьшения в 1.0-3.0 согласуются с отчётом от 12.03.2026.
+    appraised_by: agent:sonnet:run-hyperbolic-blood-plasma-0801
+    appraised_at: '2026-12-07'
 - id: guide-results
   kind: own-publication
   title: 'Study guide page: Results'
@@ -751,6 +991,23 @@ sources:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+  appraisal:
+    basis: full-text
+    design: n/a
+    n: 19
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    effect:
+      size: blinded ch19 share Gemini 57.9% (1 run), Perplexity 36.4%, Groq 33.3%, GPT-5 23.6%; DINOv2 probe 9 of 19, exact p 0.1462
+      p: 0.1462
+    level: E0
+    citation_fidelity: matches
+    notes_en: 'Read the whole page. It keeps the old README result tables as ''what the README said'' and then re-reads them: per-provider blinded counts (stated to be recounted from raw results.json files by tools/facts.py; I did not rerun that script), exact one-sided p for Gemini 0.024, letter B always ch19, other providers at or below chance, DINOv2 9 of 19 with p 0.1462, and the donors as the independent unit (19 triplets from 5 donors). The numbers I could check against the 2026-03-12 and 2026-03-14 reports agree, and I recomputed both exact p values.'
+    notes_ru: 'Прочитана вся страница. Старые таблицы результатов README сохранены как «что говорил README» и затем перечитаны: слепые счёты по провайдерам (сказано, что пересчитаны по сырым results.json скриптом tools/facts.py; я его не перезапускал), точное одностороннее p для Gemini 0,024, буква B всегда к19, остальные провайдеры на уровне случайного или ниже, DINOv2 9 из 19 при p 0,1462, независимая единица — донор (19 триплетов от 5 доноров). Числа, которые я мог сверить с отчётами от 12.03 и 14.03.2026, согласуются; оба точных p я пересчитал.'
+    appraised_by: agent:sonnet:run-hyperbolic-blood-plasma-0801
+    appraised_at: '2026-12-07'
 - id: guide-evidence
   kind: own-publication
   title: 'Study guide page: Evidence: claimed versus shown'
@@ -776,6 +1033,20 @@ sources:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+  appraisal:
+    basis: full-text
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E0
+    citation_fidelity: matches
+    notes_en: 'Read the whole page. It is the claimed-versus-shown audit: what the files support (dataset, 11 of 19 Gemini, no CV model with p<0.05, tube-context signal, rejected CV detector, one lysis photo, fixed A/B/C order), what is claimed but not proven (Issue 1 ''Hypothesis Supported'', p = 0.027, Issue 8, preregistration timing, fibrinogen r = 0.72, patent) and what is not done. Each row cites a file and line; the rows I checked against the reports and issues (report lines 9, 114, 150, 228, 231, 277, 296, 379; Issue 1:482, Issue 8:317, Issue 5:179) match.'
+    notes_ru: 'Прочитана вся страница. Это аудит «заявлено и показано»: что подтверждают файлы (набор данных, 11 из 19 у Gemini, ни одна CV-модель с p<0,05, сигнал контекста пробирки, отвергнутый CV-детектор, одно фото с лизисом, фиксированный порядок A/B/C), что заявлено, но не доказано (Issue 1 «Гипотеза подтверждена», p = 0,027, Issue 8, время предрегистрации, фибриноген r = 0,72, патент), и что не сделано. Каждая строка ссылается на файл и строку; строки, которые я сверил с отчётами и issue (строки отчётов 9, 114, 150, 228, 231, 277, 296, 379; Issue 1:482, Issue 8:317, Issue 5:179), совпадают.'
+    appraised_by: agent:sonnet:run-hyperbolic-blood-plasma-0801
+    appraised_at: '2026-12-07'
 - id: guide-publications
   kind: own-publication
   title: 'Study guide page: Patent application, preregistration, publication'
@@ -801,6 +1072,20 @@ sources:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+  appraisal:
+    basis: full-text
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: 'no'
+    coi: 'yes'
+    level: E0
+    citation_fidelity: matches
+    notes_en: Read the whole page. It explains that KZ 2025/1095.1 is a patent application, not a granted patent, summarises the OSF registration (DOI, date 2026-01-25, mixed design, 5-10 donors, outcomes clot-formation time and degradation rate) with two cautions (donor 01 session predates the registration; registered outcomes were not measured), and describes the Issue 8 publication plan with no manuscript. It states that the registration contents were not verified; I could verify only the DataCite metadata (title, date 2026-01-25, licence).
+    notes_ru: Прочитана вся страница. Поясняется, что KZ 2025/1095.1 — заявка, а не выданный патент; кратко описана предрегистрация OSF (DOI, дата 25.01.2026, смешанный дизайн, 5-10 доноров, исходы время образования сгустка и скорость деградации) с двумя оговорками (сессия донора 01 раньше регистрации; зарегистрированные исходы не измерялись); описан план публикации Issue 8 без рукописи. Указано, что содержание регистрации не проверялось; я смог проверить только метаданные DataCite (название, дата 25.01.2026, лицензия).
+    appraised_by: agent:sonnet:run-hyperbolic-blood-plasma-0801
+    appraised_at: '2026-12-07'
 - id: guide-ecosystem
   kind: own-publication
   title: 'Study guide page: Team, issues, ecosystem'
@@ -851,6 +1136,20 @@ sources:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+  appraisal:
+    basis: full-text
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E0
+    citation_fidelity: matches
+    notes_en: 'Read the whole page. It lists unresolved inconsistencies: exposure time (about 72 min vs 35-40 min vs 30 min vs 68-94 min in logs), tube type and centrifugation, consent, EXIF-versus-protocol clock offset, OSF date, counting units (7 donors, 101 photos, 19 triplets from 5 donors), the p-value 0.027 vs exact 0.024, fixed letter map, and a not-verified list (OSF contents, publication status). It is an honest inventory; I checked the protocol numbers against Issue 1, Issue 3 and the reports.'
+    notes_ru: 'Прочитана вся страница. Перечислены неразрешённые расхождения: время экспозиции (около 72 мин, 35-40 мин, 30 мин, 68-94 мин в журналах), тип пробирок и центрифугирование, согласие, сдвиг часов EXIF и протокола, дата OSF, единицы счёта (7 доноров, 101 фото, 19 триплетов от 5 доноров), p 0,027 против точного 0,024, фиксированная карта букв и список непроверенного (содержание OSF, статус публикации). Это честная инвентаризация; числа протокола я сверил с Issue 1, Issue 3 и отчётами.'
+    appraised_by: agent:sonnet:run-hyperbolic-blood-plasma-0801
+    appraised_at: '2026-12-07'
 - id: guide-ethics
   kind: own-publication
   title: 'Study guide page: Ethics, support, contact'
@@ -901,6 +1200,20 @@ sources:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+  appraisal:
+    basis: abstract
+    design: n/a
+    n: null
+    control: n/a
+    blinding: unknown
+    preregistered: 'no'
+    coi: 'yes'
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Read the DataCite record for DOI 10.17605/OSF.IO/GWA9E (title, abstract, date created 2026-01-25, licence CC-BY-NC-ND 4.0, creators) and the repository's own 47-line summary OSF_PREREGISTRATION.md. The abstract describes a general chrono-regulatory framework ('variations in the flow of time at the cellular and tissue levels'); it names blood plasma but not fibrin, coagulation, clot time or the sample plan. The primary outcomes (clot-formation time, degradation rate), ANOVA p<.05 and 'analysts blinded' appear only in the repository summary, not in anything I could read from the registry, so fidelity of that retelling is not checked. The date 2026-01-25 is after the donor 01 session (2026-01-24).
+    notes_ru: Прочитана запись DataCite для DOI 10.17605/OSF.IO/GWA9E (название, аннотация, дата создания 25.01.2026, лицензия CC-BY-NC-ND 4.0, авторы) и собственная сводка репозитория OSF_PREREGISTRATION.md (47 строк). Аннотация описывает общую хроно-регуляторную концепцию («вариации потока времени на уровне клеток и тканей»); плазма упомянута, но не фибрин, не свёртывание, не время сгустка и не план выборки. Первичные исходы (время образования сгустка, скорость деградации), ANOVA p<.05 и «аналитики ослеплены» есть только в сводке репозитория, а не в том, что я смог прочитать в реестре, поэтому верность пересказа не проверена. Дата 25.01.2026 позже сессии донора 01 (24.01.2026).
+    appraised_by: agent:sonnet:run-hyperbolic-blood-plasma-0801
+    appraised_at: '2026-12-07'
 - id: osf-prereg-yeast-vxkum
   kind: other
   title: Saccharomyces cerevisiae companion study (OSF registration, CH17/19/21)
