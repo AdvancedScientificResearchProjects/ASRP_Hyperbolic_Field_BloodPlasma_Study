@@ -1,0 +1,1216 @@
+standard: asrp-knowledge/1.0
+corner: hyperbolic-blood-plasma
+sources:
+- id: exp-donor-01-session
+  kind: internal-experiment
+  title: 'Plasma exposure session, donor 01, 2026-01-24: control vs hyperbolic-field channel 19 vs channel 21 (protocol, sample table, photographs)'
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: original_research/data/patient-01/en/README.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - original_research/data/patient-01/en/README.md:2
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: exp-donor-02-session
+  kind: internal-experiment
+  title: 'Plasma exposure session, donor 02, 2026-01-28: control vs hyperbolic-field channel 19 vs channel 21 (protocol, sample table, photographs)'
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: original_research/data/patient-02/en/README.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - original_research/data/patient-02/en/README.md:2
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: exp-donor-03-session
+  kind: internal-experiment
+  title: 'Plasma exposure session, donor 03, 2026-01-29: control vs hyperbolic-field channel 19 vs channel 21 (protocol, sample table, photographs)'
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: original_research/data/patient-03/en/README.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - original_research/data/patient-03/en/README.md:2
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: exp-donor-04-session
+  kind: internal-experiment
+  title: 'Plasma exposure session, donor 04, 2026-01-30: control vs hyperbolic-field channel 19 vs channel 21 (protocol, sample table, photographs)'
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: original_research/data/patient-04/en/README.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - original_research/data/patient-04/en/README.md:2
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: exp-donor-05-session
+  kind: internal-experiment
+  title: 'Plasma exposure session, donor 05, 2026-01-31: control vs hyperbolic-field channel 19 vs channel 21 (protocol, sample table, photographs)'
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: original_research/data/patient-05/en/README.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - original_research/data/patient-05/en/README.md:2
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: exp-donor-06-session
+  kind: internal-experiment
+  title: 'Plasma exposure session, donor 06, 2026-02-01: control vs hyperbolic-field channel 19 vs channel 21 (protocol, sample table, photographs)'
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: original_research/data/patient-06/en/README.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - original_research/data/patient-06/en/README.md:2
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: exp-donor-07-session
+  kind: internal-experiment
+  title: 'Plasma exposure session, donor 07, 2026-02-07: control vs hyperbolic-field channel 19 vs channel 21 (protocol, sample table, photographs)'
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: original_research/data/patient-07/en/README.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - original_research/data/patient-07/en/README.md:2
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: exp-photo-dataset
+  kind: dataset
+  title: 'Photograph dataset: 101 smartphone photographs of plasma tubes, 7 donors, with EXIF metadata and 11 scanned protocol PDFs'
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: original_research/README.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - original_research/README.md:13
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: exp-llm-vision-raw-results
+  kind: internal-experiment
+  title: Raw outputs of LLM vision runs (single, comparative, batch, blinded, full-resolution) in original_research/results/
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: original_research/README.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - original_research/README.md:25
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: exp-cv-ml-per-photo-results
+  kind: internal-experiment
+  title: Per-photo ML model outputs (DINOv2, SigLIP2, MedSigLIP, BiomedCLIP; 101 files) and all_results.json
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: original_research/README.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - original_research/README.md:35
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: exp-all-patients-json
+  kind: dataset
+  title: Merged per-donor structured analysis (processed/en/all_patients.json)
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: original_research/README.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - original_research/README.md:37
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: report-2026-02-25-ai-analysis
+  kind: own-publication
+  title: 'AI Analysis of the Experiment: Impact of a Hyperbolic Field on Blood Plasma (2026-02-25)'
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: original_research/reports/2026-02-25_ai-analysis/report_en.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - original_research/reports/2026-02-25_ai-analysis/report_en.md:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: report-2026-02-26-llm-vision
+  kind: own-publication
+  title: Blood Plasma Coagulation Analysis Report, v2.0 (2026-02-26, Claude Opus 4.6 direct vision)
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: report-2026-02-26-cv-ml-comparison
+  kind: own-publication
+  title: CV/ML comparison note (2026-02-26)
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: original_research/reports/2026-02-26_llm-vision-analysis/cv_ml_comparison.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - original_research/reports/2026-02-26_llm-vision-analysis/cv_ml_comparison.md:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: report-2026-03-12-comparative-llm
+  kind: own-publication
+  title: 'Multi-Provider Comparative LLM Vision Analysis: Blood Plasma Coagulation, v5.1 (2026-03-12)'
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: report-2026-03-14-cv-ml
+  kind: own-publication
+  title: 'Computer Vision & ML Model Analysis: Blood Plasma Coagulation (2026-03-14)'
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: experiment-protocol-summary
+  kind: own-publication
+  title: 'Experiment Protocol: Hyperbolic Field Blood Plasma Study (summary)'
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: original_research/reports/experiment_protocol_en.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - original_research/reports/experiment_protocol_en.md:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: issue-1-protocol
+  kind: own-publication
+  title: Hyperbolic Field Blood Plasma Coagulation Study Protocol (issue 1, master protocol)
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: issue-2-program-hub
+  kind: own-publication
+  title: 'ASRP Hyperbolic Field Research Program 2026-2027: Master Project Hub (issue 2)'
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_2_UPDATED.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_2_UPDATED.md:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: issue-3-plasma-protocol
+  kind: own-publication
+  title: Blood Plasma Protocol (issue 3)
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: issue-5-biochem
+  kind: own-publication
+  title: Biochemical Analysis Integration (issue 5)
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: issue-6-timelapse
+  kind: own-publication
+  title: Time-Lapse Photography System (issue 6)
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_6_UPDATED.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_6_UPDATED.md:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: issue-8-publication
+  kind: own-publication
+  title: Peer Review Publication Preparation (issue 8)
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: study-readme
+  kind: own-publication
+  title: 'Hyperbolic Field Blood Plasma Study: repository README (current showcase version, EN)'
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: README.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - README.md:7
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: study-readme-archive-2026-11-19
+  kind: own-publication
+  title: 'Hyperbolic Field Blood Plasma Study: previous README (archived 2026-11-19)'
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: archive/README_2026-11-19_pre-showcase.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - archive/README_2026-11-19_pre-showcase.md:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: study-readme-original-research
+  kind: own-publication
+  title: 'original_research/README.md: data and code overview'
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: original_research/README.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - original_research/README.md:1
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: guide-study
+  kind: own-publication
+  title: 'Study guide page: The study: hypothesis, design and protocol'
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: guide/STUDY.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - guide/STUDY.md:7
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: guide-data
+  kind: own-publication
+  title: 'Study guide page: Data and photographs'
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: guide/DATA.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - guide/DATA.md:7
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: guide-methods
+  kind: own-publication
+  title: 'Study guide page: Analysis methods and reports'
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: guide/METHODS.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - guide/METHODS.md:7
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: guide-results
+  kind: own-publication
+  title: 'Study guide page: Results'
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: guide/RESULTS.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - guide/RESULTS.md:7
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: guide-evidence
+  kind: own-publication
+  title: 'Study guide page: Evidence: claimed versus shown'
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: guide/EVIDENCE.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - guide/EVIDENCE.md:7
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: guide-publications
+  kind: own-publication
+  title: 'Study guide page: Patent application, preregistration, publication'
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: guide/PUBLICATIONS.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - guide/PUBLICATIONS.md:7
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: guide-ecosystem
+  kind: own-publication
+  title: 'Study guide page: Team, issues, ecosystem'
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: guide/ECOSYSTEM.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - guide/ECOSYSTEM.md:7
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: guide-open
+  kind: own-publication
+  title: 'Study guide page: Open questions'
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: guide/OPEN.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - guide/OPEN.md:7
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: guide-ethics
+  kind: own-publication
+  title: 'Study guide page: Ethics, support, contact'
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Hyperbolic_Field_BloodPlasma_Study repository
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+    repo_path: guide/ETHICS.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - guide/ETHICS.md:7
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: osf-prereg-gwa9e
+  kind: other
+  title: 'Chrono-Regulatory and Biochronal Therapeutics: A Framework for Temporal Regulation in Human Physiology (OSF preregistration, 2026-01-25)'
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2026
+  venue: Open Science Framework
+  ids:
+    doi: 10.17605/OSF.IO/GWA9E
+    osf: osf.io/8q42f
+    pmid: null
+    url: https://osf.io/gwa9e/
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: CC-BY-NC-ND-4.0
+  file: null
+  sha256: null
+  cited_in:
+  - OSF_PREREGISTRATION.md:13
+  - guide/PUBLICATIONS.md:33
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: osf-prereg-yeast-vxkum
+  kind: other
+  title: Saccharomyces cerevisiae companion study (OSF registration, CH17/19/21)
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: null
+  venue: Open Science Framework
+  ids:
+    doi: null
+    osf: osf.io/vxkum
+    pmid: null
+    url: https://osf.io/vxkum
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - OSF_PREREGISTRATION.md:45
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: patent-kz-2025-1095-1
+  kind: patent-application
+  title: Fractal Biomedical System (FBHFS), Kazakhstan patent application KZ 2025/1095.1 (filed, not granted)
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: 2025
+  venue: Kazpatent
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent
+    application_no: KZ 2025/1095.1
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - guide/PUBLICATIONS.md:13
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: web-patent-repo
+  kind: web
+  title: Kazpatent_Fractal_Biomedical_System_Patent (GitHub repository)
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: null
+  venue: GitHub
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - guide/PUBLICATIONS.md:21
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: web-sibling-daat
+  kind: web
+  title: Hyperbolic_Field_DAAT_Crystal_Study (sibling ASRP study repository)
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: null
+  venue: GitHub
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - guide/ECOSYSTEM.md:58
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: web-sibling-agri
+  kind: web
+  title: Hyperbolic_Field_Agricultural_Study (sibling ASRP study repository)
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: null
+  venue: GitHub
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - guide/ECOSYSTEM.md:59
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: web-sibling-emitter
+  kind: web
+  title: Hyperbolic_Field_Emitter_Programs (sibling ASRP study repository)
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: null
+  venue: GitHub
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Emitter_Programs
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - guide/ECOSYSTEM.md:60
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: web-sibling-yeast
+  kind: web
+  title: Hyperbolic_Field_SaccharomycesCerevisiae_Study (sibling ASRP study repository)
+  authors:
+  - Advanced Scientific Research Projects (ASRP)
+  year: null
+  venue: GitHub
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_SaccharomycesCerevisiae_Study
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - guide/ECOSYSTEM.md:61
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: model-siglip2-base
+  kind: web
+  title: SigLIP2-base (google/siglip2-base-patch16-224), Hugging Face model card
+  authors:
+  - Model developers (see model card)
+  year: null
+  venue: Hugging Face
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: https://huggingface.co/google/siglip2-base-patch16-224
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:83
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: model-siglip2-so400m
+  kind: web
+  title: SigLIP2-SO400M (google/siglip2-so400m-patch14-384), Hugging Face model card
+  authors:
+  - Model developers (see model card)
+  year: null
+  venue: Hugging Face
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: https://huggingface.co/google/siglip2-so400m-patch14-384
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:84
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: model-biomedclip
+  kind: web
+  title: BiomedCLIP (microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224), Hugging Face model card
+  authors:
+  - Model developers (see model card)
+  year: null
+  venue: Hugging Face
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:85
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: model-medsiglip
+  kind: web
+  title: MedSigLIP (google/medsiglip-448), Hugging Face model card
+  authors:
+  - Model developers (see model card)
+  year: null
+  venue: Hugging Face
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: https://huggingface.co/google/medsiglip-448
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:86
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: model-dinov2-large
+  kind: web
+  title: DINOv2-large (facebook/dinov2-large), Hugging Face model card
+  authors:
+  - Model developers (see model card)
+  year: null
+  venue: Hugging Face
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: https://huggingface.co/facebook/dinov2-large
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:87
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+- id: model-sam2
+  kind: web
+  title: SAM-2 (Meta), segmentation model used to isolate the plasma region (no link given in the study)
+  authors:
+  - Meta
+  year: null
+  venue: null
+  ids:
+    doi: null
+    osf: null
+    pmid: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:55
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
