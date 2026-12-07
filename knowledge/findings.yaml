@@ -3538,8 +3538,8 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
-    verified_at: 2026-12-07
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -3995,6 +3995,10 @@ findings:
     locator: guide/EVIDENCE.md:25
     quote: No CV model reaches p below 0.05 on the <!--n:triplets-->19<!--/n--> triplets; zero-shot models sit at or below chance (26-37%)
     relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:231
+    quote: '**No CV model reaches statistical significance** at p < 0.05.'
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -4018,8 +4022,8 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
-    verified_at: 2026-12-07
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -4175,6 +4179,10 @@ findings:
     locator: guide/EVIDENCE.md:29
     quote: 'Exactly one photograph of <!--n:photos-->101<!--/n--> shows lysis (channel 19): an n=1 observation'
     relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:150
+    quote: is the only photograph out of 101 showing lysis
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -4198,8 +4206,8 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
-    verified_at: 2026-12-07
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -4332,8 +4340,8 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
-    verified_at: 2026-12-07
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -4354,6 +4362,10 @@ findings:
   - source: guide-evidence
     locator: guide/EVIDENCE.md:40
     quote: '| Issue 8: "statistically significant findings ready for publication" | No test stands behind the -37% and -42% clot figures |'
+    relation: supports
+  - source: issue-8-publication
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:317
+    quote: '**Statistically significant findings ready for publication:**'
     relation: supports
   independence:
     independent_sources: 0
@@ -4378,8 +4390,8 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
-    verified_at: 2026-12-07
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -4475,8 +4487,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-audit-biochem-panel-not-done
-  claim_en: The study's audit states that the biochemical panel (fibrinogen, D-dimer, PT, APTT) and the preregistered clotting-time primary outcomes are not in the repository.
-  claim_ru: Аудит исследования сообщает, что биохимическая панель (фибриноген, D-димер, ПВ, АЧТВ) и предрегистрированные первичные исходы по времени свёртывания в репозитории отсутствуют.
+  claim_en: The study's audit states that no biochemical-panel data (fibrinogen, D-dimer, PT, APTT) and no clotting-time data, the preregistered primary outcomes, are in the repository.
+  claim_ru: Аудит исследования сообщает, что в репозитории нет ни данных биохимической панели (фибриноген, D-димер, ПВ, АЧТВ), ни данных о времени свёртывания — предрегистрированных первичных исходов.
   type: observation
   polarity: negative
   scope_en: Repository state as audited
@@ -4516,8 +4528,8 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
-    verified_at: 2026-12-07
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -5518,12 +5530,12 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0101
 - id: f-design-protocol-prereg-review-best-cv-result-inconclusive
-  claim_en: The authors' own computer-vision report calls its best result "suggestive but inconclusive".
-  claim_ru: Собственный отчёт авторов по компьютерному зрению называет лучший результат «наводящим, но не окончательным» («suggestive but inconclusive»).
+  claim_en: The authors' own computer-vision report calls its best result, the DINOv2 probe (9 of 19 sets, p=0.1462), "suggestive but inconclusive".
+  claim_ru: Собственный отчёт авторов по компьютерному зрению называет свой лучший результат — зонд DINOv2 (9 из 19 наборов, p=0,1462) — «наводящим, но не окончательным» («suggestive but inconclusive»).
   type: review-statement
   polarity: negative
-  scope_en: Computer-vision report of 2026-03-14 as quoted by the study.
-  scope_ru: Отчёт по CV от 14.03.2026 в цитате исследования.
+  scope_en: Computer-vision report of 2026-03-14 and the study guide that quotes it.
+  scope_ru: Отчёт по компьютерному зрению от 14.03.2026 и путеводитель исследования, который его цитирует.
   record_status: stated
   evidence_level: E1
   design: observational
@@ -5531,6 +5543,10 @@ findings:
   - source: guide-study
     locator: guide/STUDY.md:17
     quote: The authors' own computer-vision report calls its best result "suggestive but inconclusive".
+    relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:253
+    quote: The DINOv2 probe detects a **suggestive but inconclusive** signal.
     relation: supports
   independence:
     independent_sources: 0
@@ -5545,9 +5561,9 @@ findings:
   falsifiable_by_en: A CV result with p below 0.05 against chance, reproducible from the stored scripts, would refute it; the CV report text without the words "suggestive but inconclusive" would show the quote is wrong.
   falsifiable_by_ru: CV-результат с p ниже 0,05 против случайного, воспроизводимый по сохранённым скриптам, опроверг бы это; отсутствие слов «suggestive but inconclusive» в тексте CV-отчёта означало бы ошибку цитаты.
   alternatives_en:
-  - The CV report may rate the result differently in its full text; this finding rests on the study's quotation.
+  - The report itself says 19 sets cannot make a true 47% effect significant, so 'inconclusive' may reflect low power rather than absence of an effect.
   alternatives_ru:
-  - Полный текст отчёта по CV может оценивать результат иначе; вывод опирается на цитату исследования.
+  - Сам отчёт говорит, что 19 наборов не позволяют сделать значимым даже истинный эффект 47%, поэтому «не окончательный» может отражать малую мощность, а не отсутствие эффекта.
   assumptions_en:
   - The report's "best result" refers to the DINOv2 probe (p = 0.1462), as the report table shows.
   assumptions_ru:
@@ -5555,7 +5571,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0201
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -5649,7 +5665,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0201
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -5695,7 +5711,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0201
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -5832,7 +5848,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0201
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -5953,8 +5969,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0101
 - id: f-design-protocol-prereg-review-prereg-title-general-theme
-  claim_en: The registration title is a general theme ("Chrono-Regulatory and Biochronal Therapeutics"), not a plasma study, and the repository never cites a published article under that title.
-  claim_ru: Название регистрации — общая тема («Chrono-Regulatory and Biochronal Therapeutics»), а не исследование плазмы, и репозиторий не цитирует опубликованной статьи с таким названием.
+  claim_en: 'The study guide notes that the registration title ("Chrono-Regulatory and Biochronal Therapeutics: A Framework for Temporal Regulation in Human Physiology") names a general theme, not plasma, and that the repository cites no published article under that title.'
+  claim_ru: 'Путеводитель исследования отмечает, что название регистрации («Chrono-Regulatory and Biochronal Therapeutics: A Framework for Temporal Regulation in Human Physiology») описывает общую тему, а не плазму, и что репозиторий не ссылается ни на одну опубликованную статью с таким названием.'
   type: observation
   polarity: negative
   scope_en: Registration title and repository citations.
@@ -5994,7 +6010,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0201
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -6014,7 +6030,7 @@ findings:
   design: n/a
   evidence:
   - source: guide-publications
-    locator: guide/PUBLICATIONS.md:41
+    locator: guide/PUBLICATIONS.md:43
     quote: 'The registration is an external record: its contents were not verified here.'
     relation: supports
   - source: guide-open
@@ -6044,7 +6060,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0201
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -6359,8 +6375,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0101
 - id: f-design-protocol-prereg-review-issue8-significance-unsupported
-  claim_en: Issue 8 calls the CV-detector numbers "statistically significant findings ready for publication", but no test stands behind them.
-  claim_ru: Issue 8 называет числа CV-детектора «statistically significant findings ready for publication», но за ними нет статистического теста.
+  claim_en: The study guide states that issue 8 calls the CV-detector numbers (-37% clot count, -42% clot area) "statistically significant findings ready for publication" while no test stands behind them; the repository holds no test of these two figures.
+  claim_ru: Путеводитель исследования указывает, что issue 8 называет числа CV-детектора (-37% числа сгустков, -42% площади сгустков) «statistically significant findings ready for publication», хотя теста за ними нет; в репозитории нет проверки этих двух цифр.
   type: review-statement
   polarity: negative
   scope_en: Issue 8 wording versus the repository's tests.
@@ -6373,6 +6389,14 @@ findings:
     locator: guide/PUBLICATIONS.md:47
     quote: The issue also calls the CV-detector numbers "statistically significant findings ready for publication"; no test stands behind them
     relation: supports
+  - source: issue-8-publication
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:317
+    quote: '**Statistically significant findings ready for publication:**'
+    relation: supports
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:75
+    quote: '| Clot count (mean) | **8.92** | **5.64** | **8.69** | **−36.8%** | −2.6% |'
+    relation: qualifies
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -6390,13 +6414,13 @@ findings:
   alternatives_ru:
   - Слово «значимый» употреблено описательно, а не как статистическое утверждение.
   assumptions_en:
-  - No test file for the detector figures exists in the repository.
+  - No test file for the detector figures exists in the repository; the only Mann-Whitney code (original_research/notebooks/cv_analysis.ipynb) tests image metrics, not clot count or area, and outputs n/a.
   assumptions_ru:
-  - Файла теста для цифр детектора в репозитории нет.
+  - Файла с тестом цифр детектора в репозитории нет; единственный код Манна-Уитни (original_research/notebooks/cv_analysis.ipynb) проверяет метрики изображения, а не число или площадь сгустков, и выдаёт n/a.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0201
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -6635,8 +6659,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0101
 - id: f-design-protocol-prereg-obs-independent-unit-is-donor
-  claim_en: The independent units of the pilot are the donors (7), not the photographs, the triplets (19 from 5 donors) or the repeated runs.
-  claim_ru: Независимые единицы пилота — доноры (7), а не фотографии, триплеты (19 от 5 доноров) и не повторные прогоны.
+  claim_en: The study guide states that the independent units of the pilot are the donors (7), not the photographs or the triplets (19 from 5 donors).
+  claim_ru: Путеводитель исследования указывает, что независимые единицы пилота — доноры (7), а не фотографии и не триплеты (19 от 5 доноров).
   type: definition
   polarity: positive
   scope_en: Statistical unit of analysis.
@@ -6672,7 +6696,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0201
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -7013,8 +7037,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0101
 - id: f-design-protocol-prereg-obs-p-value-0027-vs-exact-0024
-  claim_en: The reports quote p = 0.027 for the best blinded Gemini run (11 of 19 triplets picking channel 19), while the exact one-sided binomial probability at 1/3 is 0.024; the method behind 0.027 is not stated and no statistics script exists in the repository.
-  claim_ru: Отчёты приводят p = 0,027 для лучшего ослеплённого прогона Gemini (11 из 19 триплетов выбрали канал 19), тогда как точная односторонняя биномиальная вероятность при 1/3 равна 0,024; метод для 0,027 не указан, скрипта статистики в репозитории нет.
+  claim_en: The study reports p = 0.027 for the best blinded Gemini run (11 of 19 triplets picking channel 19) next to a one-sided binomial test against 1/3, but the exact one-sided binomial probability for 11 of 19 at 1/3 is 0.024; no original analysis script computes the 0.027.
+  claim_ru: Исследование приводит p = 0,027 для лучшего ослеплённого прогона Gemini (11 из 19 триплетов с выбором канала 19) рядом с односторонним биномиальным тестом против 1/3, но точная односторонняя биномиальная вероятность для 11 из 19 при 1/3 равна 0,024; ни один исходный скрипт анализа не вычисляет 0,027.
   type: observation
   polarity: positive
   scope_en: One run, 19 triplets from 5 donors; uncorrected for multiple testing.
@@ -7031,22 +7055,30 @@ findings:
     locator: guide/OPEN.md:30
     quote: The method behind 0.027 is not stated and no statistics script exists in the repository.
     relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:222
+    quote: 'Binomial test (H₀: ch19 win rate = 33.3%, one-sided):'
+    relation: qualifies
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:233
+    quote: For comparison, Gemini's 11/19 (57.9%) gives p = 0.027 (significant at 5%).
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
   effect:
-    size: null
+    size: 11/19 (57.9%)
     ci: null
-    n: null
-    p: null
-  falsifiable_by_en: A statistics script or documented method reproducing p = 0.027 from 11 of 19 would refute the "method not stated" part.
-  falsifiable_by_ru: Скрипт или описанный метод, воспроизводящий p = 0,027 из 11 из 19, опроверг бы часть «метод не указан».
+    n: 19
+    p: 0.024
+  falsifiable_by_en: A script or stated method in the repository that reproduces p = 0.027 from 11 of 19 at chance 1/3 would refute the 'not computed by any original script' part; a recount of the raw Gemini results giving other than 11 of 19 would refute the 0.024.
+  falsifiable_by_ru: Скрипт или описанный метод в репозитории, воспроизводящий p = 0,027 из 11 из 19 при случайном уровне 1/3, опроверг бы часть «не вычисляется исходным скриптом»; пересчёт сырых результатов Gemini с итогом, отличным от 11 из 19, опроверг бы 0,024.
   alternatives_en:
-  - The reported 0.027 comes from a different test (for example a normal approximation) than the exact binomial, so the two numbers are not in conflict.
+  - 0.027 comes from another test (for example a normal approximation or a chi-square), not the exact binomial the CV report names; a normal approximation gives about 0.012 (0.021 with continuity correction), so it does not reproduce 0.027 either.
   alternatives_ru:
-  - Заявленное 0,027 получено другим тестом (например, нормальным приближением), чем точный биномиальный, и числа не противоречат друг другу.
+  - 0,027 получено другим тестом (например нормальной аппроксимацией или хи-квадратом), а не точным биномиальным, который назван в отчёте CV; нормальная аппроксимация даёт около 0,012 (0,021 с поправкой на непрерывность), то есть тоже не 0,027.
   assumptions_en:
   - Chance level is one third and the test is one-sided on 11 of 19.
   assumptions_ru:
@@ -7054,7 +7086,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0201
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -7104,7 +7136,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0201
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -10078,6 +10110,14 @@ findings:
     locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:210
     quote: '| **#5** |  BIOCHEMICAL ANALYSIS INTEGRATION'
     relation: qualifies
+  - source: issue-3-plasma-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:68
+    quote: D-dimer / Д-димер
+    relation: supports
+  - source: guide-evidence
+    locator: guide/EVIDENCE.md:57
+    quote: '| Biochemical panel (fibrinogen, D-dimer, PT, APTT) | "In progress" / "In production"; no data |'
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -10094,12 +10134,14 @@ findings:
   - Анализы выполнены и хранятся в другом репозитории (задача 5 дала бы на них ссылку).
   assumptions_en:
   - Issue status 'Open' in the table is current.
+  - A search of original_research/data for fibrinogen, D-dimer, APTT, prothrombin and platelet (run 0004) finding nothing means no donor log holds an assay value.
   assumptions_ru:
-  - Статус «Open» в таблице актуален.
+  - Статус задачи «Open» в таблице актуален.
+  - Поиск по original_research/data слов fibrinogen, D-dimer, APTT, prothrombin и platelet (прогон 0004) без результатов означает, что ни один журнал донора не содержит значения анализа.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -10989,8 +11031,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
 - id: f-early-reports-and-planned-work-antibiotics-patients-artifact
-  claim_en: Two patients were on antibiotics, which the study notes as a possible artefact of accelerated clotting; the later report links patient 03 to fast coagulation during collection (antibiotics).
-  claim_ru: Два пациента принимали антибиотики, что исследование отмечает как возможный артефакт ускоренного свёртывания; поздний отчёт связывает быстрое свёртывание при заборе у пациента 03 с антибиотиками.
+  claim_en: The 2026-02-25 report lists two patients on antibiotics as a possible artefact of accelerated clotting, and the 2026-02-26 report links fast coagulation during collection in patient 03 to antibiotics; the plasma protocol excludes donors who took antibiotics in the last 14 days.
+  claim_ru: Отчёт от 25.02.2026 называет двух пациентов на антибиотиках возможным источником артефакта ускоренного свёртывания, а отчёт от 26.02.2026 связывает быстрое свёртывание при заборе у пациента 03 с антибиотиками; протокол плазмы исключает доноров, принимавших антибиотики в последние 14 дней.
   type: observation
   polarity: negative
   scope_en: Two of seven donors, no donor-level data shown
@@ -11007,6 +11049,10 @@ findings:
     locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:210
     quote: '| 03 | early→partial | partial→full | early→full | Fast coagulation during collection (antibiotics) |'
     relation: supports
+  - source: issue-3-plasma-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:32
+    quote: No antibiotics in last 14 days
+    relation: qualifies
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -11020,7 +11066,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -11066,7 +11112,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -12066,7 +12112,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -12085,12 +12131,12 @@ findings:
   assumptions_ru:
   - Текст отчёта, описывающий запрос, точен.
 - id: f-early-reports-and-planned-work-llm-single-model-no-interrater
-  claim_en: Only one model (Claude Opus 4.6) rated the photos, and no inter-rater reliability metric exists; multi-model consensus is pending.
-  claim_ru: Фото оценивала только одна модель (Claude Opus 4.6), метрики согласия оценщиков нет; консенсус нескольких моделей ожидается.
+  claim_en: In the 2026-02-26 LLM vision report only one model (Claude Opus 4.6) rated the photos and no inter-rater reliability metric exists; multi-model consensus is listed as pending.
+  claim_ru: В отчёте LLM vision от 26.02.2026 фото оценивала только одна модель (Claude Opus 4.6), метрики согласия оценщиков нет; консенсус нескольких моделей указан как ожидаемый.
   type: method
   polarity: negative
-  scope_en: All LLM vision results
-  scope_ru: Все результаты LLM vision
+  scope_en: LLM vision results of the 2026-02-26 report only; later reports use several providers
+  scope_ru: Только результаты LLM vision отчёта от 26.02.2026; поздние отчёты используют нескольких провайдеров
   record_status: stated
   evidence_level: E1
   design: n/a
@@ -12116,7 +12162,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -12127,9 +12173,9 @@ findings:
   falsifiable_by_en: A second rater or model scoring the same 55 photographs with a reported agreement statistic would refute it.
   falsifiable_by_ru: Второй оценщик или модель, оценившие те же 55 фотографий с заявленной статистикой согласия, опровергли бы это.
   alternatives_en:
-  - Inter-rater agreement was computed in a later report not covered by this early report.
+  - The later multi-provider reports (2026-03-12) supersede this limitation, though they report no agreement statistic either.
   alternatives_ru:
-  - Согласие оценщиков вычислено в более позднем отчёте, который этот ранний отчёт не охватывает.
+  - Поздние отчёты с несколькими провайдерами (12.03.2026) снимают это ограничение, хотя и в них статистики согласия нет.
   assumptions_en:
   - The statement describes the state at the time of the report.
   assumptions_ru:
@@ -12162,7 +12208,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -13625,8 +13671,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
 - id: f-issues-protocol-and-publication-limitation-small-sample-significance
-  claim_en: The study states that statistical significance requires at least 30 patients; the current sample is 7 patients and 40 single-channel photos.
-  claim_ru: Исследование указывает, что статистическая значимость требует не менее 30 пациентов; текущая выборка — 7 пациентов и 40 одноканальных фото.
+  claim_en: The master protocol issue states that statistical significance requires at least 30 patients against its sample of 7 patients and 40 single-channel photos; its own recommendation in the same section targets at least 20 patients.
+  claim_ru: Мастер-протокол указывает, что для статистической значимости нужно не менее 30 пациентов, тогда как выборка — 7 пациентов и 40 одноканальных фото; его же рекомендация в том же разделе ставит цель не менее 20 пациентов.
   type: observation
   polarity: negative
   scope_en: Own limitation of the master protocol
@@ -13658,7 +13704,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -13677,8 +13723,8 @@ findings:
   assumptions_ru:
   - Число 30 — собственная плановая цифра исследования, а не рассчитанная мощность.
 - id: f-issues-protocol-and-publication-limitation-visual-only-no-biochem
-  claim_en: 'The analysis rests solely on visual features: no biochemical data (fibrinogen, basic panel) are available.'
-  claim_ru: 'Анализ основан исключительно на визуальных признаках: биохимических данных (фибриноген, базовая панель) нет.'
+  claim_en: The master protocol issue states that its analysis rests solely on visual features with no biochemical data, and recommends adding at least a basic panel and fibrinogen.
+  claim_ru: Мастер-протокол указывает, что анализ основан только на визуальных признаках без биохимических данных, и рекомендует добавить как минимум базовую панель и фибриноген.
   type: observation
   polarity: negative
   scope_en: Own limitation of the master protocol
@@ -13710,7 +13756,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -13770,7 +13816,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -13781,8 +13827,8 @@ findings:
   falsifiable_by_en: A photographed angle series or standardised rig showing that angle changes did not alter the clot metrics would refute it.
   falsifiable_by_ru: Серия снимков под разными углами или стандартизированная установка, показывающие, что угол не влияет на метрики сгустков, опровергли бы это.
 - id: f-issues-protocol-and-publication-limitation-antibiotics-two-patients
-  claim_en: Two of the seven patients were on antibiotics; the study notes possible artefacts of accelerated clotting.
-  claim_ru: Двое из семи пациентов принимали антибиотики; исследование отмечает возможные артефакты ускоренного свёртывания.
+  claim_en: The master protocol issue lists two of its seven patients as on antibiotics, notes possible artefacts of accelerated clotting, and recommends excluding such patients; the plasma protocol already excludes antibiotics in the last 14 days.
+  claim_ru: Мастер-протокол отмечает, что двое из семи пациентов принимали антибиотики, указывает на возможные артефакты ускоренного свёртывания и рекомендует исключать таких пациентов; протокол плазмы уже исключает приём антибиотиков в последние 14 дней.
   type: observation
   polarity: negative
   scope_en: Own limitation; the identity of the two patients is not given in these files
@@ -13801,6 +13847,10 @@ findings:
     quote: Exclude patients on antibiotics
     quote_lang: en
     relation: qualifies
+  - source: issue-3-plasma-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:32
+    quote: No antibiotics in last 14 days
+    relation: qualifies
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -13814,7 +13864,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -14056,12 +14106,12 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
 - id: f-issues-protocol-and-publication-gemini-25-flash-accuracy-57-9
-  claim_en: Gemini 2.5 Flash classifies the channel of plasma photos with 57.9% accuracy (p=0.027), against about 33% chance; the study calls this statistically significant.
-  claim_ru: Gemini 2.5 Flash определяет канал по фото плазмы с точностью 57,9% (p=0,027) при случайном уровне около 33%; исследование называет это статистически значимым.
+  claim_en: The publication issue reports that Gemini 2.5 Flash reaches 57.9% 'accuracy' (p=0.027) against a 33% chance level and calls it statistically significant; the figure is one blinded run in which the model picked the channel 19 tube in 11 of 19 triplets.
+  claim_ru: Задача о публикации сообщает, что Gemini 2.5 Flash достигает «точности» 57,9% (p=0,027) при случайном уровне 33%, и называет это статистически значимым; за цифрой стоит один ослеплённый прогон, где модель выбрала пробирку канала 19 в 11 из 19 триплетов.
   type: observation
   polarity: positive
-  scope_en: 'Three-class task; ''Current: 5 patients (19 triplets)'' is the stated data size for this analysis; no correction for multiple models tested'
-  scope_ru: Задача с тремя классами; «5 пациентов (19 триплетов)» — заявленный размер данных для этого анализа; поправки на множественные модели нет
+  scope_en: One blinded comparative run, 19 triplets from 5 donors; 'accuracy' is the channel 19 win rate; no correction for the several models tried; the exact one-sided binomial for 11/19 at 1/3 is 0.024, not 0.027
+  scope_ru: Один ослеплённый сравнительный прогон, 19 триплетов от 5 доноров; «точность» — доля побед канала 19; поправки на несколько опробованных моделей нет; точный односторонний биномиальный p для 11/19 при 1/3 равен 0,024, а не 0,027
   record_status: stated
   evidence_level: E1
   design: observational
@@ -14081,6 +14131,10 @@ findings:
     quote: Complete (p=0.027)
     quote_lang: en
     relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:114
+    quote: '| **Gemini 2.5** | 1 | 19 | 11 | 5 | 3 | **57.9%** | Full |'
+    relation: qualifies
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -14095,12 +14149,12 @@ findings:
   falsifiable_by_ru: Предрегистрированный повтор на новых донорах с зафиксированными версией модели и промптом, где точность не выше 33% при плановом alpha; или тот же p после поправки на число испытанных моделей.
   alternatives_en:
   - Gemini was one of about 8 providers and several model types tried; the best of many looks significant by chance (no multiple-testing correction shown).
-  - The model can read non-biological cues (tube position, image order, lighting) that differ between groups.
-  - 19 triplets give a small n; 57.9% = 11/19.
+  - The letter map is fixed (B is always channel 19), so a model preference for letter B would produce the same 11 of 19.
+  - The model reads non-biological cues (tube position, image order, lighting) that differ between groups.
   alternatives_ru:
-  - Gemini — один из примерно 8 провайдеров и нескольких типов моделей; лучший из многих выглядит значимым случайно (поправки на множественные сравнения не показано).
-  - Модель может читать небиологические признаки (положение пробирки, порядок кадров, освещение), различающиеся между группами.
-  - 19 триплетов — малое n; 57,9% = 11/19.
+  - Gemini — один из примерно 8 провайдеров и нескольких типов моделей; лучший из многих выглядит значимым случайно (поправки на множественность нет).
+  - Карта букв фиксирована (B всегда канал 19), поэтому склонность модели к букве B дала бы те же 11 из 19.
+  - Модель считывает небиологические признаки (положение пробирки, порядок изображений, освещение), которые различаются между группами.
   assumptions_en:
   - Chance level is 33% (balanced three classes).
   - Photos carry no non-biological cue for the channel.
@@ -14112,7 +14166,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -14121,8 +14175,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
 - id: f-issues-protocol-and-publication-dinov2-linear-probe-47-4-not-significant
-  claim_en: A DINOv2 linear probe reaches 47.4% accuracy at p=0.15, which the study calls suggestive; it is not significant at the usual 0.05 level.
-  claim_ru: Линейный пробинг DINOv2 даёт точность 47,4% при p=0,15; исследование называет это «предполагающим»; на обычном уровне 0,05 результат не значим.
+  claim_en: The study reports that a DINOv2 linear probe picks the channel 19 sample in 47.4% of sets (9 of 19, one-sided binomial p=0.15) and labels this suggestive; it is not significant at the 0.05 level.
+  claim_ru: Исследование сообщает, что линейный зонд DINOv2 выбирает образец канала 19 в 47,4% наборов (9 из 19, односторонний биномиальный p=0,15), и называет это «наводящим»; на уровне 0,05 результат незначим.
   type: null-result
   polarity: 'null'
   scope_en: Linear probe on the same small photo set
@@ -14141,15 +14195,19 @@ findings:
     quote: 47.4%
     quote_lang: en
     relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:226
+    quote: '| **DINOv2-large probe** | 9/19 (47.4%) | 0.1462 | not significant |'
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
   effect:
-    size: 47.4% accuracy
+    size: 47.4% channel 19 win rate (9/19)
     ci: null
-    n: null
+    n: 19
     p: 0.15
   falsifiable_by_en: A larger data set where the probe reaches p<0.05, or a cross-validated accuracy not above 33%.
   falsifiable_by_ru: Больший набор данных, где пробинг достигает p<0,05, либо кросс-валидированная точность не выше 33%.
@@ -14164,7 +14222,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -14173,12 +14231,12 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
 - id: f-issues-protocol-and-publication-gpt5-perplexity-batch-accuracy
-  claim_en: GPT-5 batch reaches 46.7% accuracy and Perplexity batch 53.3%; the study labels both 'consistent', with no p-value.
-  claim_ru: GPT-5 в пакетном режиме достигает точности 46,7%, Perplexity — 53,3%; исследование называет оба результата «согласованными», p-значения не приведено.
+  claim_en: The study reports that in blinded batch mode GPT-5 picks channel 19 in 46.7% (7 of 15) and Perplexity in 53.3% (8 of 15) of patient verdicts, labels both 'consistent', and gives no p-value.
+  claim_ru: Исследование сообщает, что в ослеплённом пакетном режиме GPT-5 выбирает канал 19 в 46,7% (7 из 15), а Perplexity — в 53,3% (8 из 15) вердиктов по пациентам, называет оба результата «согласованными» и не приводит p-значения.
   type: observation
   polarity: positive
-  scope_en: No p-values or intervals given
-  scope_ru: P-значения и интервалы не приведены
+  scope_en: Batch blinded mode, 3 runs x 5 patients = 15 verdicts per provider; no p-values or intervals given
+  scope_ru: Ослеплённый пакетный режим, 3 прогона x 5 пациентов = 15 вердиктов на провайдера; p-значений и интервалов нет
   record_status: stated
   evidence_level: E1
   design: observational
@@ -14193,28 +14251,38 @@ findings:
     quote: 53.3%
     quote_lang: en
     relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:207
+    quote: '| **GPT-5** | 3 | 15 | **7** | 5 | 3 | **46.7%** |'
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:208
+    quote: '| **Perplexity** | 3 | 15 | **8** | 7 | 0 | **53.3%** |'
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
   effect:
-    size: 46.7%; 53.3%
+    size: 46.7% (7/15); 53.3% (8/15)
     ci: null
-    n: null
+    n: 15
     p: null
   alternatives_en:
-  - Perplexity 53% falls to 0% under blinding (separate finding), so the batch 53.3% may reflect label leakage.
+  - The same providers fall to 23.6% (GPT-5) and 36.4% (Perplexity) in comparative blinded mode, so the batch figures may reflect cross-patient prompt context rather than a visual signal.
+  - With 15 verdicts per provider, 7/15 and 8/15 are compatible with the 33% chance level (one-sided binomial p about 0.20 and 0.09).
   alternatives_ru:
-  - Perplexity 53% падает до 0% при ослеплении (отдельный вывод), так что 53,3% в пакетном режиме может отражать утечку меток.
+  - Те же провайдеры в сравнительном ослеплённом режиме дают 23,6% (GPT-5) и 36,4% (Perplexity), поэтому пакетные цифры могут отражать межпациентный контекст запроса, а не визуальный сигнал.
+  - При 15 вердиктах 7/15 и 8/15 совместимы со случайным уровнем 33% (односторонний биномиальный p около 0,20 и 0,09).
   assumptions_en:
-  - Batch runs were blinded.
+  - Batch runs were blinded, as the report heading 'Batch Statistical Analysis (Blinded)' states.
   assumptions_ru:
-  - Пакетные запуски были слепыми.
+  - Пакетные прогоны были ослеплены, как указано в заголовке отчёта «Batch Statistical Analysis (Blinded)».
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -14222,6 +14290,8 @@ findings:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+  falsifiable_by_en: Raw batch result files showing a channel 19 count other than 7 of 15 (GPT-5) or 8 of 15 (Perplexity) would refute the reported figures.
+  falsifiable_by_ru: Сырые файлы пакетных результатов с числом побед канала 19, отличным от 7 из 15 (GPT-5) или 8 из 15 (Perplexity), опровергли бы приведённые цифры.
 - id: f-issues-protocol-and-publication-medical-models-at-chance
   claim_en: The study reports chance-level results for BiomedCLIP (36.8%) and SigLIP2 zero-shot (26-37%; a general CV model in the study's table), and calls MedSigLIP out-of-distribution.
   claim_ru: Исследование сообщает результаты на уровне случайности для BiomedCLIP (36,8%) и SigLIP2 zero-shot (26-37%; в таблице исследования это общая CV-модель) и называет MedSigLIP вне распределения.
@@ -14276,7 +14346,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -14305,6 +14375,10 @@ findings:
     quote: If no effect existed, all models would show ~33% (chance level).
     quote_lang: en
     relation: supports
+  - source: guide-evidence
+    locator: guide/EVIDENCE.md:46
+    quote: Most blinded runs are at or below chance (GPT-5 <!--n:openai_pct-->23.6<!--/n-->%, Groq <!--n:groq_pct-->33.3<!--/n-->%)
+    relation: undermines
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -14332,7 +14406,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_by: agent:opus:run-hyperbolic-blood-plasma-0004
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
