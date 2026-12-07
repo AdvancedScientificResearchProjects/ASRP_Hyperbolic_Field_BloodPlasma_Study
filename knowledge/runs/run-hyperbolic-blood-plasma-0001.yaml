@@ -1,0 +1,44 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-blood-plasma-0001
+date: '2026-12-07'
+corner: hyperbolic-blood-plasma
+step: sources
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-sources/1.0
+inputs:
+- path: README.md
+  sha256: 587cea01fb89fe764eeaa1b531a46ba0e28420df3da4943feec657a36e4242fb
+- path: README.ru.md
+  sha256: 7538fc234701ea2a9241a64af05e1e43204328affd63069b51b8eca86a8429c7
+- path: OSF_PREREGISTRATION.md
+  sha256: 3259c0b778e6250623daf72eeed80b6643ec9a4d04de4cc72c43ed8c80864eb3
+- path: guide/EVIDENCE.md
+  sha256: 20be62f691350016493b43ebeb33cd53bd40ee7bdc2cef4c6155b027f0a87dde
+- path: guide/PUBLICATIONS.md
+  sha256: 11d1f2435b569d9b5e793df84b9b671cb13ca11bc79c6f38b5d7b954cfd0e5ad
+- path: guide/METHODS.md
+  sha256: d13574cd1d009af6e689ea67bf751d4a0e8767248f84abade39db7283e6ad156
+- path: guide/ECOSYSTEM.md
+  sha256: 8dc0af225c9886125c0e97f42faca677cb9d6a7dda521eff87c7d0ad08c70972
+- path: original_research/README.md
+  sha256: 302171fea7cd15cff5eeb339e29b6d773cfdf3b62e0129f4eee86009d280a69b
+- path: original_research/reports/experiment_protocol_en.md
+  sha256: dbcde37a294156856a4250781145de795b4b57e2ef5265509f1046b1aba15d68
+- path: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md
+  sha256: 0f5bc60827235f6460306e78d85cd243ac13383f1374bdf4e524d3909b044dcb
+- path: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md
+  sha256: 17e80520f42df0eee330f7e5529002d97ffdb2537a8d0cd1b9c6638f81c37bff
+- path: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md
+  sha256: 31315a1d22a14c30a74ffec2d819f981ee511c9ddeafbd4605ba1cfa87f9c12d
+outputs:
+- path: knowledge/sources.yaml
+  sha256: f6f142d17cc1bd1a0eab3795557814fe99883db09eae35e12b9e8814f793997f
+- path: .gitattributes
+  sha256: d2827fcde81b39304ba02684d7d1041fd0ab1ab0534a2533eb131d5e3817c858
+counts:
+  sources: 49
+  findings: 0
+notes: 'Sources built by a script (kept outside the repo) from the study''s own file lists, link tables and ML-model tables. The study cites no scholarly article: its 49 sources are its own experiments,
+  reports, issues, the OSF preregistration (CC-BY-NC-ND, no PDF, not stored), the patent application, sibling repositories and five ML model cards. OpenAlex lookup: 1 call (the OSF DOI, is_oa true, licence
+  cc-by-nc-nd, no pdf_url). No full text stored: 0 open sources eligible. LFS push check passed with a probe file (removed afterwards). Repository renamed on GitHub to ASRP_Hyperbolic_Field_BloodPlasma_Study.'

@@ -1,0 +1,20 @@
+standard: asrp-knowledge/1.1
+run_id: run-hyperbolic-blood-plasma-1002
+date: '2026-12-07'
+corner: hyperbolic-blood-plasma
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-source-appraisal-check/1.1
+inputs:
+- path: knowledge/sources.yaml
+  sha256: e1f46c0db5fc142ca2ed072fea85cadda7402f737423da6251708d01185539f2
+outputs:
+- path: knowledge/sources.yaml
+  sha256: ecc0420d0deced099af787d7ab353fff958bf9d1d964b522101476f5823f048c
+counts:
+  checked: 1
+  corrected: 1
+  checker_errors: 0
+  findings_upgraded_to_source_text: 0
+notes: 'Default-reject check of run 1001. Re-counted the files (7 donor folders, 13/25/16/4/10/3/30 originals = 101, 11 PDFs) and the EXIF dates in metadata.json (donor 01 earliest 2026-01-23, donor 02 two photos without DateTimeOriginal): correct. All 20 existing quotes citing exp-photo-dataset are verbatim on their lines. Corrected: blinding none -> unknown and preregistered no -> unknown, because the two READMEs read do not say who analysed or whether blinded (the notes claimed the analyst knew the channel). Followup of osf-prereg-gwa9e kept as unknown with no items (nothing to verify). No record_status set to proven: the dataset findings are hub-count observations with semantic fail or no source-text pass.'

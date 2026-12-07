@@ -1,0 +1,30 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-blood-plasma-0103
+date: '2026-12-07'
+corner: hyperbolic-blood-plasma
+step: extract
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-extract/1.0
+inputs:
+- path: original_research/reports/2026-02-25_ai-analysis/report_en.md
+  sha256: e97e853ca4759b69be808528afa9678d2a1acb8e3332c1cedf1e5fa796b8f7a1
+- path: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md
+  sha256: 4a957093b6437ca8fefb38415ce88d81c51e06304ce47b9c3728d77d89a21da7
+- path: original_research/reports/2026-02-26_llm-vision-analysis/cv_ml_comparison.md
+  sha256: 7a3896f2e31d2e7dc11ebf83124473a0c35a7b628a63d25c1eedf448f198f838
+- path: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md
+  sha256: 3e5b5366fbd55d05a93b93e670e7fecdd02e14f5d035e96ddab297a437622371
+- path: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_6_UPDATED.md
+  sha256: afe9f1943a1d2f03141951ba039a3a8a473bd971143ae2b20751fddc29d38a4a
+- path: knowledge/sources.yaml
+  sha256: f6f142d17cc1bd1a0eab3795557814fe99883db09eae35e12b9e8814f793997f
+outputs:
+- path: knowledge/_parts/early-reports-and-planned-work.yaml
+  sha256: a97aebfdaec7d9eb242fd45b76a150beb8fcbcabe1f2e5af61717a113434aee2
+counts:
+  sources: 0
+  findings: 49
+notes: 'Part early-reports-and-planned-work: early single-photo CV/ML and Claude vision
+  reports plus issues 5 and 6. Quotes self-checked against line windows; verification
+  pending.'

@@ -1,0 +1,18 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-blood-plasma-0203
+date: '2026-12-07'
+corner: hyperbolic-blood-plasma
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic/1.0
+inputs:
+- path: knowledge/_parts/early-reports-and-planned-work.yaml
+  sha256: a97aebfdaec7d9eb242fd45b76a150beb8fcbcabe1f2e5af61717a113434aee2
+outputs:
+- path: knowledge/_parts/early-reports-and-planned-work.yaml
+  sha256: 689d4487d5f8cfb545ede41a7227731dd1fdd3e7b2bac1aca1ffff64357106fa
+counts:
+  sources: 0
+  findings: 49
+notes: Part early-reports-and-planned-work. Mechanical pass 49/49, semantic pass 49/49, none contested. Edits - channel-meaning claim trimmed to the quoted definition; time-lapse claim lost an unsupported inference; lifecycle claim no longer says all photos come from different samples (only IMG_3288 is marked so); issue 5 claim no longer says no biochemical data exist; issue 6 time-lapse claim says lists instead of recorded; photo-count claim now attributes the 40/15/34/12 split to the LLM vision report; Petri series claim limited to what the quotes show; evidence quotes added for clot area, patient and photo counts, ch21 stage counts, Petri timepoints and photo split; four locators moved to the exact line. No record raised to proven (knowledge/files empty) and none above E1.

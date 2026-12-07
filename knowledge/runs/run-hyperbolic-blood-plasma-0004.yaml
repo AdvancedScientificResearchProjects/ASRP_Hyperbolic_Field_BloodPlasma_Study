@@ -1,0 +1,44 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-blood-plasma-0004
+date: '2026-12-07'
+corner: hyperbolic-blood-plasma
+step: adversarial
+models:
+  main: claude-opus-5-5
+prompt_version: knowledge-adversarial/1.0
+inputs:
+- path: knowledge/findings.yaml
+  sha256: 6e2ca1aea6c4284d9e215c20cecfd9e9fb52f3ef20e96183fb0e1f89c2f2a667
+- path: knowledge/argument.yaml
+  sha256: 4607ce59abac1c2127255ccce5eb6cb03a501fe67b20e15b1fb6187a507adecf
+- path: knowledge/sources.yaml
+  sha256: f6f142d17cc1bd1a0eab3795557814fe99883db09eae35e12b9e8814f793997f
+outputs:
+- path: knowledge/findings.yaml
+  sha256: 00e0d94260fe4620b8da3345bb66f2ea4787ecd279d5e113267f8b660460459d
+counts:
+  sources: 0
+  findings: 31
+  semantic_pass: 31
+  semantic_fail: 0
+  reworded: 14
+  evidence_added: 17
+notes: >-
+  Adversarial pass on 31 contested findings. Each quote was read in context and checked against the
+  underlying study files (CV report 2026-03-14, comparative LLM report 2026-03-12, issue files, data.py,
+  cv_analysis.ipynb, original_research/data). All 31 set semantic: pass after rewording; no record moved
+  above stated/E1 (no file under knowledge/files/, AI cap). Reworded 14 claims that, as first worded, overstated
+  the evidence: claims that stated study assertions as facts now read "the study/guide/issue reports";
+  Gemini 57.9% "accuracy" is the channel 19 win rate of one blinded run (11/19); GPT-5/Perplexity batch
+  figures are 7/15 and 8/15 (blinded batch); the single-model limitation is scoped to the 2026-02-26 report
+  only; the p-value finding no longer says "method not stated" (CV report places 0.027 under a one-sided
+  binomial test; exact value recomputed here = 0.0241; normal approximation 0.012, with continuity
+  correction 0.021, neither gives 0.027). Independent checks: DINOv2 9/19 exact p = 0.1462 matches the
+  report; BLIND_MAP fixed at data.py:18, no shuffle/random in llm_analysis scripts; no fibrinogen, D-dimer,
+  APTT, prothrombin or platelet values in original_research/data; the only Mann-Whitney code tests image
+  metrics (n/a output), not the -37%/-42% clot figures. Fixed specific alternatives: removed a wrong
+  alternative on the GPT-5/Perplexity finding (it said Perplexity falls 53% to 0% under blinding; the
+  report shows 0% unblinded and 53% blinded) and a non-alternative on the Gemini finding (replaced by the
+  letter-B confound). Added qualifying evidence that the plasma protocol excludes donors with antibiotics in
+  the last 14 days (ISSUE_3:32), so the two antibiotic patients breach the study's own inclusion rule.
+  Fixed one wrong locator (guide/PUBLICATIONS.md:41 -> :43) that the checker did not flag.
