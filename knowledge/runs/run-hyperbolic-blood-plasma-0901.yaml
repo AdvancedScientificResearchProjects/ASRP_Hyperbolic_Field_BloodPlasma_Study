@@ -1,0 +1,42 @@
+standard: asrp-knowledge/1.1
+run_id: run-hyperbolic-blood-plasma-0901
+date: '2026-12-07'
+corner: hyperbolic-blood-plasma
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic-strict/1.0
+inputs:
+- path: knowledge/findings.yaml
+  sha256: bd9c26796ce8e566e25b2ee2c37d1cac736536f52dbd6ddee38f71aed2f6d93c
+- path: knowledge/argument.yaml
+  sha256: e0aeba7ee75a12d82ea26daa0d3cf62642699dad907a310f0b0b3eb6b51e897b
+outputs:
+- path: knowledge/findings.yaml
+  sha256: 69b6efe324df0a289cd745111458e34c0200202fc0da06e52e12b263153328aa
+counts:
+  sources: 0
+  findings: 291
+  checked: 65
+  passed: 62
+  failed: 3
+  proven_set: 52
+  checker_errors: 0
+notes: 'Default-reject strict semantic check of non-core findings that are not covered by runs 0601/0802
+  and that sit under a premise (rests_on) or in a hub claim (research-hub claims.yaml). Priority set computed
+  by script: 65 findings. Quotes were read in context around the locator; no rescue rewording. 62 passed
+  (verified_by run 0901). 52 of them moved stated -> proven and got basis source-text because every quote
+  is the evidence source''s own repository text; 5 findings quoting the data hub README (source ids exp-photo-dataset,
+  exp-llm-vision-raw-results point to a different file) stay stated, and 5 passed findings already open
+  stay open. 3 failed: semantic fail, record_status open, external no, evidence_level at most E1; none
+  deleted. Failed ids and reasons: f-blinded-llm-and-cv-ml-ordering-ch19-ch21-control: Claim adds an inference
+  ("ordering rests on Mistral and the Mistral stage ratings only") that no quote shows; "stage ratings"
+  appear in no quote, and GPT-5/Perplexity batch rows are not excluded from the ordering. Report only
+  gives ch19 as most coagulated for several providers; CH19>CH21>Control is confirmed only by the report
+  conclusion and one Mistral row. | f-donor-sessions-i3-channel-time-claim: Claim says the protocol states
+  that channel 19 accelerates and channel 21 decelerates time "for the exposed plasma". The quotes only
+  show exposure-step labels ("Channel 21: 30 minutes (time deceleration)"); they are channel labels, not
+  a statement about an effect on the plasma (the study audit itself says "These are channel labels").
+  | f-donor-sessions-i3-timelapse-vs-stills: Claim says the hub describes the dataset as 101 still photographs
+  "taken at irregular times". The hub quote says only "101 images"; "still" and "irregular times" are
+  not in any quote, so the contrast is the record author''s inference.'

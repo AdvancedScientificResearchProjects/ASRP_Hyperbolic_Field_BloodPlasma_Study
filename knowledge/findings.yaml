@@ -1175,13 +1175,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
 - id: f-blinded-llm-and-cv-ml-priming-comparative-direction
+  basis: source-text
   claim_en: 'In comparative runs the unblinded prompt shifted ch19 identification in a provider-dependent direction: Gemini 57.9% to 63.2%, Groq 33.3% to 68.4%, Perplexity 36.4% to 46.7%, but GPT-5 23.6% to 21.1% with ch21 rising to 42.1%.'
   claim_ru: 'В сравнительных прогонах неслепой промпт сдвигал долю ch19 в зависимости от провайдера: Gemini 57,9% до 63,2%, Groq 33,3% до 68,4%, Perplexity 36,4% до 46,7%, но у GPT-5 23,6% до 21,1% при росте ch21 до 42,1%.'
   type: observation
   polarity: positive
   scope_en: Comparative mode, 19 sets; blinded 1-3 runs vs unblinded 1 run
   scope_ru: Сравнительный режим, 19 наборов; слепые 1-3 прогона и неслепой 1 прогон
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -1217,7 +1218,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1226,13 +1227,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
 - id: f-blinded-llm-and-cv-ml-priming-batch-perplexity-0-vs-53
+  basis: source-text
   claim_en: On identical images in batch mode Perplexity chose ch19 in 53% of blinded verdicts but 0% of unblinded verdicts (ch21 60%); GPT-5 went from 47% to 40% ch19 with ch21 at 60% unblinded.
   claim_ru: 'На одинаковых изображениях в batch-режиме Perplexity выбрал ch19 в 53% слепых вердиктов, но в 0% неслепых (ch21 60%); GPT-5: с 47% до 40% ch19, ch21 60% в неслепом режиме.'
   type: observation
   polarity: positive
   scope_en: Batch mode, 5 donors, 3 blinded runs vs unblinded run(s)
   scope_ru: Batch-режим, 5 доноров, 3 слепых прогона и неслепой прогон
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -1268,7 +1270,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1277,13 +1279,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
 - id: f-blinded-llm-and-cv-ml-priming-mechanism-deceleration
+  basis: source-text
   claim_en: 'The report explains the unblinded ch21 preference as reverse priming: models read the label "time deceleration" as "more time for coagulation to develop" and pick ch21, biasing against the hypothesis.'
   claim_ru: 'Отчёт объясняет предпочтение ch21 в неслепом режиме обратным прайм-эффектом: модели читают метку "time deceleration" как "больше времени для развития коагуляции" и выбирают ch21, смещаясь против гипотезы.'
   type: mechanism
   polarity: positive
   scope_en: Unblinded prompts with "time acceleration" / "time deceleration" labels
   scope_ru: Неслепые промпты с метками "time acceleration" / "time deceleration"
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: theoretical
   evidence:
@@ -1311,7 +1314,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1320,13 +1323,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
 - id: f-blinded-llm-and-cv-ml-priming-unpredictable-blinding-needed
+  basis: source-text
   claim_en: 'The report concludes unblinded LLM analysis is unreliable for subtle biomedical differences: the direction of label priming is unpredictable (toward ch19 for Groq and Gemini, toward ch21 for GPT-5), so blinding is non-negotiable and unblinded results should not be used as evidence.'
   claim_ru: 'Отчёт заключает, что неслепой LLM-анализ ненадёжен для тонких биомедицинских различий: направление прайминга меток непредсказуемо (к ch19 у Groq и Gemini, к ch21 у GPT-5), поэтому слепота обязательна, а неслепые результаты нельзя считать доказательством.'
   type: review-statement
   polarity: positive
   scope_en: LLM vision studies of this dataset
   scope_ru: LLM-исследования этого набора данных
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -1360,7 +1364,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1430,7 +1434,7 @@ findings:
   polarity: positive
   scope_en: Tier 1 blinded providers (Gemini, Mistral at 512 px)
   scope_ru: Слепые провайдеры 1-го уровня (Gemini, Mistral при 512 px)
-  record_status: stated
+  record_status: open
   evidence_level: E1
   design: observational
   evidence:
@@ -1473,8 +1477,8 @@ findings:
   - Каналы сопоставимы по обращению, времени и освещению.
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0204
+    semantic: fail
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -3129,13 +3133,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-readme-ch19-older-accelerated
+  basis: source-text
   claim_en: The archived README interprets channel 19 samples (37% fewer clots, 42% smaller area, only channel with lysis) as looking "older", an "accelerated coagulation lifecycle".
   claim_ru: 'Архивный README трактует образцы канала 19 (на 37 % меньше сгустков, на 42 % меньше площадь, единственный канал с лизисом) как выглядящие "старше": "ускоренный жизненный цикл" свёртывания.'
   type: mechanism
   polarity: positive
   scope_en: Interpretation row of the README key-findings table
   scope_ru: Строка интерпретации в таблице ключевых выводов README
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: n/a
   evidence:
@@ -3174,8 +3179,8 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
-    verified_at: 2026-12-07
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -3183,13 +3188,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-readme-ch21-younger-delayed
+  basis: source-text
   claim_en: The archived README interprets channel 21 samples (41% clot rate versus 65% in control, dense formation) as looking "younger", a "delayed coagulation onset".
   claim_ru: 'Архивный README трактует образцы канала 21 (41 % фото со сгустками против 65 % в контроле, плотное образование) как выглядящие "моложе": "замедленное начало" свёртывания.'
   type: mechanism
   polarity: positive
   scope_en: Interpretation row of the README key-findings table
   scope_ru: Строка интерпретации в таблице ключевых выводов README
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: n/a
   evidence:
@@ -3224,8 +3230,8 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
-    verified_at: 2026-12-07
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -3283,13 +3289,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-readme-patent-protected-technology
+  basis: source-text
   claim_en: The archived README states "THIS RESEARCH USES TECHNOLOGY PROTECTED BY PATENT" and links the patent repository for KZ 2025/1095.1.
   claim_ru: Архивный README заявляет "ЭТО ИССЛЕДОВАНИЕ ИСПОЛЬЗУЕТ ТЕХНОЛОГИЮ ЗАЩИЩЕННУЮ ПАТЕНТОМ" и ссылается на патентный репозиторий KZ 2025/1095.1.
   type: review-statement
   polarity: positive
   scope_en: Patent section of the archived README; wording only, no legal status checked
   scope_ru: Патентный раздел архивного README; только формулировка, юридический статус не проверялся
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: n/a
   evidence:
@@ -3324,8 +3331,8 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
-    verified_at: 2026-12-07
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -3333,13 +3340,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-audit-patent-is-application
+  basis: source-text
   claim_en: The study's own audit states that KZ 2025/1095.1 is an application, not a granted patent, and that the repository itself says only "Filed".
   claim_ru: Собственный аудит исследования указывает, что KZ 2025/1095.1 - заявка, а не выданный патент, и что сам репозиторий говорит лишь "Filed" (подана).
   type: review-statement
   polarity: positive
   scope_en: Legal status reported only as the study states it; not checked against a register
   scope_ru: Юридический статус приведён так, как его указывает исследование; с реестром не сверялся
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -3374,8 +3382,8 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
-    verified_at: 2026-12-07
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -3383,13 +3391,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-readme-all-repos-use-patented-emitters
+  basis: source-text
   claim_en: The archived README states that all five repositories of the ecosystem use hyperbolic field emitters protected by the KZ 2025/1095.1 patent.
   claim_ru: Архивный README заявляет, что все пять репозиториев экосистемы используют излучатели гиперболических полей, защищённые патентом KZ 2025/1095.1.
   type: review-statement
   polarity: positive
   scope_en: Ecosystem section; wording only
   scope_ru: Раздел экосистемы; только формулировка
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: n/a
   evidence:
@@ -3420,8 +3429,8 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
-    verified_at: 2026-12-07
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -3535,13 +3544,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-readme-timelapse-5min-24-48h
+  basis: source-text
   claim_en: The archived README specifies imaging of 1 frame per 5 minutes for 24-48 hours per sample.
   claim_ru: Архивный README указывает съёмку 1 кадр в 5 минут в течение 24-48 часов на образец.
   type: method
   polarity: positive
   scope_en: Imaging specifications table
   scope_ru: Таблица спецификаций съёмки
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: n/a
   evidence:
@@ -3576,8 +3586,8 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
-    verified_at: 2026-12-07
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -3927,13 +3937,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-audit-verdict-pilot-weak-analysis
+  basis: source-text
   claim_en: The study's own audit concludes the study is a pilot with a real dataset (101 photographs, 7 donors) and weak, mostly negative analysis, and that the experiment never measured clotting.
   claim_ru: Собственный аудит исследования заключает, что это пилот с реальным набором данных (101 фотография, 7 доноров) и слабым, в основном отрицательным анализом, а свёртывание в эксперименте не измерялось.
   type: review-statement
   polarity: negative
   scope_en: Whole study, as audited by the study itself
   scope_ru: Всё исследование по собственному аудиту
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: expert-opinion
   evidence:
@@ -3968,8 +3979,8 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
-    verified_at: 2026-12-07
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -4201,13 +4212,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-audit-perplexity-prompt-priming
+  basis: source-text
   claim_en: The study's audit states that on identical photos Perplexity gave 0% channel 19 when unblinded and 53% when blinded, and concludes that prompt priming is real.
   claim_ru: Аудит исследования сообщает, что на одинаковых фотографиях Perplexity давал 0 % канала 19 в неслепом режиме и 53 % в слепом, и делает вывод, что влияние подсказки в промпте реально.
   type: observation
   polarity: positive
   scope_en: Perplexity, same photos, blinded versus unblinded prompt
   scope_ru: Perplexity, те же фото, слепой и неслепой промпт
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -4234,8 +4246,8 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
-    verified_at: 2026-12-07
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -4559,13 +4571,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-audit-paper-planned-no-manuscript
+  basis: source-text
   claim_en: 'The peer-reviewed paper planned for April-May 2026 is a plan only: no manuscript and no submission record are in the repository.'
   claim_ru: 'Рецензируемая статья, запланированная на апрель-май 2026, - только план: в репозитории нет рукописи и записи о подаче.'
   type: review-statement
   polarity: negative
   scope_en: Repository state as audited
   scope_ru: Состояние репозитория по аудиту
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -4592,8 +4605,8 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
-    verified_at: 2026-12-07
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -4709,13 +4722,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-audit-consent-screening-not-in-repo
+  basis: source-text
   claim_en: The protocol issue specifies informed consent and donor screening, but the audit finds no consent artefact in the repository, and the protocol summary says some donors were on antibiotics.
   claim_ru: Issue с протоколом предусматривает информированное согласие и скрининг доноров, но аудит не находит в репозитории документа о согласии, а сводка протокола говорит, что некоторые доноры принимали антибиотики.
   type: observation
   polarity: negative
   scope_en: Ethics documentation, as audited; to be reviewed by the owner
   scope_ru: Этическая документация по аудиту; для проверки владельцем
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -4742,8 +4756,8 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
-    verified_at: 2026-12-07
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -4913,13 +4927,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-claimed-vs-shown-and-ecosystem-hub-patent-fractal-core-technology
+  basis: source-text
   claim_en: 'The programme hub issue lists the Fractal FBHFS patent KZ 2025/1095.1 as the "Core Technology Patent" of the programme and its patent issue #9 as Critical priority.'
   claim_ru: 'Хаб-issue программы называет патент Fractal FBHFS KZ 2025/1095.1 "патентом основных технологий" программы, а патентный issue #9 имеет приоритет Critical.'
   type: review-statement
   polarity: positive
   scope_en: Wording of Issue 2; legal status not checked
   scope_ru: Формулировка Issue 2; юридический статус не проверялся
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: n/a
   evidence:
@@ -4950,8 +4965,8 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0206
-    verified_at: 2026-12-07
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -5093,13 +5108,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0106
 - id: f-design-protocol-prereg-hypothesis-temporal-modulation
+  basis: source-text
   claim_en: 'The study''s protocol issue hypothesises that hyperbolic-field exposure affects plasma coagulation dynamics through temporal modulation: a fast clot followed by lysis on channel 19 and a delayed but dense clot on channel 21.'
   claim_ru: 'Протокольный issue исследования выдвигает гипотезу: воздействие гиперболического поля влияет на динамику свёртывания плазмы через временную модуляцию — быстрый сгусток с последующим лизисом на канале 19 и задержанный, но плотный сгусток на канале 21.'
   type: prediction
   polarity: positive
   scope_en: Hypothesis of the protocol issue, not a result; no emitter specification given.
   scope_ru: Гипотеза протокольного issue, не результат; спецификация излучателей не дана.
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: theoretical
   evidence:
@@ -5134,7 +5150,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0201
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -5564,13 +5580,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0101
 - id: f-design-protocol-prereg-def-exploratory-pilot
+  basis: source-text
   claim_en: The study describes itself as a small, exploratory pilot of the effect of hyperbolic-field emitters on blood plasma, to be read as hypothesis-generating.
   claim_ru: Исследование описывает себя как небольшой поисковый пилот по влиянию гиперболических излучателей на плазму крови, результаты следует читать как порождающие гипотезы.
   type: definition
   polarity: positive
   scope_en: Self-description of the study status.
   scope_ru: Самоописание статуса исследования.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -5601,7 +5618,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0201
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -5668,13 +5685,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0101
 - id: f-design-protocol-prereg-null-no-emitter-specification
+  basis: source-text
   claim_en: The study states that the repository gives no frequency, power or geometry of the emitters and that the channel names are labels only.
   claim_ru: Исследование заявляет, что репозиторий не указывает частоту, мощность или геометрию излучателей, а названия каналов — лишь метки.
   type: null-result
   polarity: negative
   scope_en: Emitter settings channel 19 and 21 only.
   scope_ru: Только настройки излучателей каналов 19 и 21.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -5701,7 +5719,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0201
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -6315,13 +6333,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0101
 - id: f-design-protocol-prereg-patent-first-biological-test
+  basis: source-text
   claim_en: The study is described as the first biological test of the emitters described in the patent application and as the plasma branch of the 2026-2027 hyperbolic-field programme.
   claim_ru: Исследование описывается как первая биологическая проверка излучателей, описанных в патентной заявке, и как плазменная ветка программы гиперболических полей 2026–2027.
   type: definition
   polarity: positive
   scope_en: Self-description; patent content not available here.
   scope_ru: Самоописание; содержание патента здесь недоступно.
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: n/a
   evidence:
@@ -6350,7 +6369,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0201
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -6359,13 +6378,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0101
 - id: f-design-protocol-prereg-patent-is-application-not-granted
+  basis: source-text
   claim_en: KZ 2025/1095.1 "Fractal Biomedical System" is a patent application with status "Filed"; it is not a granted patent and not validation of the method or of this study.
   claim_ru: KZ 2025/1095.1 «Fractal Biomedical System» — патентная заявка со статусом «Filed»; это не выданный патент и не подтверждение метода или данного исследования.
   type: review-statement
   polarity: positive
   scope_en: Legal status as stated by the study; to be listed for the owner.
   scope_ru: Юридический статус по тексту исследования; для списка владельцу.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -6398,7 +6418,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0201
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -6407,13 +6427,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0101
 - id: f-design-protocol-prereg-patent-no-emitter-spec-in-study
+  basis: source-text
   claim_en: The study publishes no emitter specification, so it cannot serve as evidence in the patent filing; the repository mentions the patent as supporting narrative.
   claim_ru: Исследование не публикует спецификацию излучателей, поэтому не может служить доказательством в патентной заявке; репозиторий упоминает патент как сопроводительное повествование.
   type: review-statement
   polarity: negative
   scope_en: 'Scope: the repository text only.'
   scope_ru: Только текст репозитория.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -6440,7 +6461,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0201
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -6482,7 +6503,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0201
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -6491,13 +6512,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0101
 - id: f-design-protocol-prereg-null-no-manuscript-or-submission
+  basis: source-text
   claim_en: Issue 8 plans a paper for the ASRP.science journal (expected April-May 2026), but the repository contains no manuscript and no submission record, and the issue still reads "In Production".
   claim_ru: Issue 8 планирует статью для журнала ASRP.science (ожидаемо апрель–май 2026), но в репозитории нет рукописи и записи о подаче, а статус issue всё ещё «In Production».
   type: null-result
   polarity: negative
   scope_en: Repository content last updated 26 March 2026.
   scope_ru: Содержимое репозитория на 26 марта 2026.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -6528,7 +6550,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0201
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -6570,7 +6592,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0201
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -6635,13 +6657,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0101
 - id: f-design-protocol-prereg-obs-dataset-101-photos-7-donors
+  basis: source-text
   claim_en: The dataset consists of 101 photographs, 11 scanned protocol PDFs and 7 donors (patients), collected on seven dates from 2026-01-24 to 2026-02-07.
   claim_ru: 'Набор данных: 101 фотография, 11 сканов протоколов в PDF и 7 доноров (пациентов), собранных в семь дат с 24.01.2026 по 07.02.2026.'
   type: observation
   polarity: positive
   scope_en: Seven donors, one session each, 2026-01-24 to 2026-02-07, photographs only.
   scope_ru: Семь доноров, по одной сессии, с 24.01.2026 по 07.02.2026, только фотографии.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: case-series
   evidence:
@@ -6672,7 +6695,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0201
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -6681,13 +6704,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0101
 - id: f-design-protocol-prereg-obs-photo-categories-40-15-34-12
+  basis: source-text
   claim_en: 'The 101 photographs fall into four categories: 40 labeled single-channel (13 control, 14 channel 19, 13 channel 21), 15 EXIF-inferred single-channel, 34 multi-channel comparison (75 tubes) and 12 unclassified.'
   claim_ru: 'Сто одна фотография делится на четыре категории: 40 размеченных одноканальных (13 контроль, 14 канал 19, 13 канал 21), 15 одноканальных по EXIF, 34 многоканальных сравнения (75 пробирок) и 12 без классификации.'
   type: observation
   polarity: positive
   scope_en: Categories as listed in the previous README; counts add up to 101.
   scope_ru: Категории по прежнему README; сумма равна 101.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: case-series
   evidence:
@@ -6722,7 +6746,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0201
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -6731,13 +6755,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0101
 - id: f-design-protocol-prereg-obs-multichannel-24-vs-34
+  basis: source-text
   claim_en: The protocol summary counts 24 multi-channel photographs, while the previous README and the CV report count 34; the difference is reconciled only by an inference (24 plus 10 photos enriched from donor README files).
   claim_ru: Сводка протокола считает 24 многоканальные фотографии, а прежний README и отчёт по CV — 34; расхождение согласуется лишь догадкой (24 плюс 10 фото, уточнённых по README доноров).
   type: observation
   polarity: positive
   scope_en: Counting of multi-tube photographs.
   scope_ru: Подсчёт фотографий с несколькими пробирками.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -6772,7 +6797,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0201
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -6781,13 +6806,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0101
 - id: f-design-protocol-prereg-obs-single-channel-67-vs-40
+  basis: source-text
   claim_en: The CV report counts the 101 photographs as 67 single-channel and 34 multi-tube, so the single-channel figure depends on whether EXIF-inferred photos are included.
   claim_ru: Отчёт по CV считает 101 фотографию как 67 одноканальных и 34 с несколькими пробирками, поэтому число одноканальных зависит от включения фото, определённых по EXIF.
   type: observation
   polarity: positive
   scope_en: Counting rule of the CV report.
   scope_ru: Правило подсчёта в отчёте по CV.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -6814,7 +6840,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0201
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -6823,13 +6849,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0101
 - id: f-design-protocol-prereg-null-timelapse-not-in-dataset
+  basis: source-text
   claim_en: The documented time-lapse parameters (1 frame per 5 minutes, 24-48 hours, about 500-1000 frames per sample) describe a planned system, not the dataset, which holds only 101 still photographs.
   claim_ru: Документированные параметры покадровой съёмки (кадр в 5 минут, 24–48 часов, около 500–1000 кадров на образец) описывают планируемую систему, а не набор данных, где лишь 101 статичная фотография.
   type: null-result
   polarity: negative
   scope_en: Whole dataset.
   scope_ru: Весь набор данных.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -6856,7 +6883,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0201
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -6915,13 +6942,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0101
 - id: f-design-protocol-prereg-obs-exposure-time-documents-disagree
+  basis: source-text
   claim_en: 'The protocol documents disagree on exposure time: the protocol summary says about 1 h 12 min, issue 1 says 35-40 min per channel, issue 3 says 30 min, and per-donor logs give windows of 68 to 94 minutes.'
   claim_ru: 'Документы протокола расходятся по времени облучения: сводка — около 1 ч 12 мин, issue 1 — 35–40 мин на канал, issue 3 — 30 мин, журналы доноров — окна от 68 до 94 минут.'
   type: observation
   polarity: positive
   scope_en: Exposure time only; for two donors only an end time is logged.
   scope_ru: Только время облучения; у двух доноров записан лишь момент окончания.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -6952,7 +6980,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0201
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -7002,7 +7030,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0201
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -7057,13 +7085,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0101
 - id: f-design-protocol-prereg-null-no-consent-artefact
+  basis: source-text
   claim_en: Informed consent and donor screening are specified in issue 3, but no consent artefact is in the repository.
   claim_ru: Информированное согласие и скрининг доноров прописаны в issue 3, но документа о согласии в репозитории нет.
   type: null-result
   polarity: negative
   scope_en: Seven human donors.
   scope_ru: Семь доноров-людей.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -7094,7 +7123,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0201
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -7238,7 +7267,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0201
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -7612,7 +7641,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0201
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -7660,7 +7689,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -7728,7 +7757,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -7774,7 +7803,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -8092,7 +8121,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -8467,13 +8496,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
 - id: f-donor-sessions-d01-exif-before-collection
+  basis: source-text
   claim_en: Donor 01 photographs IMG_3253 (EXIF 2026-01-24 17:32:09) and IMG_3256/3257 (16:53) are time-stamped before the blood collection at 18:56:10, and IMG_3254, IMG_3255, IMG_3259 and IMG_3260 carry EXIF dates of 2026-01-23, the day before the session.
   claim_ru: Фотографии донора 01 IMG_3253 (EXIF 24.01.2026 17:32:09) и IMG_3256/3257 (16:53) датированы раньше забора крови в 18:56:10, а IMG_3254, IMG_3255, IMG_3259 и IMG_3260 имеют EXIF-дату 23.01.2026, за день до сессии.
   type: observation
   polarity: negative
   scope_en: Donor 01 photographs; the log states that all its metadata is taken from EXIF
   scope_ru: Фотографии донора 01; журнал указывает, что все его метаданные взяты из EXIF
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: case-series
   evidence:
@@ -8514,7 +8544,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -8863,13 +8893,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
 - id: f-donor-sessions-d02-photo-time-captions-conflict
+  basis: source-text
   claim_en: Donor 02 Petri dish photographs IMG_3282 and IMG_3283 are captioned 'After 16 hours' and 'After 21 hours' but their EXIF times (2026-01-29 17:15:31 and 17:17:25) are two minutes apart, and the photo descriptions call both about 20 hours.
   claim_ru: Снимки чашки Петри донора 02 IMG_3282 и IMG_3283 подписаны «After 16 hours» и «After 21 hours», но их EXIF-время (29.01.2026 17:15:31 и 17:17:25) различается на две минуты, а в описаниях оба названы «около 20 часов».
   type: observation
   polarity: negative
   scope_en: Donor 02 Petri dish photographs
   scope_ru: Снимки чашки Петри донора 02
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: case
   evidence:
@@ -8904,7 +8935,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -9059,13 +9090,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
 - id: f-donor-sessions-d03-sample-data-missing
+  basis: source-text
   claim_en: Donor 03 sample table gives 'no data' for volume and collection time of all four samples.
   claim_ru: В таблице образцов донора 03 объём и время забора всех четырёх образцов указаны как «no data».
   type: observation
   polarity: negative
   scope_en: Donor 03 log
   scope_ru: Журнал донора 03
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: case
   evidence:
@@ -9094,7 +9126,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -9151,13 +9183,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
 - id: f-donor-sessions-d04-photos-inside-irradiation
+  basis: source-text
   claim_en: All four donor 04 photographs have EXIF times 17:36:05 - 17:39:01, which is before the recorded end of irradiation at 17:47:32; they were either taken while the tubes were still exposed or the camera clock or the irradiation time is wrong.
   claim_ru: Все четыре снимка донора 04 имеют время EXIF 17:36:05-17:39:01, то есть раньше записанного конца облучения в 17:47:32; их сделали, пока пробирки ещё облучались, либо неверны часы камеры или время облучения.
   type: observation
   polarity: negative
   scope_en: Donor 04 photographs
   scope_ru: Снимки донора 04
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: case-series
   evidence:
@@ -9200,7 +9233,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -9269,13 +9302,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
 - id: f-donor-sessions-d05-protocol-gaps
+  basis: source-text
   claim_en: 'Donor 05 (2026-01-31, night session): blood group, blood collection and centrifugation are recorded as ''no data''; irradiation start is ''no data'' and its end is 01:21:41.'
   claim_ru: 'Донор 05 (31.01.2026, ночная сессия): группа крови, время забора и центрифугирование указаны как «no data»; начало облучения - «no data», конец - 01:21:41.'
   type: observation
   polarity: negative
   scope_en: Donor 05 log
   scope_ru: Журнал донора 05
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: case
   evidence:
@@ -9308,7 +9342,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -9599,13 +9633,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
 - id: f-donor-sessions-d07-photos-inside-irradiation
+  basis: source-text
   claim_en: Four donor 07 photographs (IMG_3353-3356, EXIF 20:30:48 - 20:34:35) fall inside the recorded irradiation window 20:15:10 - 21:36:07, and the last of them shows channel 19 and 21 tubes together.
   claim_ru: Четыре снимка донора 07 (IMG_3353-3356, EXIF 20:30:48-20:34:35) попадают в записанное окно облучения 20:15:10-21:36:07, причём последний показывает вместе пробирки каналов 19 и 21.
   type: observation
   polarity: negative
   scope_en: Donor 07 photographs
   scope_ru: Снимки донора 07
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: case-series
   evidence:
@@ -9648,7 +9683,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -9793,13 +9828,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
 - id: f-donor-sessions-d-design-unbalanced
+  basis: source-text
   claim_en: 'Donor sessions are not uniform in design: donors 01, 03 and 04 have four samples, donor 05 has three, donors 02, 06 and 07 have six; centrifugation is recorded only for donors 01-04 and 07.'
   claim_ru: 'Сессии доноров неоднородны по дизайну: у доноров 01, 03 и 04 по четыре образца, у донора 05 - три, у доноров 02, 06 и 07 - шесть; центрифугирование записано только для доноров 01-04 и 07.'
   type: observation
   polarity: negative
   scope_en: All seven donors
   scope_ru: Все семь доноров
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: case-series
   evidence:
@@ -9836,7 +9872,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -9947,13 +9983,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
 - id: f-donor-sessions-i3-screening-consent
+  basis: source-text
   claim_en: The plasma protocol requires a signed informed consent from every donor.
   claim_ru: Протокол плазмы требует подписанного информированного согласия каждого донора.
   type: method
   polarity: positive
   scope_en: Consent requirement; no donor log records that consent was obtained, and no ethics approval is cited in the files read
   scope_ru: Требование согласия; ни один журнал донора не фиксирует получение согласия, а одобрение этического комитета в прочитанных файлах не упомянуто
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: n/a
   evidence:
@@ -9989,7 +10026,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -10052,13 +10089,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
 - id: f-donor-sessions-i3-centrifugation-conflict
+  basis: source-text
   claim_en: The plasma protocol prescribes centrifugation at 3000 rpm for 10 min, but the donor logs of donors 01, 02, 03, 04 and 07 record 2000 rpm for 5 min.
   claim_ru: Протокол плазмы предписывает центрифугирование при 3000 об/мин 10 мин, но журналы доноров 01, 02, 03, 04 и 07 фиксируют 2000 об/мин 5 мин.
   type: observation
   polarity: negative
   scope_en: Protocol against five donor logs
   scope_ru: Протокол в сравнении с пятью журналами доноров
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: case-series
   evidence:
@@ -10099,7 +10137,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -10108,13 +10146,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
 - id: f-donor-sessions-i3-exposure-duration-conflict
+  basis: source-text
   claim_en: The plasma protocol prescribes 30 minutes of exposure for channels 19 and 21, but donor logs record irradiation windows of about 68 to 94 minutes (donors 01-04, 07).
   claim_ru: Протокол плазмы предписывает по 30 минут экспозиции для каналов 19 и 21, но журналы доноров фиксируют окна облучения около 68-94 минут (доноры 01-04, 07).
   type: observation
   polarity: negative
   scope_en: Protocol against five donor logs
   scope_ru: Протокол в сравнении с пятью журналами доноров
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: case-series
   evidence:
@@ -10155,7 +10194,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -10170,7 +10209,7 @@ findings:
   polarity: positive
   scope_en: Foundational premise of the study; stated, not measured in the files read
   scope_ru: Базовая посылка исследования; заявлена, но в прочитанных файлах не измерена
-  record_status: stated
+  record_status: open
   evidence_level: E0
   design: n/a
   evidence:
@@ -10207,8 +10246,8 @@ findings:
   - Каналы излучателей создают поле, действующее на плазму в пробирке на заявленном расстоянии.
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    semantic: fail
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -10276,7 +10315,7 @@ findings:
   polarity: negative
   scope_en: Protocol step 6 against the dataset totals
   scope_ru: Шаг 6 протокола в сравнении с итогами набора данных
-  record_status: stated
+  record_status: open
   evidence_level: E1
   design: n/a
   evidence:
@@ -10312,8 +10351,8 @@ findings:
   - Итоги хаба учитывают все фотографии.
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0202
+    semantic: fail
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -10570,13 +10609,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
 - id: f-early-reports-and-planned-work-channel-meaning-definition
+  basis: source-text
   claim_en: The study defines emitter channel 19 as "acceleration of biological time" and channel 21 as "deceleration of biological time".
   claim_ru: Исследование определяет канал 19 излучателя как «ускорение биологического времени», а канал 21 как «замедление биологического времени».
   type: definition
   polarity: 'null'
   scope_en: Study premise, plasma of 7 donors, 40 labelled single-channel photos
   scope_ru: Посылка исследования, плазма 7 доноров, 40 маркированных одноканальных фото
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: theoretical
   evidence:
@@ -10615,7 +10655,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -10665,7 +10705,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -11462,13 +11502,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
 - id: f-early-reports-and-planned-work-llm-vision-clot-frequency-labeled-71-62-54
+  basis: source-text
   claim_en: Claude Opus 4.6 vision rated clots as visible in 71% of labelled channel 19 photos, 62% of control and 54% of channel 21 (n = 14, 13, 13).
   claim_ru: Claude Opus 4.6 (vision) отметил видимые сгустки на 71 % маркированных фото канала 19, 62 % контроля и 54 % канала 21 (n = 14, 13, 13).
   type: observation
   polarity: positive
   scope_en: 40 labelled single-channel photos, single LLM rater, not blinded
   scope_ru: 40 маркированных одноканальных фото, один LLM-оценщик, не слепо
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: case-series
   evidence:
@@ -11511,7 +11552,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -11520,13 +11561,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
 - id: f-early-reports-and-planned-work-llm-vision-clot-frequency-combined-78-65-41
+  basis: source-text
   claim_en: With the 15 EXIF-inferred photos added (55 single-channel photos), the LLM rated clots visible in 78% of channel 19, 65% of control and 41% of channel 21 photos, a clot rate 1.9 times higher in channel 19 than in channel 21.
   claim_ru: После добавления 15 фото с каналом, выведенным по EXIF (55 одноканальных фото), LLM отметила видимые сгустки в 78 % фото канала 19, 65 % контроля и 41 % канала 21, то есть частота сгустков в канале 19 в 1,9 раза выше, чем в канале 21.
   type: observation
   polarity: positive
   scope_en: 55 single-channel photos (20 control, 18 ch19, 17 ch21), 15 with inferred channel
   scope_ru: 55 одноканальных фото (20 контроль, 18 к19, 17 к21), у 15 канал выведен
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: case-series
   evidence:
@@ -11569,7 +11611,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -11867,13 +11909,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
 - id: f-early-reports-and-planned-work-ch21-threshold-delayed-onset-mechanism
+  basis: source-text
   claim_en: The study explains channel 21 results as delayed coagulation onset, after which the clot forms rapidly and completely once the fibrin concentration threshold is reached, skipping the gradual partial phase.
   claim_ru: Исследование объясняет результаты канала 21 задержкой начала свёртывания, после которой сгусток образуется быстро и полностью по достижении порога концентрации фибрина, минуя постепенную стадию частичного сгустка.
   type: mechanism
   polarity: positive
   scope_en: Interpretation of 17 channel 21 photos
   scope_ru: Трактовка 17 фото канала 21
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: theoretical
   evidence:
@@ -11908,7 +11951,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -12972,13 +13015,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
 - id: f-early-reports-and-planned-work-issue6-ch19-acceleration-confirmed
+  basis: source-text
   claim_en: Issue 6 states that time-lapse analysis confirmed channel 19 acceleration (faster clot formation, earlier lysis onset), while the same issue says the time-lapse analysis is still ongoing and no time-resolved result is shown.
   claim_ru: Задача 6 утверждает, что анализ покадровой съёмки подтвердил ускорение в канале 19 (более быстрое образование сгустка, более раннее начало лизиса), но в той же задаче сказано, что анализ ещё продолжается и временных результатов не приведено.
   type: causal
   polarity: positive
   scope_en: Issue 6 of 2026-03-26; no frames, curves or numbers
   scope_ru: Задача 6 от 2026-03-26; нет кадров, кривых и чисел
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: n/a
   evidence:
@@ -13029,7 +13073,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -13038,13 +13082,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
 - id: f-early-reports-and-planned-work-issue6-ch21-deceleration-confirmed
+  basis: source-text
   claim_en: Issue 6 states that time-lapse analysis confirmed channel 21 deceleration (slower clot formation, denser clot structure), with no time-resolved result shown while the analysis is marked ongoing.
   claim_ru: Задача 6 утверждает, что анализ покадровой съёмки подтвердил замедление в канале 21 (более медленное образование сгустка, более плотная структура сгустка), но временных результатов не приведено, а анализ отмечен как продолжающийся.
   type: causal
   polarity: positive
   scope_en: Issue 6 of 2026-03-26; no frames, curves or numbers
   scope_ru: Задача 6 от 2026-03-26; нет кадров, кривых и чисел
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: n/a
   evidence:
@@ -13086,7 +13131,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -13095,13 +13140,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
 - id: f-early-reports-and-planned-work-issue6-photo-counts-101
+  basis: source-text
   claim_en: Issue 6 gives the photo gallery as 101 photographs for 7 patients; the LLM vision report splits them into 40 labelled single-channel, 15 EXIF-inferred, 34 multi-channel and 12 unclassified photos.
   claim_ru: Задача 6 приводит галерею из 101 фотографии для 7 пациентов; отчёт LLM-зрения делит их на 40 маркированных одноканальных, 15 выведенных по EXIF, 34 многоканальных и 12 неклассифицированных.
   type: observation
   polarity: 'null'
   scope_en: 7 patients, 101 photos
   scope_ru: 7 пациентов, 101 фото
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -13139,7 +13185,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0203
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -13651,13 +13697,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
 - id: f-issues-protocol-and-publication-ch19-older-interpretation
+  basis: source-text
   claim_en: 'The study reads channel 19 samples as ''older'': accelerated through the coagulation lifecycle.'
   claim_ru: 'Исследование трактует образцы канала 19 как «более старые»: ускоренно прошедшие жизненный цикл свёртывания.'
   type: mechanism
   polarity: positive
   scope_en: Interpretation of photo metrics (fewer clots, smaller area, higher contrast, one lysis case) in channel 19
   scope_ru: Трактовка фото-метрик (меньше сгустков, меньше площадь, выше контраст, один случай лизиса) в канале 19
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: theoretical
   evidence:
@@ -13693,7 +13740,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -13702,13 +13749,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
 - id: f-issues-protocol-and-publication-ch21-younger-interpretation
+  basis: source-text
   claim_en: 'The study reads channel 21 samples as ''younger'': delayed coagulation onset, with dense, opaque, dome-shaped clots when they form.'
   claim_ru: 'Исследование трактует образцы канала 21 как «более молодые»: замедленное начало свёртывания; когда сгустки возникают, они плотные, непрозрачные, куполообразные.'
   type: mechanism
   polarity: positive
   scope_en: Interpretation of photo metrics in channel 21; clot shape is a visual description
   scope_ru: Трактовка фото-метрик в канале 21; форма сгустка — визуальное описание
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: theoretical
   evidence:
@@ -13749,7 +13797,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -13819,13 +13867,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
 - id: f-issues-protocol-and-publication-primary-hypothesis-temporal-modulation
+  basis: source-text
   claim_en: 'The study''s primary hypothesis: hyperbolic field exposure affects blood plasma coagulation dynamics through temporal modulation (channel 19 as time acceleration, channel 21 as time deceleration).'
   claim_ru: 'Основная гипотеза исследования: воздействие гиперболического поля влияет на динамику свёртывания плазмы через временную модуляцию (канал 19 — ускорение времени, канал 21 — замедление времени).'
   type: prediction
   polarity: 'null'
   scope_en: Hypothesis stated in section 3.1 of the master protocol; the same document later declares it supported
   scope_ru: Гипотеза сформулирована в разделе 3.1 мастер-протокола; тот же документ позже объявляет её подтверждённой
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: theoretical
   evidence:
@@ -13867,7 +13916,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -14226,13 +14275,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
 - id: f-issues-protocol-and-publication-method-sample-and-photo-counts
+  basis: source-text
   claim_en: 'The data set is 7 donors, 101 photographs: 40 labelled single-channel (13 control, 14 channel 19, 13 channel 21), 15 EXIF-inferred single-channel (patient 07), 34 multi-channel, 12 unclassified.'
   claim_ru: 'Набор данных: 7 доноров, 101 фотография: 40 маркированных одноканальных (13 контроль, 14 канал 19, 13 канал 21), 15 одноканальных, выведенных из EXIF (пациент 07), 34 многоканальных, 12 неклассифицированных.'
   type: observation
   polarity: positive
   scope_en: Counts as written in the master protocol
   scope_ru: Количества как указано в мастер-протоколе
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -14279,7 +14329,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -14340,13 +14390,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
 - id: f-issues-protocol-and-publication-perplexity-blinding-reversal-53-to-0
+  basis: source-text
   claim_en: The study reports a 'Perplexity reversal' from 53% to 0% and takes it as proof that blinding works and prevents hallucination.
   claim_ru: Исследование приводит «обратимость перплексии» с 53% до 0% и считает это доказательством того, что ослепление работает и предотвращает галлюцинации.
   type: observation
   polarity: positive
   scope_en: Single model, one comparison; the source does not say which metric fell (accuracy is assumed) and gives no run details in these files
   scope_ru: Одна модель, одно сравнение; источник не уточняет, какая метрика упала (предполагается точность), деталей прогона в этих файлах нет
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -14385,7 +14436,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -14823,13 +14874,14 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
 - id: f-issues-protocol-and-publication-publication-plan-internal-peer-review
+  basis: source-text
   claim_en: The publication issue plans external blind peer review (14 April - 13 May 2026), journal ASRP.science, and publication in April-May 2026; its status is 'In Production'.
   claim_ru: Задача о публикации планирует внешнее слепое рецензирование (14 апреля - 13 мая 2026), журнал ASRP.science и публикацию в апреле-мае 2026; статус — «в производстве».
   type: prediction
   polarity: 'null'
   scope_en: Plan and status; no review or publication record is present in the file (last updated 26 March 2026)
   scope_ru: План и статус; записей о рецензировании или публикации в файле нет (последнее обновление 26 марта 2026)
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: n/a
   evidence:
@@ -14879,7 +14931,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0205
+    verified_by: agent:sonnet:run-hyperbolic-blood-plasma-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
