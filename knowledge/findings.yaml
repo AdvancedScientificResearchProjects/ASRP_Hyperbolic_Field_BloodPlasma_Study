@@ -3525,12 +3525,16 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: null
-  falsifiable_by_ru: null
-  alternatives_en: &id019 []
-  alternatives_ru: *id019
-  assumptions_en: &id020 []
-  assumptions_ru: *id020
+  falsifiable_by_en: A time-lapse image series or video of the tubes stored in the repository would refute it.
+  falsifiable_by_ru: Хранящаяся в репозитории серия таймлапс-снимков или видео пробирок опровергла бы это.
+  alternatives_en:
+  - Time-lapse frames exist elsewhere (another repository or drive) and the audit searched only this repository.
+  alternatives_ru:
+  - Кадры таймлапса существуют в другом месте (другой репозиторий или диск), а аудит искал только в этом репозитории.
+  assumptions_en:
+  - The audit scanned the full dataset directory of the repository.
+  assumptions_ru:
+  - Аудит просмотрел весь каталог данных репозитория.
   verification:
     mechanical: pass
     semantic: pass
@@ -3573,10 +3577,10 @@ findings:
     p: null
   falsifiable_by_en: null
   falsifiable_by_ru: null
-  alternatives_en: &id021 []
-  alternatives_ru: *id021
-  assumptions_en: &id022 []
-  assumptions_ru: *id022
+  alternatives_en: &id019 []
+  alternatives_ru: *id019
+  assumptions_en: &id020 []
+  assumptions_ru: *id020
   verification:
     mechanical: pass
     semantic: pass
@@ -3627,10 +3631,10 @@ findings:
     p: null
   falsifiable_by_en: null
   falsifiable_by_ru: null
-  alternatives_en: &id023 []
-  alternatives_ru: *id023
-  assumptions_en: &id024 []
-  assumptions_ru: *id024
+  alternatives_en: &id021 []
+  alternatives_ru: *id021
+  assumptions_en: &id022 []
+  assumptions_ru: *id022
   verification:
     mechanical: pass
     semantic: pass
@@ -3669,10 +3673,10 @@ findings:
     p: null
   falsifiable_by_en: null
   falsifiable_by_ru: null
-  alternatives_en: &id025 []
-  alternatives_ru: *id025
-  assumptions_en: &id026 []
-  assumptions_ru: *id026
+  alternatives_en: &id023 []
+  alternatives_ru: *id023
+  assumptions_en: &id024 []
+  assumptions_ru: *id024
   verification:
     mechanical: pass
     semantic: pass
@@ -3715,10 +3719,10 @@ findings:
     p: null
   falsifiable_by_en: null
   falsifiable_by_ru: null
-  alternatives_en: &id027 []
-  alternatives_ru: *id027
-  assumptions_en: &id028 []
-  assumptions_ru: *id028
+  alternatives_en: &id025 []
+  alternatives_ru: *id025
+  assumptions_en: &id026 []
+  assumptions_ru: *id026
   verification:
     mechanical: pass
     semantic: pass
@@ -3765,10 +3769,10 @@ findings:
     p: null
   falsifiable_by_en: null
   falsifiable_by_ru: null
-  alternatives_en: &id029 []
-  alternatives_ru: *id029
-  assumptions_en: &id030 []
-  assumptions_ru: *id030
+  alternatives_en: &id027 []
+  alternatives_ru: *id027
+  assumptions_en: &id028 []
+  assumptions_ru: *id028
   verification:
     mechanical: pass
     semantic: pass
@@ -3815,10 +3819,10 @@ findings:
     p: null
   falsifiable_by_en: null
   falsifiable_by_ru: null
-  alternatives_en: &id031 []
-  alternatives_ru: *id031
-  assumptions_en: &id032 []
-  assumptions_ru: *id032
+  alternatives_en: &id029 []
+  alternatives_ru: *id029
+  assumptions_en: &id030 []
+  assumptions_ru: *id030
   verification:
     mechanical: pass
     semantic: pass
@@ -4001,12 +4005,16 @@ findings:
     ci: null
     n: 19
     p: null
-  falsifiable_by_en: null
-  falsifiable_by_ru: null
-  alternatives_en: &id033 []
-  alternatives_ru: *id033
-  assumptions_en: &id034 []
-  assumptions_ru: *id034
+  falsifiable_by_en: A CV model on the 19 triplets with a binomial p below 0.05 against one third, reproducible from the stored scripts, would refute it.
+  falsifiable_by_ru: CV-модель на 19 триплетах с биномиальным p ниже 0,05 против одной трети, воспроизводимая по сохранённым скриптам, опровергла бы это.
+  alternatives_en:
+  - The audit used a different test or tie rule than the reports, so a model may pass under another convention.
+  alternatives_ru:
+  - Аудит использовал иной тест или правило ничьих, чем отчёты, и модель может пройти при другой конвенции.
+  assumptions_en:
+  - Chance level is one third per triplet and the 19 triplets are treated as exchangeable.
+  assumptions_ru:
+  - Случайный уровень — одна треть на триплет, а 19 триплетов считаются взаимозаменяемыми.
   verification:
     mechanical: pass
     semantic: pass
@@ -4091,10 +4099,10 @@ findings:
     p: null
   falsifiable_by_en: null
   falsifiable_by_ru: null
-  alternatives_en: &id035 []
-  alternatives_ru: *id035
-  assumptions_en: &id036 []
-  assumptions_ru: *id036
+  alternatives_en: &id031 []
+  alternatives_ru: *id031
+  assumptions_en: &id032 []
+  assumptions_ru: *id032
   verification:
     mechanical: pass
     semantic: pass
@@ -4177,12 +4185,16 @@ findings:
     ci: null
     n: 1
     p: null
-  falsifiable_by_en: null
-  falsifiable_by_ru: null
-  alternatives_en: &id037 []
-  alternatives_ru: *id037
-  assumptions_en: &id038 []
-  assumptions_ru: *id038
+  falsifiable_by_en: A second photograph with documented lysis in any group, or a count of lysis photographs different from one, would refute it.
+  falsifiable_by_ru: Вторая фотография с задокументированным лизисом в любой группе или иное, чем один, число снимков с лизисом опровергли бы это.
+  alternatives_en:
+  - Lysis was visible in other photographs but not labelled by the rater.
+  alternatives_ru:
+  - Лизис был виден на других снимках, но оценщик его не отметил.
+  assumptions_en:
+  - The count of one comes from the study's own image labelling, not from an independent blinded review.
+  assumptions_ru:
+  - Число один получено из собственной разметки изображений, а не из независимой слепой проверки.
   verification:
     mechanical: pass
     semantic: pass
@@ -4221,10 +4233,10 @@ findings:
     p: null
   falsifiable_by_en: null
   falsifiable_by_ru: null
-  alternatives_en: &id039 []
-  alternatives_ru: *id039
-  assumptions_en: &id040 []
-  assumptions_ru: *id040
+  alternatives_en: &id033 []
+  alternatives_ru: *id033
+  assumptions_en: &id034 []
+  assumptions_ru: *id034
   verification:
     mechanical: pass
     semantic: pass
@@ -4307,12 +4319,16 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: null
-  falsifiable_by_ru: null
-  alternatives_en: &id041 []
-  alternatives_ru: *id041
-  assumptions_en: &id042 []
-  assumptions_ru: *id042
+  falsifiable_by_en: An inferential test (with a stated hypothesis, unit and p-value) behind the Issue 1 declaration, stored in the repository, would refute it.
+  falsifiable_by_ru: Хранящийся в репозитории статистический тест (с заданной гипотезой, единицей и p-значением) за декларацией Issue 1 опроверг бы это.
+  alternatives_en:
+  - The declaration is meant as a working label of a pilot, not as an inferential conclusion.
+  alternatives_ru:
+  - Декларация задумана как рабочая отметка пилота, а не как статистический вывод.
+  assumptions_en:
+  - The audit reviewed every analysis file linked from Issue 1.
+  assumptions_ru:
+  - Аудит просмотрел все файлы анализа, связанные с Issue 1.
   verification:
     mechanical: pass
     semantic: pass
@@ -4349,12 +4365,16 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: null
-  falsifiable_by_ru: null
-  alternatives_en: &id043 []
-  alternatives_ru: *id043
-  assumptions_en: &id044 []
-  assumptions_ru: *id044
+  falsifiable_by_en: A significance test of the -37% clot count and -42% clot area figures found in the repository would refute it.
+  falsifiable_by_ru: Найденный в репозитории тест значимости для цифр -37% по числу сгустков и -42% по площади опроверг бы это.
+  alternatives_en:
+  - '"Significant" is used in a colloquial sense (large difference), not in the statistical sense.'
+  alternatives_ru:
+  - «Значимый» употреблено в бытовом смысле (большая разница), а не в статистическом.
+  assumptions_en:
+  - The audit found no test script, notebook or report table with a p-value for these figures.
+  assumptions_ru:
+  - Аудит не нашёл скрипта, блокнота или таблицы отчёта с p-значением для этих цифр.
   verification:
     mechanical: pass
     semantic: pass
@@ -4393,10 +4413,10 @@ findings:
     p: null
   falsifiable_by_en: null
   falsifiable_by_ru: null
-  alternatives_en: &id045 []
-  alternatives_ru: *id045
-  assumptions_en: &id046 []
-  assumptions_ru: *id046
+  alternatives_en: &id035 []
+  alternatives_ru: *id035
+  assumptions_en: &id036 []
+  assumptions_ru: *id036
   verification:
     mechanical: pass
     semantic: pass
@@ -4483,12 +4503,16 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: null
-  falsifiable_by_ru: null
-  alternatives_en: &id047 []
-  alternatives_ru: *id047
-  assumptions_en: &id048 []
-  assumptions_ru: *id048
+  falsifiable_by_en: Fibrinogen, D-dimer, PT, APTT or clotting-time values for the donors found in this repository would refute it.
+  falsifiable_by_ru: Значения фибриногена, D-димера, ПВ, АЧТВ или времени свёртывания по донорам, найденные в этом репозитории, опровергли бы это.
+  alternatives_en:
+  - The panel was run and the results are held in a clinic or another repository not linked here.
+  alternatives_ru:
+  - Панель выполнена, а результаты хранятся в клинике или другом репозитории без ссылки отсюда.
+  assumptions_en:
+  - The audit covers the full repository, including the data directories and issue files.
+  assumptions_ru:
+  - Аудит охватывает весь репозиторий, включая каталоги данных и файлы issues.
   verification:
     mechanical: pass
     semantic: pass
@@ -4527,10 +4551,10 @@ findings:
     p: null
   falsifiable_by_en: null
   falsifiable_by_ru: null
-  alternatives_en: &id049 []
-  alternatives_ru: *id049
-  assumptions_en: &id050 []
-  assumptions_ru: *id050
+  alternatives_en: &id037 []
+  alternatives_ru: *id037
+  assumptions_en: &id038 []
+  assumptions_ru: *id038
   verification:
     mechanical: pass
     semantic: pass
@@ -4569,10 +4593,10 @@ findings:
     p: null
   falsifiable_by_en: null
   falsifiable_by_ru: null
-  alternatives_en: &id051 []
-  alternatives_ru: *id051
-  assumptions_en: &id052 []
-  assumptions_ru: *id052
+  alternatives_en: &id039 []
+  alternatives_ru: *id039
+  assumptions_en: &id040 []
+  assumptions_ru: *id040
   verification:
     mechanical: pass
     semantic: pass
@@ -4631,10 +4655,10 @@ findings:
     p: null
   falsifiable_by_en: null
   falsifiable_by_ru: null
-  alternatives_en: &id053 []
-  alternatives_ru: *id053
-  assumptions_en: &id054 []
-  assumptions_ru: *id054
+  alternatives_en: &id041 []
+  alternatives_ru: *id041
+  assumptions_en: &id042 []
+  assumptions_ru: *id042
   verification:
     mechanical: pass
     semantic: pass
@@ -4689,10 +4713,10 @@ findings:
     p: null
   falsifiable_by_en: null
   falsifiable_by_ru: null
-  alternatives_en: &id055 []
-  alternatives_ru: *id055
-  assumptions_en: &id056 []
-  assumptions_ru: *id056
+  alternatives_en: &id043 []
+  alternatives_ru: *id043
+  assumptions_en: &id044 []
+  assumptions_ru: *id044
   verification:
     mechanical: pass
     semantic: pass
@@ -4735,10 +4759,10 @@ findings:
     p: null
   falsifiable_by_en: null
   falsifiable_by_ru: null
-  alternatives_en: &id057 []
-  alternatives_ru: *id057
-  assumptions_en: &id058 []
-  assumptions_ru: *id058
+  alternatives_en: &id045 []
+  alternatives_ru: *id045
+  assumptions_en: &id046 []
+  assumptions_ru: *id046
   verification:
     mechanical: pass
     semantic: pass
@@ -4781,10 +4805,10 @@ findings:
     p: null
   falsifiable_by_en: null
   falsifiable_by_ru: null
-  alternatives_en: &id059 []
-  alternatives_ru: *id059
-  assumptions_en: &id060 []
-  assumptions_ru: *id060
+  alternatives_en: &id047 []
+  alternatives_ru: *id047
+  assumptions_en: &id048 []
+  assumptions_ru: *id048
   verification:
     mechanical: pass
     semantic: pass
@@ -4869,10 +4893,10 @@ findings:
     p: null
   falsifiable_by_en: null
   falsifiable_by_ru: null
-  alternatives_en: &id061 []
-  alternatives_ru: *id061
-  assumptions_en: &id062 []
-  assumptions_ru: *id062
+  alternatives_en: &id049 []
+  alternatives_ru: *id049
+  assumptions_en: &id050 []
+  assumptions_ru: *id050
   verification:
     mechanical: pass
     semantic: pass
@@ -5518,14 +5542,16 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: null
-  falsifiable_by_ru: null
+  falsifiable_by_en: A CV result with p below 0.05 against chance, reproducible from the stored scripts, would refute it; the CV report text without the words "suggestive but inconclusive" would show the quote is wrong.
+  falsifiable_by_ru: CV-результат с p ниже 0,05 против случайного, воспроизводимый по сохранённым скриптам, опроверг бы это; отсутствие слов «suggestive but inconclusive» в тексте CV-отчёта означало бы ошибку цитаты.
   alternatives_en:
   - The CV report may rate the result differently in its full text; this finding rests on the study's quotation.
   alternatives_ru:
   - Полный текст отчёта по CV может оценивать результат иначе; вывод опирается на цитату исследования.
-  assumptions_en: []
-  assumptions_ru: []
+  assumptions_en:
+  - The report's "best result" refers to the DINOv2 probe (p = 0.1462), as the report table shows.
+  assumptions_ru:
+  - «Лучший результат» отчёта относится к зонду DINOv2 (p = 0,1462), как показывает таблица отчёта.
   verification:
     mechanical: pass
     semantic: pass
@@ -5610,12 +5636,16 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: null
-  falsifiable_by_ru: null
-  alternatives_en: []
-  alternatives_ru: []
-  assumptions_en: []
-  assumptions_ru: []
+  falsifiable_by_en: The OSF record listing different primary outcomes (for example image-based outcomes) would refute it.
+  falsifiable_by_ru: Запись OSF с другими первичными исходами (например, основанными на изображениях) опровергла бы это.
+  alternatives_en:
+  - The registration text in the repository is an older or edited draft and the live OSF record names other outcomes.
+  alternatives_ru:
+  - Текст регистрации в репозитории — старый или отредактированный черновик, а живая запись OSF называет другие исходы.
+  assumptions_en:
+  - OSF_PREREGISTRATION.md reproduces the registered text faithfully.
+  assumptions_ru:
+  - OSF_PREREGISTRATION.md точно воспроизводит зарегистрированный текст.
   verification:
     mechanical: pass
     semantic: pass
@@ -5652,14 +5682,16 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: null
-  falsifiable_by_ru: null
+  falsifiable_by_en: The OSF record specifying a different analysis (for example binomial tests of blinded verdicts) would refute it.
+  falsifiable_by_ru: Запись OSF с другим анализом (например, биномиальными тестами слепых вердиктов) опровергла бы это.
   alternatives_en:
   - The analyses actually run (binomial tests on blinded LLM verdicts, linear probes) are not the registered ANOVA.
   alternatives_ru:
   - Фактически выполненные анализы (биномиальные тесты вердиктов LLM, линейные пробы) — не зарегистрированная ANOVA.
-  assumptions_en: []
-  assumptions_ru: []
+  assumptions_en:
+  - The registered analysis text in the repository matches the OSF record.
+  assumptions_ru:
+  - Текст зарегистрированного анализа в репозитории совпадает с записью OSF.
   verification:
     mechanical: pass
     semantic: pass
@@ -5789,10 +5821,14 @@ findings:
     p: null
   falsifiable_by_en: The OSF record showing a different registration date or DOI would refute it.
   falsifiable_by_ru: Запись OSF с другой датой регистрации или DOI опровергла бы утверждение.
-  alternatives_en: []
-  alternatives_ru: []
-  assumptions_en: []
-  assumptions_ru: []
+  alternatives_en:
+  - The date shown is the creation date of the draft and the registration was frozen at another time.
+  alternatives_ru:
+  - Указанная дата — дата создания черновика, а регистрация была заморожена в другое время.
+  assumptions_en:
+  - The date in OSF_PREREGISTRATION.md is the registration date shown on OSF.
+  assumptions_ru:
+  - Дата в OSF_PREREGISTRATION.md — это дата регистрации, показанная на OSF.
   verification:
     mechanical: pass
     semantic: pass
@@ -5945,12 +5981,16 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: null
-  falsifiable_by_ru: null
-  alternatives_en: []
-  alternatives_ru: []
-  assumptions_en: []
-  assumptions_ru: []
+  falsifiable_by_en: An OSF record whose title or text names blood plasma coagulation and hyperbolic emitters would refute it.
+  falsifiable_by_ru: Запись OSF, в названии или тексте которой названы свёртывание плазмы крови и гиперболические излучатели, опровергла бы это.
+  alternatives_en:
+  - The general title is an umbrella project name and the plasma study is described inside the registration text.
+  alternatives_ru:
+  - Общее название — имя зонтичного проекта, а исследование плазмы описано внутри текста регистрации.
+  assumptions_en:
+  - The repository would cite a published article if one existed under that title.
+  assumptions_ru:
+  - Репозиторий сослался бы на опубликованную статью, если бы она существовала под этим названием.
   verification:
     mechanical: pass
     semantic: pass
@@ -5991,12 +6031,16 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: null
-  falsifiable_by_ru: null
-  alternatives_en: []
-  alternatives_ru: []
-  assumptions_en: []
-  assumptions_ru: []
+  falsifiable_by_en: A comparison of the stored registration text with the live OSF record would settle it; a verified match would refute the "not verified" status.
+  falsifiable_by_ru: Сверка сохранённого текста регистрации с живой записью OSF разрешила бы вопрос; подтверждённое совпадение сняло бы статус «не проверено».
+  alternatives_en:
+  - The study verified the OSF record but did not document the check.
+  alternatives_ru:
+  - Исследование сверило запись OSF, но не задокументировало проверку.
+  assumptions_en:
+  - No verification note exists anywhere in the repository.
+  assumptions_ru:
+  - Заметки о проверке нет нигде в репозитории.
   verification:
     mechanical: pass
     semantic: pass
@@ -6341,10 +6385,14 @@ findings:
     p: null
   falsifiable_by_en: A significance test of the CV-detector numbers found in the repository would refute it.
   falsifiable_by_ru: Тест значимости чисел CV-детектора, найденный в репозитории, опроверг бы утверждение.
-  alternatives_en: []
-  alternatives_ru: []
-  assumptions_en: []
-  assumptions_ru: []
+  alternatives_en:
+  - The word "significant" is meant descriptively and not as a statistical claim.
+  alternatives_ru:
+  - Слово «значимый» употреблено описательно, а не как статистическое утверждение.
+  assumptions_en:
+  - No test file for the detector figures exists in the repository.
+  assumptions_ru:
+  - Файла теста для цифр детектора в репозитории нет.
   verification:
     mechanical: pass
     semantic: pass
@@ -6613,10 +6661,14 @@ findings:
     p: null
   falsifiable_by_en: Evidence that photographs or triplets from one donor are statistically independent (for example a design with randomised repeated draws per donor) would refute it.
   falsifiable_by_ru: Подтверждение, что фотографии или триплеты одного донора статистически независимы (например дизайн с рандомизированными повторными забором на донора), опровергло бы утверждение.
-  alternatives_en: []
-  alternatives_ru: []
-  assumptions_en: []
-  assumptions_ru: []
+  alternatives_en:
+  - Photographs of one donor taken under three channels in the same session are treated as paired samples, which a paired design would justify.
+  alternatives_ru:
+  - Фотографии одного донора при трёх каналах в одной сессии считаются парными выборками, что оправдал бы парный дизайн.
+  assumptions_en:
+  - Triplets and photographs from one donor share donor-level biology and handling.
+  assumptions_ru:
+  - Триплеты и фотографии одного донора разделяют донорскую биологию и обработку.
   verification:
     mechanical: pass
     semantic: pass
@@ -6991,10 +7043,14 @@ findings:
     p: null
   falsifiable_by_en: A statistics script or documented method reproducing p = 0.027 from 11 of 19 would refute the "method not stated" part.
   falsifiable_by_ru: Скрипт или описанный метод, воспроизводящий p = 0,027 из 11 из 19, опроверг бы часть «метод не указан».
-  alternatives_en: []
-  alternatives_ru: []
-  assumptions_en: []
-  assumptions_ru: []
+  alternatives_en:
+  - The reported 0.027 comes from a different test (for example a normal approximation) than the exact binomial, so the two numbers are not in conflict.
+  alternatives_ru:
+  - Заявленное 0,027 получено другим тестом (например, нормальным приближением), чем точный биномиальный, и числа не противоречат друг другу.
+  assumptions_en:
+  - Chance level is one third and the test is one-sided on 11 of 19.
+  assumptions_ru:
+  - Случайный уровень — одна треть, тест односторонний для 11 из 19.
   verification:
     mechanical: pass
     semantic: pass
@@ -7041,8 +7097,10 @@ findings:
   - The channel 19 tubes truly look different, and the model detected that regardless of position.
   alternatives_ru:
   - Пробирки канала 19 действительно выглядят иначе, и модель заметила это независимо от позиции.
-  assumptions_en: []
-  assumptions_ru: []
+  assumptions_en:
+  - The prompt files in the repository are the prompts actually sent to the providers.
+  assumptions_ru:
+  - Файлы запросов в репозитории — это запросы, реально отправленные провайдерам.
   verification:
     mechanical: pass
     semantic: pass
@@ -10049,6 +10107,8 @@ findings:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+  falsifiable_by_en: Assay values (PT, APTT, fibrinogen, D-dimer, platelet count) in any donor log or linked repository would refute it.
+  falsifiable_by_ru: Значения анализов (ПВ, АЧТВ, фибриноген, D-димер, тромбоциты) в любом журнале донора или связанном репозитории опровергли бы это.
 - id: f-donor-sessions-i3-blinding-and-llm-protocol
   claim_en: The protocol specifies blinded analysis (samples labelled A/B/C), triple-run validation and a multi-provider analysis with 8 LLM and CV models, while issue 7 on the blind analysis protocol is listed as open.
   claim_ru: Протокол задаёт слепой анализ (образцы A/B/C), тройную проверку и мультипровайдерный анализ с 8 LLM и CV-моделями, при этом задача 7 о протоколе ослепления указана как открытая.
@@ -10968,6 +11028,16 @@ findings:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+  falsifiable_by_en: A donor-level analysis showing the same channel difference in the five donors without antibiotics would weaken the artefact explanation; the donor logs listing different antibiotic use would refute the claim.
+  falsifiable_by_ru: Донорский анализ, показывающий ту же разницу каналов у пяти доноров без антибиотиков, ослабил бы объяснение артефактом; журналы с иными данными об антибиотиках опровергли бы утверждение.
+  alternatives_en:
+  - Fast coagulation of antibiotic donors is a chance finding in two donors and no artefact.
+  alternatives_ru:
+  - Быстрое свёртывание у доноров на антибиотиках — случайность у двух доноров, а не артефакт.
+  assumptions_en:
+  - Antibiotic use is documented correctly for each donor.
+  assumptions_ru:
+  - Приём антибиотиков верно задокументирован для каждого донора.
 - id: f-early-reports-and-planned-work-no-biochemical-data-in-early-report
   claim_en: The early AI analysis is based solely on visual features of photographs and has no biochemical data.
   claim_ru: Ранний ИИ-анализ основан только на визуальных признаках фотографий и не содержит биохимических данных.
@@ -11004,6 +11074,16 @@ findings:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+  falsifiable_by_en: A biochemical dataset used by the early report would refute it.
+  falsifiable_by_ru: Использованный ранним отчётом биохимический набор данных опроверг бы это.
+  alternatives_en:
+  - Biochemical data existed at the time but the early report chose not to use it.
+  alternatives_ru:
+  - Биохимические данные существовали, но ранний отчёт решил их не использовать.
+  assumptions_en:
+  - The early report lists all its data inputs.
+  assumptions_ru:
+  - Ранний отчёт перечисляет все свои входные данные.
 - id: f-early-reports-and-planned-work-recommend-timelapse-shots-every-10-min
   claim_en: In February 2026 the study listed time-lapse photography with a shot every 10 minutes as a recommended addition for the next experiment.
   claim_ru: В феврале 2026 исследование указало покадровую съёмку с кадром каждые 10 минут как рекомендуемое дополнение к следующему эксперименту.
@@ -11994,6 +12074,16 @@ findings:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+  falsifiable_by_en: The rater prompt shown to contain no channel meanings or expected effects would refute it.
+  falsifiable_by_ru: Запрос оценщику, в котором нет значений каналов и ожидаемых эффектов, опроверг бы это.
+  alternatives_en:
+  - The context did not change the ratings, which a blinded rerun on the same photographs would show.
+  alternatives_ru:
+  - Контекст не повлиял на оценки, что показал бы слепой повтор на тех же фотографиях.
+  assumptions_en:
+  - The report text describing the prompt is accurate.
+  assumptions_ru:
+  - Текст отчёта, описывающий запрос, точен.
 - id: f-early-reports-and-planned-work-llm-single-model-no-interrater
   claim_en: Only one model (Claude Opus 4.6) rated the photos, and no inter-rater reliability metric exists; multi-model consensus is pending.
   claim_ru: Фото оценивала только одна модель (Claude Opus 4.6), метрики согласия оценщиков нет; консенсус нескольких моделей ожидается.
@@ -12034,6 +12124,16 @@ findings:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+  falsifiable_by_en: A second rater or model scoring the same 55 photographs with a reported agreement statistic would refute it.
+  falsifiable_by_ru: Второй оценщик или модель, оценившие те же 55 фотографий с заявленной статистикой согласия, опровергли бы это.
+  alternatives_en:
+  - Inter-rater agreement was computed in a later report not covered by this early report.
+  alternatives_ru:
+  - Согласие оценщиков вычислено в более позднем отчёте, который этот ранний отчёт не охватывает.
+  assumptions_en:
+  - The statement describes the state at the time of the report.
+  assumptions_ru:
+  - Утверждение описывает состояние на момент отчёта.
 - id: f-early-reports-and-planned-work-llm-small-sample-no-significance-test
   claim_en: The LLM vision report states that with 7 donors and 55 single-channel photos, statistical significance testing is not applicable.
   claim_ru: Отчёт LLM vision сообщает, что при 7 донорах и 55 одноканальных фото проверка статистической значимости неприменима.
@@ -12070,6 +12170,16 @@ findings:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+  falsifiable_by_en: A significance test on the 55 photographs reported with donor-level handling would refute it.
+  falsifiable_by_ru: Тест значимости на 55 фотографиях с учётом донорского уровня опроверг бы это.
+  alternatives_en:
+  - The sample is analysable with a donor-level non-parametric or mixed model, so a test is applicable.
+  alternatives_ru:
+  - Выборка поддаётся донорскому непараметрическому или смешанному анализу, и тест применим.
+  assumptions_en:
+  - The report's statement means no test was run, not that none could be.
+  assumptions_ru:
+  - Утверждение отчёта означает, что тест не проводился, а не что он невозможен.
 - id: f-early-reports-and-planned-work-cv-segment-analysis-rejected-95-false-positive
   claim_en: 'The classical CV segment analysis (SAM-2 plus HSV) is rejected by the later report: 95% or more false positives, glass tube walls detected as plasma, and an IoU of 48%; its clot counts (control 8.9, channel 19 5.6, channel 21 8.7) are called counter-intuitive and driven by glass artefacts.'
   claim_ru: 'Классический CV-анализ сегментов (SAM-2 и HSV) отвергнут поздним отчётом: 95 % и более ложных срабатываний, стенки стеклянных пробирок распознаны как плазма, IoU 48 %; его числа сгустков (контроль 8,9, канал 19 5,6, канал 21 8,7) названы контринтуитивными и вызванными артефактами стекла.'
@@ -12771,19 +12881,19 @@ findings:
     p: null
   falsifiable_by_en: Repeat with standardised imaging, blinded counting and at least 30 donors; a clot-count difference near zero, or a difference as large in an unexposed second control, refutes it.
   falsifiable_by_ru: Повтор со стандартизированной съёмкой, слепым подсчётом и не менее чем 30 донорами; разница числа сгустков около нуля или такая же разница во втором необлучённом контроле опровергает вывод.
-  alternatives_en: &id063
+  alternatives_en: &id051
   - Photo angle, exposure and white balance varied shot to shot (study's own limitation), so differences in measured clot count or area can come from imaging, not plasma.
   - Control tubes stood 1.5 m from the emitters, so control and exposed tubes also differ in position, light and handling.
   - Two patients were on antibiotics; small groups mean one donor can move a group mean.
-  alternatives_ru: &id064
+  alternatives_ru: &id052
   - Угол съёмки, экспозиция и баланс белого менялись от кадра к кадру (ограничение самого исследования), поэтому различия в числе или площади сгустков могут быть из-за съёмки, а не плазмы.
   - Контрольные пробирки стояли в 1,5 м от излучателей, поэтому контроль и облучённые пробирки различаются ещё положением, светом и обращением.
   - Двое пациентов принимали антибиотики; при малых группах один донор может сместить среднее группы.
-  assumptions_en: &id065
+  assumptions_en: &id053
   - Visual clot features measured on smartphone photos are a valid proxy for plasma coagulation.
   - Segmentation and classification models ran with the same settings on all groups.
   - The group means in the table are per-photo means; no per-donor pairing is shown.
-  assumptions_ru: &id066
+  assumptions_ru: &id054
   - Визуальные признаки сгустков на фото смартфона являются допустимой заменой измерения свёртывания плазмы.
   - Модели сегментации и классификации работали с одинаковыми настройками во всех группах.
   - Средние в таблице даны по фото; парного сравнения по донорам не показано.
@@ -12836,10 +12946,10 @@ findings:
     p: null
   falsifiable_by_en: A segmentation-area difference below the between-photo variation of the control group, or no difference when angle and exposure are fixed, refutes it.
   falsifiable_by_ru: Разница площади сегментации меньше разброса между фото внутри контроля, либо отсутствие разницы при фиксированных угле и экспозиции, опровергает вывод.
-  alternatives_en: *id063
-  alternatives_ru: *id064
-  assumptions_en: *id065
-  assumptions_ru: *id066
+  alternatives_en: *id051
+  alternatives_ru: *id052
+  assumptions_en: *id053
+  assumptions_ru: *id054
   verification:
     mechanical: pass
     semantic: pass
@@ -13061,8 +13171,8 @@ findings:
   - Контрольные пробирки стояли в 1,5 м от излучателей, поэтому контроль и облучённые пробирки различаются ещё положением, светом и обращением.
   - Двое пациентов принимали антибиотики; при малых группах один донор может сместить среднее группы.
   - Каналы 19 и 21 описаны как противоположные по эффекту, но оба дают меньшую площадь сгустков (-42% и -35%); общая неспецифическая причина (обращение, положение, свет) объясняет это не хуже, чем противоположная временная модуляция.
-  assumptions_en: *id065
-  assumptions_ru: *id066
+  assumptions_en: *id053
+  assumptions_ru: *id054
   verification:
     mechanical: pass
     semantic: pass
@@ -13107,8 +13217,8 @@ findings:
     p: null
   falsifiable_by_en: No contrast difference under fixed lighting and camera settings; contrast tracking exposure or angle instead of group.
   falsifiable_by_ru: Отсутствие разницы контраста при фиксированном свете и настройках камеры; контраст, следующий за экспозицией или углом, а не за группой.
-  alternatives_en: *id063
-  alternatives_ru: *id064
+  alternatives_en: *id051
+  alternatives_ru: *id052
   assumptions_en:
   - GLCM contrast measures clot fragmentation rather than image sharpness or lighting.
   assumptions_ru:
@@ -13157,8 +13267,8 @@ findings:
     p: null
   falsifiable_by_en: Edge density in channel 21 within the control spread when images are taken with fixed focus and lighting.
   falsifiable_by_ru: Плотность краёв в канале 21 в пределах разброса контроля при съёмке с фиксированным фокусом и светом.
-  alternatives_en: *id063
-  alternatives_ru: *id064
+  alternatives_en: *id051
+  alternatives_ru: *id052
   assumptions_en:
   - Edge density tracks clot formation and not focus or tube position.
   assumptions_ru:
@@ -13556,6 +13666,16 @@ findings:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+  falsifiable_by_en: A power analysis showing that 7 donors suffice for the intended effect size would refute it.
+  falsifiable_by_ru: Анализ мощности, показывающий, что 7 доноров достаточно для ожидаемого размера эффекта, опроверг бы это.
+  alternatives_en:
+  - The threshold of 30 patients is a rule of thumb and a large effect could be significant with fewer donors.
+  alternatives_ru:
+  - Порог в 30 пациентов — эмпирическое правило, и большой эффект мог бы быть значимым при меньшем числе доноров.
+  assumptions_en:
+  - The study's figure of 30 is its own planning number, not a computed power.
+  assumptions_ru:
+  - Число 30 — собственная плановая цифра исследования, а не рассчитанная мощность.
 - id: f-issues-protocol-and-publication-limitation-visual-only-no-biochem
   claim_en: 'The analysis rests solely on visual features: no biochemical data (fibrinogen, basic panel) are available.'
   claim_ru: 'Анализ основан исключительно на визуальных признаках: биохимических данных (фибриноген, базовая панель) нет.'
@@ -13598,6 +13718,16 @@ findings:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+  falsifiable_by_en: Biochemical data (fibrinogen, basic panel) for the donors stored in the repository would refute it.
+  falsifiable_by_ru: Биохимические данные (фибриноген, базовая панель) по донорам в репозитории опровергли бы это.
+  alternatives_en:
+  - Biochemical data exist outside the repository and the limitation text is out of date.
+  alternatives_ru:
+  - Биохимические данные существуют вне репозитория, а текст ограничения устарел.
+  assumptions_en:
+  - The limitation was written at the date of the issue and not updated afterwards.
+  assumptions_ru:
+  - Ограничение написано на дату issue и позже не обновлялось.
 - id: f-issues-protocol-and-publication-limitation-photo-angles-noise
   claim_en: Non-standardised photo angles add noise to absolute metrics; the study holds that relative comparisons remain valid.
   claim_ru: Нестандартизированные углы съёмки добавляют шум в абсолютные метрики; исследование считает относительные сравнения допустимыми.
@@ -13648,6 +13778,8 @@ findings:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+  falsifiable_by_en: A photographed angle series or standardised rig showing that angle changes did not alter the clot metrics would refute it.
+  falsifiable_by_ru: Серия снимков под разными углами или стандартизированная установка, показывающие, что угол не влияет на метрики сгустков, опровергли бы это.
 - id: f-issues-protocol-and-publication-limitation-antibiotics-two-patients
   claim_en: Two of the seven patients were on antibiotics; the study notes possible artefacts of accelerated clotting.
   claim_ru: Двое из семи пациентов принимали антибиотики; исследование отмечает возможные артефакты ускоренного свёртывания.
@@ -13690,6 +13822,16 @@ findings:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+  falsifiable_by_en: Donor logs showing no antibiotic use in the two donors, or a donor-level analysis without them giving the same result, would refute it.
+  falsifiable_by_ru: Журналы доноров без приёма антибиотиков у этих двух доноров или донорский анализ без них с тем же результатом опровергли бы это.
+  alternatives_en:
+  - Antibiotics have no effect on plasma clotting in these samples and the artefact is unfounded.
+  alternatives_ru:
+  - Антибиотики не влияют на свёртывание плазмы в этих образцах, и артефакт необоснован.
+  assumptions_en:
+  - The study's note on antibiotic use is complete for all seven donors.
+  assumptions_ru:
+  - Примечание исследования об антибиотиках полно для всех семи доноров.
 - id: f-issues-protocol-and-publication-method-control-placed-1-5m
   claim_en: Control plasma was placed 1.5 m from the emitters; exposed samples were irradiated for about 35-40 min per channel (about 1 h 12 min per patient in total).
   claim_ru: Контрольная плазма стояла в 1,5 м от излучателей; облучаемые образцы облучались около 35-40 мин на канал (около 1 ч 12 мин на пациента в сумме).

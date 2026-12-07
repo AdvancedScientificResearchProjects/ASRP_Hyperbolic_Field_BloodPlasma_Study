@@ -1,0 +1,35 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-blood-plasma-0003
+date: '2026-12-07'
+corner: hyperbolic-blood-plasma
+step: argument
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-argument/1.0
+inputs:
+- path: knowledge/_parts/blinded-llm-and-cv-ml.yaml
+  sha256: 98465eca26dbbb22affd707afada5469ac6e4f687127c45691e5afa7da9b87ed
+- path: knowledge/_parts/claimed-vs-shown-and-ecosystem.yaml
+  sha256: 5c967426e2d7cd798ca02eea1fb01b7467daf8ab53c7109ed7e140a8f71759be
+- path: knowledge/_parts/design-protocol-prereg.yaml
+  sha256: 640f9e4a3c25d342cd47e3ead1c578ca913e2f664076b0686566df0a92ea8bc9
+- path: knowledge/_parts/donor-sessions.yaml
+  sha256: b49fa8263750c1334f53810f39143cbb38ae7b1a4cc7d714bb22809c0f00b797
+- path: knowledge/_parts/early-reports-and-planned-work.yaml
+  sha256: 689d4487d5f8cfb545ede41a7227731dd1fdd3e7b2bac1aca1ffff64357106fa
+- path: knowledge/_parts/issues-protocol-and-publication.yaml
+  sha256: 4078b695401a9b7b8b4917616a4c131d1445560faa5ad05c7013207804833238
+outputs:
+- path: knowledge/findings.yaml
+  sha256: 6e2ca1aea6c4284d9e215c20cecfd9e9fb52f3ef20e96183fb0e1f89c2f2a667
+- path: knowledge/argument.yaml
+  sha256: 4607ce59abac1c2127255ccce5eb6cb03a501fe67b20e15b1fb6187a507adecf
+counts:
+  sources: 0
+  findings: 291
+notes: 'Merged 6 part files into findings.yaml (291 findings, no id changes; no same-claim
+  same-source duplicates found, so none merged; hub and README figures kept separate
+  because they cite different sources). Fixed design value on 5 findings (observation
+  -> observational). Wrote argument.yaml: 1 thesis, 11 premises (5 critical). Filled
+  falsifiable_by/alternatives/assumptions for 26 findings under critical premises.
+  _parts/ removed.'

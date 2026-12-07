@@ -1,0 +1,432 @@
+standard: asrp-knowledge/1.0
+corner: hyperbolic-blood-plasma
+thesis:
+  id: t-main
+  claim_en: 'An exploratory pilot (7 donors, 101 smartphone photographs of plasma split into control, hyperbolic-emitter channel 19 and channel 21) asks whether the field changes plasma coagulation. The study''s own reports do not show it: the best blinded LLM run picked channel 19 in 11 of 19 triplets (exact one-sided p about 0.024, but letter B is always channel 19), the other LLM providers and every CV/ML model are at or below chance (best CV result "suggestive but inconclusive", p=0.1462), and no clotting-time, fibrinogen, D-dimer, PT or APTT measurement exists. The preregistered primary outcomes (OSF, 2026-01-25) were never measured. The patent link is a filed application, not a granted patent.'
+  claim_ru: 'Исследовательский пилот (7 доноров, 101 фотография плазмы на смартфон: контроль, гиперболический излучатель канал 19 и канал 21) спрашивает, меняет ли поле свёртывание плазмы. Собственные отчёты исследования этого не показывают: лучший слепой запуск LLM выбрал канал 19 в 11 из 19 триплетов (точное одностороннее p около 0,024, но буква B всегда означает канал 19), остальные LLM-провайдеры и все модели CV/ML на уровне случайного или ниже (лучший результат CV — «наводящий, но неубедительный», p=0,1462), а измерений времени свёртывания, фибриногена, D-димера, ПВ и АЧТВ нет. Предрегистрированные первичные исходы (OSF, 25.01.2026) так и не были измерены. Патентная ссылка — поданная заявка, а не выданный патент.'
+  source_locator: guide/STUDY.md:13
+premises:
+- id: p-direct-measurement-absent
+  claim_en: No direct coagulation measurement (clotting time, fibrinogen, D-dimer, PT, APTT) exists in the study; the effect is judged only from photographs.
+  claim_ru: В исследовании нет прямого измерения свёртывания (время свёртывания, фибриноген, D-димер, ПВ, АЧТВ); эффект оценивается только по фотографиям.
+  role: premise
+  critical: true
+  rests_on:
+  - finding: f-design-protocol-prereg-null-no-coagulation-measurement
+    relation: supports
+  - finding: f-claimed-vs-shown-and-ecosystem-audit-biochem-panel-not-done
+    relation: supports
+  - finding: f-claimed-vs-shown-and-ecosystem-audit-fibrinogen-r072-no-data
+    relation: supports
+  - finding: f-issues-protocol-and-publication-limitation-visual-only-no-biochem
+    relation: supports
+  - finding: f-donor-sessions-i3-coagulation-assays-planned
+    relation: supports
+  - finding: f-early-reports-and-planned-work-no-biochemical-data-in-early-report
+    relation: supports
+  - finding: f-early-reports-and-planned-work-issue5-fibrinogen-clot-area-r-072
+    relation: undermines
+  - finding: f-early-reports-and-planned-work-issue5-ddimer-only-ch19-elevated
+    relation: undermines
+  falsifiable_by_en: A fibrinogen, D-dimer, PT, APTT or clotting-time dataset for the 7 donors found in the repository or an archive, with documented sampling and assay methods, would refute this premise.
+  falsifiable_by_ru: Обнаружение в репозитории или архиве набора данных по фибриногену, D-димеру, ПВ, АЧТВ или времени свёртывания для 7 доноров с документированными методами опровергло бы эту посылку.
+  assumptions_en:
+  - The audit and the study's own limitations section are complete and no assay data are stored outside the repository.
+  - The Issue 5 values (r = 0.72) are placeholders without underlying data, as the audit states.
+  assumptions_ru:
+  - Аудит и раздел ограничений исследования полны, и данные анализов не хранятся вне репозитория.
+  - Значения Issue 5 (r = 0,72) — заготовки без лежащих в основе данных, как сообщает аудит.
+- id: p-prereg-outcomes-unmeasured
+  claim_en: The preregistered primary outcomes (fibrin clot formation time and clot degradation, OSF, dated 2026-01-25) were never measured, and the registration was made after the first donor session.
+  claim_ru: Предрегистрированные первичные исходы (время образования фибринового сгустка и его распад, OSF, 25.01.2026) не измерялись, а регистрация сделана после первой сессии донора.
+  role: premise
+  critical: true
+  rests_on:
+  - finding: f-design-protocol-prereg-prereg-primary-outcomes-clot-time-degradation
+    relation: supports
+  - finding: f-design-protocol-prereg-prereg-date-2026-01-25
+    relation: supports
+  - finding: f-design-protocol-prereg-null-registered-outcomes-not-measured
+    relation: supports
+  - finding: f-design-protocol-prereg-refuted-prereg-before-data-collection
+    relation: supports
+  - finding: f-claimed-vs-shown-and-ecosystem-audit-prereg-after-first-session
+    relation: supports
+  - finding: f-design-protocol-prereg-prereg-statistical-criteria
+    relation: supports
+  - finding: f-claimed-vs-shown-and-ecosystem-readme-preregistered-before-data
+    relation: undermines
+  - finding: f-design-protocol-prereg-open-osf-contents-not-verified
+    relation: qualifies
+  - finding: f-design-protocol-prereg-review-prereg-title-general-theme
+    relation: qualifies
+  falsifiable_by_en: A dataset of clot-formation time or clot-degradation measurements for the donors, or an OSF record showing registration before 24 January 2026, would refute this premise.
+  falsifiable_by_ru: Набор данных по времени образования или распаду сгустка у доноров либо запись OSF с регистрацией до 24 января 2026 опровергли бы эту посылку.
+  assumptions_en:
+  - The OSF registration text stored in the repository matches the live OSF record (not verified by the study).
+  - Donor session dates in the logs are correct.
+  assumptions_ru:
+  - Текст регистрации OSF в репозитории совпадает с живой записью OSF (исследование это не проверяло).
+  - Даты сессий доноров в журналах верны.
+- id: p-best-llm-run-confounded
+  claim_en: 'The best blinded LLM run (Gemini, 11 of 19 triplets for channel 19, exact one-sided p about 0.024) does not show an effect: the blind letter map is fixed (B is always channel 19), so a position preference mimics channel selection, and it is a single run mixing model variants.'
+  claim_ru: 'Лучший слепой запуск LLM (Gemini, 11 из 19 триплетов за канал 19, точное одностороннее p около 0,024) эффект не показывает: слепая раскладка букв фиксирована (B всегда канал 19), поэтому предпочтение позиции имитирует выбор канала; запуск единичный и смешивает варианты модели.'
+  role: premise
+  critical: true
+  rests_on:
+  - finding: f-claimed-vs-shown-and-ecosystem-audit-gemini-11-of-19-position
+    relation: supports
+  - finding: f-claimed-vs-shown-and-ecosystem-audit-gemini-p-exact-0024
+    relation: supports
+  - finding: f-design-protocol-prereg-obs-blind-map-fixed-letter-b-is-ch19
+    relation: supports
+  - finding: f-blinded-llm-and-cv-ml-position-confounded-with-channel
+    relation: supports
+  - finding: f-blinded-llm-and-cv-ml-blind-mapping-fixed
+    relation: supports
+  - finding: f-claimed-vs-shown-and-ecosystem-audit-blinding-labels-fixed-order
+    relation: supports
+  - finding: f-design-protocol-prereg-obs-p-value-0027-vs-exact-0024
+    relation: supports
+  - finding: f-blinded-llm-and-cv-ml-gemini-model-split
+    relation: supports
+  - finding: f-blinded-llm-and-cv-ml-per-run-spread
+    relation: supports
+  - finding: f-blinded-llm-and-cv-ml-gemini-comp-blinded-57-9
+    relation: undermines
+  - finding: f-blinded-llm-and-cv-ml-gemini-p-0027-reported
+    relation: undermines
+  - finding: f-issues-protocol-and-publication-gemini-25-flash-accuracy-57-9
+    relation: undermines
+  - finding: f-claimed-vs-shown-and-ecosystem-readme-p-0027-significant
+    relation: undermines
+  - finding: f-donor-sessions-hub-gemini-ch19-significant
+    relation: undermines
+  - finding: f-blinded-llm-and-cv-ml-llm-small-sample-no-test
+    relation: qualifies
+  falsifiable_by_en: A repeat of the blinded Gemini analysis with randomised letter assignment across triplets that again picks channel 19 in clearly more than one third of triplets (with a pre-specified test) would refute this premise.
+  falsifiable_by_ru: Повтор слепого анализа Gemini со случайным назначением букв по триплетам, где канал 19 снова выбирается заметно чаще трети случаев (при заранее заданном тесте), опроверг бы эту посылку.
+  assumptions_en:
+  - Letter B is channel 19 in every prompt, as the study's prompt files state.
+  - LLM providers can have a positional preference for a letter; the study ran no letter-randomised control.
+  assumptions_ru:
+  - Буква B — канал 19 в каждом запросе, как указано в файлах запросов исследования.
+  - У LLM-провайдеров может быть позиционное предпочтение буквы; контроль со случайными буквами в исследовании не проводился.
+- id: p-other-models-at-chance
+  claim_en: 'The other blinded LLM providers and every CV/ML model are at or below chance (best CV result: DINOv2 probe 9 of 19, "suggestive but inconclusive", p = 0.1462); apparent above-chance results rest on one provider at reduced resolution or on tube-context cues.'
+  claim_ru: 'Остальные слепые LLM-провайдеры и все модели CV/ML на уровне случайного или ниже (лучший результат CV: зонд DINOv2 9 из 19, «наводящий, но неубедительный», p = 0,1462); кажущиеся результаты выше случайного опираются на одного провайдера при сниженном разрешении или на признаки контекста пробирки.'
+  role: premise
+  critical: true
+  rests_on:
+  - finding: f-blinded-llm-and-cv-ml-perplexity-comp-blinded-36-4
+    relation: supports
+  - finding: f-blinded-llm-and-cv-ml-groq-comp-blinded-chance
+    relation: supports
+  - finding: f-blinded-llm-and-cv-ml-gpt5-comp-blinded-ch21-bias
+    relation: supports
+  - finding: f-blinded-llm-and-cv-ml-multitube-others-near-chance
+    relation: supports
+  - finding: f-blinded-llm-and-cv-ml-dino-probe-not-significant
+    relation: supports
+  - finding: f-blinded-llm-and-cv-ml-zero-shot-models-at-chance
+    relation: supports
+  - finding: f-blinded-llm-and-cv-ml-multichain-sam2-degrades
+    relation: supports
+  - finding: f-blinded-llm-and-cv-ml-cv-p05-anomaly
+    relation: supports
+  - finding: f-claimed-vs-shown-and-ecosystem-audit-no-cv-model-significant
+    relation: supports
+  - finding: f-claimed-vs-shown-and-ecosystem-audit-dino-signal-is-tube-context
+    relation: supports
+  - finding: f-design-protocol-prereg-review-best-cv-result-inconclusive
+    relation: supports
+  - finding: f-issues-protocol-and-publication-dinov2-linear-probe-47-4-not-significant
+    relation: supports
+  - finding: f-issues-protocol-and-publication-medical-models-at-chance
+    relation: supports
+  - finding: f-blinded-llm-and-cv-ml-providers-count-overstated
+    relation: supports
+  - finding: f-blinded-llm-and-cv-ml-mistral-comp-blinded-44-4
+    relation: undermines
+  - finding: f-blinded-llm-and-cv-ml-mistral-multitube-blinded-54-5
+    relation: undermines
+  - finding: f-blinded-llm-and-cv-ml-tier-1-gemini-mistral
+    relation: undermines
+  - finding: f-blinded-llm-and-cv-ml-blinded-above-chance-claim
+    relation: undermines
+  - finding: f-blinded-llm-and-cv-ml-dino-probe-9-of-19
+    relation: undermines
+  - finding: f-blinded-llm-and-cv-ml-dino-leave-patient-out-9-of-19
+    relation: undermines
+  - finding: f-blinded-llm-and-cv-ml-batch-blinded-gpt5-perplexity
+    relation: undermines
+  - finding: f-blinded-llm-and-cv-ml-batch-amplifies-signal
+    relation: undermines
+  - finding: f-issues-protocol-and-publication-llm-signal-not-proof-of-effect
+    relation: undermines
+  - finding: f-claimed-vs-shown-and-ecosystem-readme-reproducible-signal
+    relation: undermines
+  - finding: f-blinded-llm-and-cv-ml-previous-readme-reproducible-signal
+    relation: undermines
+  - finding: f-blinded-llm-and-cv-ml-mistral-stays-512px
+    relation: qualifies
+  - finding: f-blinded-llm-and-cv-ml-resize-bug-512px
+    relation: qualifies
+  - finding: f-blinded-llm-and-cv-ml-resolution-changes-results
+    relation: qualifies
+  - finding: f-blinded-llm-and-cv-ml-dino-signal-maybe-confound
+    relation: qualifies
+  falsifiable_by_en: A pre-registered, letter-randomised blinded run in which several independent providers, or a CV model trained across donors, exceed chance with a pre-specified test and a confidence interval excluding one third, would refute this premise.
+  falsifiable_by_ru: Заранее зарегистрированный слепой запуск со случайными буквами, в котором несколько независимых провайдеров или CV-модель, обученная по донорам, превышают случайный уровень при заранее заданном тесте и доверительном интервале, исключающем одну треть, опроверг бы эту посылку.
+  assumptions_en:
+  - Chance level for a triplet pick is one third.
+  - 19 triplets from 5 donors are too few to detect a modest effect, so 'at chance' means 'not shown', not 'no effect'.
+  assumptions_ru:
+  - Случайный уровень выбора в триплете равен одной трети.
+  - 19 триплетов от 5 доноров слишком мало, чтобы заметить умеренный эффект, поэтому «на уровне случайного» означает «не показано», а не «эффекта нет».
+- id: p-image-metrics-not-a-test
+  claim_en: 'The descriptive image metrics (clot count -37 %, clot area -42 %, lysis in one photograph) are not a test of an effect: the donor is the independent unit (7), there is no significance test, no segmentation validation (the study rejects its own detector), photo angles are not standardised, and the LLM rater was not blinded.'
+  claim_ru: 'Описательные метрики изображений (число сгустков -37 %, площадь -42 %, лизис на одной фотографии) не являются проверкой эффекта: независимая единица — донор (7), нет теста значимости, нет валидации сегментации (исследование отвергает собственный детектор), ракурсы не стандартизированы, LLM-оценщик не был слепым.'
+  role: premise
+  critical: true
+  rests_on:
+  - finding: f-design-protocol-prereg-obs-independent-unit-is-donor
+    relation: supports
+  - finding: f-issues-protocol-and-publication-limitation-small-sample-significance
+    relation: supports
+  - finding: f-issues-protocol-and-publication-limitation-photo-angles-noise
+    relation: supports
+  - finding: f-claimed-vs-shown-and-ecosystem-audit-cv-clot-detector-rejected
+    relation: supports
+  - finding: f-early-reports-and-planned-work-cv-segment-analysis-rejected-95-false-positive
+    relation: supports
+  - finding: f-early-reports-and-planned-work-llm-not-blinded-context-given
+    relation: supports
+  - finding: f-early-reports-and-planned-work-llm-single-model-no-interrater
+    relation: supports
+  - finding: f-early-reports-and-planned-work-llm-small-sample-no-significance-test
+    relation: supports
+  - finding: f-claimed-vs-shown-and-ecosystem-audit-one-lysis-photo-n1
+    relation: supports
+  - finding: f-claimed-vs-shown-and-ecosystem-audit-dataset-is-101-stills
+    relation: supports
+  - finding: f-design-protocol-prereg-review-issue8-significance-unsupported
+    relation: supports
+  - finding: f-claimed-vs-shown-and-ecosystem-audit-issue8-significant-no-test
+    relation: supports
+  - finding: f-claimed-vs-shown-and-ecosystem-audit-issue1-hypothesis-supported-no-test
+    relation: supports
+  - finding: f-blinded-llm-and-cv-ml-llm-no-human-ground-truth
+    relation: supports
+  - finding: f-early-reports-and-planned-work-antibiotics-patients-artifact
+    relation: supports
+  - finding: f-issues-protocol-and-publication-limitation-antibiotics-two-patients
+    relation: supports
+  - finding: f-issues-protocol-and-publication-ch19-clot-count-minus-37
+    relation: undermines
+  - finding: f-issues-protocol-and-publication-ch19-clot-area-minus-42
+    relation: undermines
+  - finding: f-issues-protocol-and-publication-ch19-only-lysis-one-case
+    relation: undermines
+  - finding: f-issues-protocol-and-publication-hypothesis-supported
+    relation: undermines
+  - finding: f-issues-protocol-and-publication-publication-claims-significant-findings-ready
+    relation: undermines
+  - finding: f-early-reports-and-planned-work-claim-statistically-distinguishable
+    relation: undermines
+  - finding: f-early-reports-and-planned-work-cv-clot-count-ch19-minus-37
+    relation: undermines
+  - finding: f-donor-sessions-hub-ch19-clot-count
+    relation: undermines
+  - finding: f-donor-sessions-hub-clot-area
+    relation: undermines
+  - finding: f-claimed-vs-shown-and-ecosystem-readme-clot-count-minus-37
+    relation: undermines
+  - finding: f-claimed-vs-shown-and-ecosystem-readme-clot-area-minus-42
+    relation: undermines
+  - finding: f-early-reports-and-planned-work-interp-fewer-clots-means-faster-lysis
+    relation: undermines
+  - finding: f-donor-sessions-hub-ch21-clot-count-null
+    relation: qualifies
+  - finding: f-issues-protocol-and-publication-ch21-clot-count-unchanged
+    relation: qualifies
+  - finding: f-early-reports-and-planned-work-llm-vision-validated-primary-tool
+    relation: qualifies
+  falsifiable_by_en: A validated clot-segmentation method with blinded scoring, donor-level mixed-effects analysis and standardised imaging that shows a difference between channel 19 and control would refute this premise.
+  falsifiable_by_ru: Валидированный метод сегментации сгустков со слепой оценкой, донорским смешанным анализом и стандартизированной съёмкой, показывающий разницу между каналом 19 и контролем, опроверг бы эту посылку.
+  assumptions_en:
+  - The study's audit correctly reports that the detector was rejected after false-positive checks.
+  - Photo-level counts are pseudo-replicated within donors.
+  assumptions_ru:
+  - Аудит исследования верно сообщает, что детектор отвергнут после проверки ложных срабатываний.
+  - Подсчёты по фотографиям псевдореплицированы внутри доноров.
+- id: p-unblinded-priming
+  claim_en: 'Unblinded LLM analysis is primed by the prompt: the same images and a changed prompt give opposite channel preferences, so unblinded model ratings cannot be read as evidence of an effect.'
+  claim_ru: 'Неслепой анализ LLM подвержен праймингу запросом: те же изображения при изменённом запросе дают противоположные предпочтения каналов, поэтому неслепые оценки моделей нельзя считать доказательством эффекта.'
+  role: support
+  critical: false
+  rests_on:
+  - finding: f-claimed-vs-shown-and-ecosystem-audit-perplexity-prompt-priming
+    relation: supports
+  - finding: f-issues-protocol-and-publication-perplexity-blinding-reversal-53-to-0
+    relation: supports
+  - finding: f-blinded-llm-and-cv-ml-priming-batch-perplexity-0-vs-53
+    relation: supports
+  - finding: f-blinded-llm-and-cv-ml-priming-comparative-direction
+    relation: supports
+  - finding: f-blinded-llm-and-cv-ml-priming-unpredictable-blinding-needed
+    relation: supports
+  - finding: f-blinded-llm-and-cv-ml-priming-mechanism-deceleration
+    relation: qualifies
+  - finding: f-early-reports-and-planned-work-llm-vision-clot-frequency-labeled-71-62-54
+    relation: undermines
+  - finding: f-early-reports-and-planned-work-llm-vision-clot-frequency-combined-78-65-41
+    relation: undermines
+  - finding: f-donor-sessions-hub-llm-detection-rate
+    relation: undermines
+- id: p-pilot-scale
+  claim_en: 'The study is a small exploratory pilot: 7 donors, 101 still photographs (not time-lapse), 33 samples, one laboratory, with unbalanced donor designs.'
+  claim_ru: 'Исследование — небольшой разведочный пилот: 7 доноров, 101 статичная фотография (не таймлапс), 33 образца, одна лаборатория, несбалансированные схемы доноров.'
+  role: context
+  critical: false
+  rests_on:
+  - finding: f-design-protocol-prereg-def-exploratory-pilot
+    relation: supports
+  - finding: f-design-protocol-prereg-obs-dataset-101-photos-7-donors
+    relation: supports
+  - finding: f-claimed-vs-shown-and-ecosystem-audit-dataset-is-101-stills
+    relation: supports
+  - finding: f-donor-sessions-hub-dataset-totals
+    relation: supports
+  - finding: f-donor-sessions-hub-totals-match-donor-logs
+    relation: supports
+  - finding: f-donor-sessions-d-design-unbalanced
+    relation: supports
+  - finding: f-claimed-vs-shown-and-ecosystem-audit-verdict-pilot-weak-analysis
+    relation: supports
+  - finding: f-design-protocol-prereg-obs-photo-categories-40-15-34-12
+    relation: supports
+  - finding: f-issues-protocol-and-publication-method-sample-and-photo-counts
+    relation: supports
+  - finding: f-design-protocol-prereg-obs-multichannel-24-vs-34
+    relation: qualifies
+  - finding: f-design-protocol-prereg-obs-single-channel-67-vs-40
+    relation: qualifies
+  - finding: f-early-reports-and-planned-work-issue6-photo-counts-101
+    relation: qualifies
+- id: p-protocol-and-data-quality
+  claim_en: 'Protocol and data quality are weak: documents disagree on exposure time, centrifugation and tube type; donor logs have missing fields and photo times that do not match protocol times; the exposure is not specified (no frequency, power or geometry); consent and screening artefacts are absent from the repository.'
+  claim_ru: 'Качество протокола и данных слабое: документы расходятся по времени экспозиции, центрифугированию и типу пробирок; в журналах доноров есть пропуски, времена фото не совпадают с протокольными; экспозиция не специфицирована (нет частоты, мощности, геометрии); артефактов согласия и скрининга в репозитории нет.'
+  role: context
+  critical: false
+  rests_on:
+  - finding: f-design-protocol-prereg-null-no-emitter-specification
+    relation: supports
+  - finding: f-design-protocol-prereg-obs-exposure-time-documents-disagree
+    relation: supports
+  - finding: f-design-protocol-prereg-obs-tube-centrifugation-documents-disagree
+    relation: supports
+  - finding: f-design-protocol-prereg-obs-exif-protocol-clock-mismatch
+    relation: supports
+  - finding: f-design-protocol-prereg-null-no-consent-artefact
+    relation: supports
+  - finding: f-donor-sessions-i3-centrifugation-conflict
+    relation: supports
+  - finding: f-donor-sessions-i3-exposure-duration-conflict
+    relation: supports
+  - finding: f-donor-sessions-d01-exif-before-collection
+    relation: supports
+  - finding: f-donor-sessions-d03-sample-data-missing
+    relation: supports
+  - finding: f-donor-sessions-d04-photos-inside-irradiation
+    relation: supports
+  - finding: f-donor-sessions-d05-protocol-gaps
+    relation: supports
+  - finding: f-donor-sessions-d07-photos-inside-irradiation
+    relation: supports
+  - finding: f-claimed-vs-shown-and-ecosystem-audit-consent-screening-not-in-repo
+    relation: supports
+  - finding: f-donor-sessions-d02-photo-time-captions-conflict
+    relation: supports
+  - finding: f-design-protocol-prereg-open-not-verified-list
+    relation: supports
+  - finding: f-donor-sessions-hub-totals-match-donor-logs
+    relation: qualifies
+  - finding: f-donor-sessions-hub-temperature-17c
+    relation: qualifies
+  - finding: f-donor-sessions-i3-screening-consent
+    relation: qualifies
+- id: p-planned-work-not-done
+  claim_en: 'Planned work that could test the question is not done: time-lapse imaging, the biochemical panel and a peer-reviewed manuscript exist only as plans; reports that call channel 19 acceleration or channel 21 deceleration "confirmed" lack support in the repository.'
+  claim_ru: 'Запланированная работа, которая могла бы проверить вопрос, не выполнена: таймлапс, биохимическая панель и рецензируемая рукопись существуют только как планы; отчёты, называющие ускорение канала 19 или замедление канала 21 «подтверждёнными», не подкреплены материалами репозитория.'
+  role: support
+  critical: false
+  rests_on:
+  - finding: f-donor-sessions-i3-timelapse-vs-stills
+    relation: supports
+  - finding: f-design-protocol-prereg-null-timelapse-not-in-dataset
+    relation: supports
+  - finding: f-claimed-vs-shown-and-ecosystem-audit-paper-planned-no-manuscript
+    relation: supports
+  - finding: f-design-protocol-prereg-null-no-manuscript-or-submission
+    relation: supports
+  - finding: f-claimed-vs-shown-and-ecosystem-readme-timelapse-5min-24-48h
+    relation: supports
+  - finding: f-early-reports-and-planned-work-issue6-ch19-acceleration-confirmed
+    relation: undermines
+  - finding: f-early-reports-and-planned-work-issue6-ch21-deceleration-confirmed
+    relation: undermines
+  - finding: f-design-protocol-prereg-open-publication-status-unknown
+    relation: qualifies
+  - finding: f-issues-protocol-and-publication-publication-plan-internal-peer-review
+    relation: qualifies
+- id: p-patent-is-application
+  claim_en: The patent link is a filed application (KZ 2025/1095.1), not a granted patent, and the study publishes no emitter specification that would let the application serve as evidence.
+  claim_ru: Патентная ссылка — поданная заявка (KZ 2025/1095.1), а не выданный патент, и исследование не публикует спецификацию излучателя, из-за которой заявка могла бы служить доказательством.
+  role: context
+  critical: false
+  rests_on:
+  - finding: f-claimed-vs-shown-and-ecosystem-audit-patent-is-application
+    relation: supports
+  - finding: f-design-protocol-prereg-patent-is-application-not-granted
+    relation: supports
+  - finding: f-design-protocol-prereg-patent-no-emitter-spec-in-study
+    relation: supports
+  - finding: f-claimed-vs-shown-and-ecosystem-readme-patent-protected-technology
+    relation: undermines
+  - finding: f-claimed-vs-shown-and-ecosystem-readme-all-repos-use-patented-emitters
+    relation: undermines
+  - finding: f-design-protocol-prereg-open-patent-status-beyond-filed
+    relation: qualifies
+  - finding: f-design-protocol-prereg-patent-first-biological-test
+    relation: qualifies
+  - finding: f-claimed-vs-shown-and-ecosystem-hub-patent-fractal-core-technology
+    relation: qualifies
+- id: p-hypothesis-and-motivation
+  claim_en: The question comes from a study-internal hypothesis that channel 19 accelerates and channel 21 decelerates biological time, expressed as earlier or delayed coagulation; the channel names are labels with no stated physical specification.
+  claim_ru: Вопрос исходит из внутренней гипотезы исследования, что канал 19 ускоряет, а канал 21 замедляет биологическое время, что выражается в раннем или отсроченном свёртывании; названия каналов — лишь метки без заявленной физической спецификации.
+  role: motivation
+  critical: false
+  rests_on:
+  - finding: f-design-protocol-prereg-hypothesis-temporal-modulation
+    relation: supports
+  - finding: f-issues-protocol-and-publication-primary-hypothesis-temporal-modulation
+    relation: supports
+  - finding: f-early-reports-and-planned-work-channel-meaning-definition
+    relation: supports
+  - finding: f-donor-sessions-i3-channel-time-claim
+    relation: supports
+  - finding: f-early-reports-and-planned-work-prediction-ch19-older-ch21-younger
+    relation: supports
+  - finding: f-claimed-vs-shown-and-ecosystem-readme-channel-time-labels
+    relation: supports
+  - finding: f-issues-protocol-and-publication-ch19-older-interpretation
+    relation: qualifies
+  - finding: f-issues-protocol-and-publication-ch21-younger-interpretation
+    relation: qualifies
+  - finding: f-claimed-vs-shown-and-ecosystem-readme-ch19-older-accelerated
+    relation: qualifies
+  - finding: f-claimed-vs-shown-and-ecosystem-readme-ch21-younger-delayed
+    relation: qualifies
+  - finding: f-early-reports-and-planned-work-ch21-threshold-delayed-onset-mechanism
+    relation: qualifies
