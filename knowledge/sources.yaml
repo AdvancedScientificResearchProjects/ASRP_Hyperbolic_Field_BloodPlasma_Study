@@ -201,6 +201,23 @@ sources:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0001
+  appraisal:
+    basis: full-text
+    design: case-series
+    n: 101
+    control: 'yes'
+    blinding: unknown
+    preregistered: unknown
+    coi: 'yes'
+    effect:
+      size: none stated in the dataset documentation itself; the data hub README repeats clot count 8.92 (control) vs 5.64 (ch19) vs 8.69 (ch21) from the study reports
+      p: null
+    level: E0
+    citation_fidelity: matches
+    notes_en: 'Read original_research/README.md (85 lines) and the data hub original_research/data/README.md (158 lines), and checked the files: 7 donor folders hold 13, 25, 16, 4, 10, 3 and 30 original photos (sum 101) and 11 protocol PDFs, as the README table says. The EXIF DateTimeOriginal values in metadata.json match the donor dates except donor 01, where the earliest photo is stamped 2026-01-23 20:38 (hub date: Jan 24), and donor 02 has photos without that field. I did not look at the images. The five findings that cite the dataset quote data/README.md, not the README named in repo_path; all five quotes were found on the cited lines. The set has 3 channels (0 control, 19, 21); the sample codes carry the channel, but the two READMEs do not say who analysed the photos or whether they were blinded, and they do not link a preregistration, so blinding and preregistration are unknown; the photos come from 7 donors (not independent units) and the repository is by the study group. One finding (timelapse vs stills) infers "still" and "irregular times"; the hub says only "101 images".'
+    notes_ru: 'Прочитаны original_research/README.md (85 строк) и хаб данных original_research/data/README.md (158 строк), проверены файлы: в 7 папках доноров 13, 25, 16, 4, 10, 3 и 30 исходных фото (сумма 101) и 11 PDF-протоколов, как в таблице README. EXIF DateTimeOriginal в metadata.json совпадает с датами доноров, кроме донора 01: самое раннее фото помечено 23.01.2026 20:38 (в хабе 24 января), а у донора 02 у части фото этого поля нет. Сами изображения я не просматривал. Пять находок, цитирующих набор, берут цитаты из data/README.md, а не из README в repo_path; все пять цитат найдены на указанных строках. В наборе 3 канала (0 контроль, 19, 21), код образца содержит канал, но два README не говорят, кто анализировал фото и было ли это вслепую, и не ссылаются на пререгистрацию, поэтому ослепление и пререгистрация неизвестны; фото от 7 доноров (не независимые единицы), репозиторий принадлежит самой группе. Одна находка (timelapse vs stills) выводит «still» и «irregular times»; в хабе только «101 images».'
+    appraised_by: agent:sonnet:run-hyperbolic-blood-plasma-1001
+    appraised_at: '2026-12-07'
 - id: exp-llm-vision-raw-results
   kind: internal-experiment
   title: Raw outputs of LLM vision runs (single, comparative, batch, blinded, full-resolution) in original_research/results/
@@ -1214,6 +1231,13 @@ sources:
     notes_ru: Прочитана запись DataCite для DOI 10.17605/OSF.IO/GWA9E (название, аннотация, дата создания 25.01.2026, лицензия CC-BY-NC-ND 4.0, авторы) и собственная сводка репозитория OSF_PREREGISTRATION.md (47 строк). Аннотация описывает общую хроно-регуляторную концепцию («вариации потока времени на уровне клеток и тканей»); плазма упомянута, но не фибрин, не свёртывание, не время сгустка и не план выборки. Первичные исходы (время образования сгустка, скорость деградации), ANOVA p<.05 и «аналитики ослеплены» есть только в сводке репозитория, а не в том, что я смог прочитать в реестре, поэтому верность пересказа не проверена. Дата 25.01.2026 позже сессии донора 01 (24.01.2026).
     appraised_by: agent:sonnet:run-hyperbolic-blood-plasma-0801
     appraised_at: '2026-12-07'
+  followup:
+    status: unknown
+    items: []
+    notes_en: 'Citation search could not be done. OpenAlex (cited_by and title search) answered HTTP 429, free daily budget used up; I did not create an API key. Crossref has no record for DOI 10.17605/OSF.IO/GWA9E (it is a DataCite DOI) and a title search returned only unrelated works. Europe PMC found 0 hits for the DOI and answered 503 on the title search. No work that cites, replicates, critiques or retracts the registration was read, so the status is unknown, not not-tested.'
+    notes_ru: 'Поиск цитирований не удался. OpenAlex (cited_by и поиск по названию) ответил HTTP 429, дневной бесплатный лимит исчерпан; ключ API я не создавал. В Crossref нет записи для DOI 10.17605/OSF.IO/GWA9E (это DOI DataCite), поиск по названию дал только посторонние работы. Europe PMC дал 0 попаданий по DOI и ответил 503 на поиск по названию. Ни одной работы, которая цитирует, воспроизводит, критикует или отзывает регистрацию, я не прочитал, поэтому статус unknown, а не not-tested.'
+    checked_by: agent:sonnet:run-hyperbolic-blood-plasma-1001
+    checked_at: '2026-12-07'
 - id: osf-prereg-yeast-vxkum
   kind: other
   title: Saccharomyces cerevisiae companion study (OSF registration, CH17/19/21)
