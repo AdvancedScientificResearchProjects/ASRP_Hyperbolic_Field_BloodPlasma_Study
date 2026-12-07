@@ -1,0 +1,1606 @@
+- id: f-issues-protocol-and-publication-ch19-clot-count-minus-37
+  claim_en: Channel 19 samples show 37% fewer clots than control (mean clot count 5.64 vs 8.92).
+  claim_ru: В образцах канала 19 на 37% меньше сгустков, чем в контроле (среднее число сгустков 5,64 против 8,92).
+  type: observation
+  polarity: positive
+  scope_en: 'Photo-based analysis of plasma tubes from 7 donors (40 labelled single-channel photos: 13 control, 14 channel 19, 13 channel 21); no biochemical data; no test statistics reported for this comparison'
+  scope_ru: 'Анализ фотографий пробирок с плазмой от 7 доноров (40 маркированных одноканальных фото: 13 контроль, 14 канал 19, 13 канал 21); биохимических данных нет; статистики критериев для этого сравнения
+    не приведено'
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:435
+    quote: 37% fewer clots than control
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:424
+    quote: 8.92 | 5.64 **(−37%)**
+    quote_lang: en
+    relation: supports
+  - source: issue-8-publication
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:319
+    quote: Channel 19 (Time Acceleration) shows 37% fewer clots
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: -37%
+    ci: null
+    n: 40 single-channel photos
+    p: null
+  falsifiable_by_en: Repeat with standardised imaging, blinded counting and at least 30 donors; a clot-count difference near zero, or a difference as large in an unexposed second control, refutes it.
+  falsifiable_by_ru: Повтор со стандартизированной съёмкой, слепым подсчётом и не менее чем 30 донорами; разница числа сгустков около нуля или такая же разница во втором необлучённом контроле опровергает
+    вывод.
+  alternatives_en: &id001
+  - Photo angle, exposure and white balance varied shot to shot (study's own limitation), so differences in measured clot count or area can come from imaging, not plasma.
+  - Control tubes stood 1.5 m from the emitters, so control and exposed tubes also differ in position, light and handling.
+  - Two patients were on antibiotics; small groups mean one donor can move a group mean.
+  alternatives_ru: &id002
+  - Угол съёмки, экспозиция и баланс белого менялись от кадра к кадру (ограничение самого исследования), поэтому различия в числе или площади сгустков могут быть из-за съёмки, а не плазмы.
+  - Контрольные пробирки стояли в 1,5 м от излучателей, поэтому контроль и облучённые пробирки различаются ещё положением, светом и обращением.
+  - Двое пациентов принимали антибиотики; при малых группах один донор может сместить среднее группы.
+  assumptions_en: &id003
+  - Visual clot features measured on smartphone photos are a valid proxy for plasma coagulation.
+  - Segmentation and classification models ran with the same settings on all groups.
+  - The group means in the table are per-photo means; no per-donor pairing is shown.
+  assumptions_ru: &id004
+  - Визуальные признаки сгустков на фото смартфона являются допустимой заменой измерения свёртывания плазмы.
+  - Модели сегментации и классификации работали с одинаковыми настройками во всех группах.
+  - Средние в таблице даны по фото; парного сравнения по донорам не показано.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+- id: f-issues-protocol-and-publication-ch19-clot-area-minus-42
+  claim_en: Channel 19 samples show 42% smaller total clot area than control (0.52% vs 0.90%).
+  claim_ru: В образцах канала 19 общая площадь сгустков на 42% меньше, чем в контроле (0,52% против 0,90%).
+  type: observation
+  polarity: positive
+  scope_en: 'Photo-based analysis of plasma tubes from 7 donors (40 labelled single-channel photos: 13 control, 14 channel 19, 13 channel 21); no biochemical data; no test statistics reported for this comparison'
+  scope_ru: 'Анализ фотографий пробирок с плазмой от 7 доноров (40 маркированных одноканальных фото: 13 контроль, 14 канал 19, 13 канал 21); биохимических данных нет; статистики критериев для этого сравнения
+    не приведено'
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:436
+    quote: 42% smaller total clot area
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:425
+    quote: 0.90% | 0.52% **(−42%)**
+    quote_lang: en
+    relation: supports
+  - source: issue-8-publication
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:324
+    quote: Channel 19 shows 42% smaller clot area
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: -42%
+    ci: null
+    n: 40 single-channel photos
+    p: null
+  falsifiable_by_en: A segmentation-area difference below the between-photo variation of the control group, or no difference when angle and exposure are fixed, refutes it.
+  falsifiable_by_ru: Разница площади сегментации меньше разброса между фото внутри контроля, либо отсутствие разницы при фиксированных угле и экспозиции, опровергает вывод.
+  alternatives_en: *id001
+  alternatives_ru: *id002
+  assumptions_en: *id003
+  assumptions_ru: *id004
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+- id: f-issues-protocol-and-publication-ch19-only-lysis-one-case
+  claim_en: 'Lysis (clot decomposition) appears in channel 19 only: 1 case, against 0 in control and 0 in channel 21.'
+  claim_ru: 'Лизис (разложение сгустка) виден только в канале 19: 1 случай против 0 в контроле и 0 в канале 21.'
+  type: observation
+  polarity: positive
+  scope_en: One lysis case in 40 labelled single-channel photos
+  scope_ru: Один случай лизиса на 40 маркированных одноканальных фото
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:438
+    quote: Only channel showing lysis (clot decomposition)
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:426
+    quote: '**1 (only channel)**'
+    quote_lang: en
+    relation: supports
+  - source: issue-8-publication
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:331
+    quote: 'Channel 19: 1 lysis case'
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: 1 vs 0 vs 0
+    ci: null
+    n: 40
+    p: null
+  falsifiable_by_en: A second lysis case in control or channel 21 photos, or a re-reading of the single case as a drying crack or photo artefact, removes the contrast.
+  falsifiable_by_ru: Второй случай лизиса в контроле или канале 21, либо иная трактовка единственного случая (трещина при высыхании, артефакт съёмки) снимает контраст.
+  alternatives_en:
+  - One case cannot separate a field effect from chance, a crack from drying, or an annotation error by the LLM or SigLIP2 classifier.
+  - The classifier lysis label is defined by visual cracking or fragmentation, which can also arise from tube handling.
+  alternatives_ru:
+  - Один случай не позволяет отличить эффект поля от случайности, трещину при высыхании или ошибку разметки LLM либо классификатором SigLIP2.
+  - Метка лизиса определяется по трещинам или фрагментации, которые могут возникать и при обращении с пробиркой.
+  assumptions_en:
+  - The single lysis case was confirmed by someone other than the classifier.
+  - Absence of lysis in the other two groups is a true absence, not a missed label.
+  assumptions_ru:
+  - Единичный случай лизиса подтверждён кем-то, кроме классификатора.
+  - Отсутствие лизиса в двух других группах — настоящее отсутствие, а не пропущенная метка.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+- id: f-issues-protocol-and-publication-ch21-clot-rate-41-vs-65
+  claim_en: Channel 21 samples show a clot rate of 41% against 65% in control, in the combined dataset.
+  claim_ru: В образцах канала 21 доля фото со сгустками составляет 41% против 65% в контроле (в объединённом наборе данных).
+  type: observation
+  polarity: positive
+  scope_en: 'Photo-based analysis of plasma tubes from 7 donors (40 labelled single-channel photos: 13 control, 14 channel 19, 13 channel 21); no biochemical data; no test statistics reported for this comparison'
+  scope_ru: 'Анализ фотографий пробирок с плазмой от 7 доноров (40 маркированных одноканальных фото: 13 контроль, 14 канал 19, 13 канал 21); биохимических данных нет; статистики критериев для этого сравнения
+    не приведено'
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:442
+    quote: 41% clot rate vs 65% control (in combined dataset)
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:423
+    quote: 62-65% | 71-78% | 41-54%
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: 41% vs 65%
+    ci: null
+    n: combined dataset
+    p: null
+  falsifiable_by_en: A clot-rate difference that disappears when only labelled single-channel photos or only one donor's photos are used refutes it.
+  falsifiable_by_ru: Исчезновение разницы доли сгустков при использовании только маркированных одноканальных фото или фото одного донора опровергает вывод.
+  alternatives_en:
+  - Photo angle, exposure and white balance varied shot to shot (study's own limitation), so differences in measured clot count or area can come from imaging, not plasma.
+  - The table gives ranges (control 62-65%, channel 21 41-54%), so the 41% vs 65% pair depends on which dataset subset is used.
+  alternatives_ru:
+  - Угол съёмки, экспозиция и баланс белого менялись от кадра к кадру (ограничение самого исследования), поэтому различия в числе или площади сгустков могут быть из-за съёмки, а не плазмы.
+  - Таблица даёт диапазоны (контроль 62-65%, канал 21 41-54%), поэтому пара 41% против 65% зависит от выбранного подмножества данных.
+  assumptions_en:
+  - The combined dataset mixes labelled, EXIF-inferred and multi-channel photos; the mix is the same for each group.
+  assumptions_ru:
+  - Объединённый набор смешивает маркированные, выведенные из EXIF и многоканальные фото; состав смеси одинаков для каждой группы.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+- id: f-issues-protocol-and-publication-ch21-clot-count-unchanged
+  claim_en: Channel 21 shows no change in clot count against control (8.69 vs 8.92, -3%).
+  claim_ru: В канале 21 число сгустков не отличается от контроля (8,69 против 8,92, -3%).
+  type: null-result
+  polarity: 'null'
+  scope_en: 'Photo-based analysis of plasma tubes from 7 donors (40 labelled single-channel photos: 13 control, 14 channel 19, 13 channel 21); no biochemical data; no test statistics reported for this comparison'
+  scope_ru: 'Анализ фотографий пробирок с плазмой от 7 доноров (40 маркированных одноканальных фото: 13 контроль, 14 канал 19, 13 канал 21); биохимических данных нет; статистики критериев для этого сравнения
+    не приведено'
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:424
+    quote: 8.69 (−3%)
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:490
+    quote: ≈ control / контроль (−3%)
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: -3%
+    ci: null
+    n: 40 single-channel photos
+    p: null
+  falsifiable_by_en: A repeat with larger n showing a clot-count difference in channel 21 outside the control spread would refute the null.
+  falsifiable_by_ru: Повтор с большим n, показывающий разницу числа сгустков в канале 21 вне разброса контроля, опровергнет нулевой результат.
+  alternatives_en:
+  - With 13 control and 13 channel 21 photos the study cannot detect a small difference; no test or interval is given.
+  alternatives_ru:
+  - При 13 контрольных и 13 фото канала 21 исследование не может выявить малую разницу; критерия или интервала не приведено.
+  assumptions_en:
+  - Clot count per photo is a sensitive measure of delayed coagulation.
+  assumptions_ru:
+  - Число сгустков на фото — чувствительная мера замедленного свёртывания.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+- id: f-issues-protocol-and-publication-ch21-clot-area-minus-35
+  claim_en: Channel 21 samples show 35% smaller clot area than control (0.58% vs 0.90%).
+  claim_ru: В образцах канала 21 площадь сгустков на 35% меньше, чем в контроле (0,58% против 0,90%).
+  type: observation
+  polarity: positive
+  scope_en: 'Photo-based analysis of plasma tubes from 7 donors (40 labelled single-channel photos: 13 control, 14 channel 19, 13 channel 21); no biochemical data; no test statistics reported for this comparison'
+  scope_ru: 'Анализ фотографий пробирок с плазмой от 7 доноров (40 маркированных одноканальных фото: 13 контроль, 14 канал 19, 13 канал 21); биохимических данных нет; статистики критериев для этого сравнения
+    не приведено'
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:443
+    quote: 35% smaller clot area
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:425
+    quote: 0.58% (−35%)
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: -35%
+    ci: null
+    n: 40 single-channel photos
+    p: null
+  falsifiable_by_en: No area difference between channel 21 and control under fixed imaging and blinded segmentation.
+  falsifiable_by_ru: Отсутствие разницы площади между каналом 21 и контролем при фиксированной съёмке и слепой сегментации.
+  alternatives_en:
+  - Photo angle, exposure and white balance varied shot to shot (study's own limitation), so differences in measured clot count or area can come from imaging, not plasma.
+  - Control tubes stood 1.5 m from the emitters, so control and exposed tubes also differ in position, light and handling.
+  - Two patients were on antibiotics; small groups mean one donor can move a group mean.
+  - Channels 19 and 21 are described as opposite effects, yet both show smaller clot area (-42% and -35%); a shared non-specific cause (handling, position, light) fits this as well as opposite time modulation.
+  alternatives_ru:
+  - Угол съёмки, экспозиция и баланс белого менялись от кадра к кадру (ограничение самого исследования), поэтому различия в числе или площади сгустков могут быть из-за съёмки, а не плазмы.
+  - Контрольные пробирки стояли в 1,5 м от излучателей, поэтому контроль и облучённые пробирки различаются ещё положением, светом и обращением.
+  - Двое пациентов принимали антибиотики; при малых группах один донор может сместить среднее группы.
+  - Каналы 19 и 21 описаны как противоположные по эффекту, но оба дают меньшую площадь сгустков (-42% и -35%); общая неспецифическая причина (обращение, положение, свет) объясняет это не хуже, чем противоположная
+    временная модуляция.
+  assumptions_en: *id003
+  assumptions_ru: *id004
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+- id: f-issues-protocol-and-publication-ch19-glcm-contrast-plus-28
+  claim_en: Channel 19 samples show 28% higher GLCM texture contrast than control (5.26 vs 4.12), read by the study as fragmentation.
+  claim_ru: В образцах канала 19 текстурный контраст GLCM на 28% выше, чем в контроле (5,26 против 4,12); исследование трактует это как фрагментацию.
+  type: observation
+  polarity: positive
+  scope_en: 'Photo-based analysis of plasma tubes from 7 donors (40 labelled single-channel photos: 13 control, 14 channel 19, 13 channel 21); no biochemical data; no test statistics reported for this comparison'
+  scope_ru: 'Анализ фотографий пробирок с плазмой от 7 доноров (40 маркированных одноканальных фото: 13 контроль, 14 канал 19, 13 канал 21); биохимических данных нет; статистики критериев для этого сравнения
+    не приведено'
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:437
+    quote: 28% higher texture contrast (indicating fragmentation)
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:427
+    quote: 4.12 | 5.26 **(+28%)**
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: +28%
+    ci: null
+    n: 40 single-channel photos
+    p: null
+  falsifiable_by_en: No contrast difference under fixed lighting and camera settings; contrast tracking exposure or angle instead of group.
+  falsifiable_by_ru: Отсутствие разницы контраста при фиксированном свете и настройках камеры; контраст, следующий за экспозицией или углом, а не за группой.
+  alternatives_en: *id001
+  alternatives_ru: *id002
+  assumptions_en:
+  - GLCM contrast measures clot fragmentation rather than image sharpness or lighting.
+  assumptions_ru:
+  - Контраст GLCM отражает фрагментацию сгустка, а не резкость или освещение снимка.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+- id: f-issues-protocol-and-publication-ch21-edge-density-plus-113
+  claim_en: Channel 21 samples show 113% higher edge density than control (0.0034 vs 0.0016); channel 19 shows 25% lower (0.0012).
+  claim_ru: В образцах канала 21 плотность краёв на 113% выше, чем в контроле (0,0034 против 0,0016); в канале 19 она на 25% ниже (0,0012).
+  type: observation
+  polarity: positive
+  scope_en: 'Photo-based analysis of plasma tubes from 7 donors (40 labelled single-channel photos: 13 control, 14 channel 19, 13 channel 21); no biochemical data; no test statistics reported for this comparison'
+  scope_ru: 'Анализ фотографий пробирок с плазмой от 7 доноров (40 маркированных одноканальных фото: 13 контроль, 14 канал 19, 13 канал 21); биохимических данных нет; статистики критериев для этого сравнения
+    не приведено'
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:444
+    quote: 113% higher edge density (indicating active formation)
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:428
+    quote: 0.0012 (−25%)
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: +113% (ch21), -25% (ch19)
+    ci: null
+    n: 40 single-channel photos
+    p: null
+  falsifiable_by_en: Edge density in channel 21 within the control spread when images are taken with fixed focus and lighting.
+  falsifiable_by_ru: Плотность краёв в канале 21 в пределах разброса контроля при съёмке с фиксированным фокусом и светом.
+  alternatives_en: *id001
+  alternatives_ru: *id002
+  assumptions_en:
+  - Edge density tracks clot formation and not focus or tube position.
+  assumptions_ru:
+  - Плотность краёв отражает формирование сгустков, а не фокус или положение пробирки.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+- id: f-issues-protocol-and-publication-control-partial-clot-40
+  claim_en: In control samples the partial_clot stage dominates (40%) and no lysis is observed.
+  claim_ru: В контрольных образцах преобладает стадия partial_clot (40%), лизис не наблюдается.
+  type: observation
+  polarity: positive
+  scope_en: Control group photos, stage scale none / early_fibrin / partial_clot / full_coagulation / lysis
+  scope_ru: Фото контрольной группы, шкала стадий none / early_fibrin / partial_clot / full_coagulation / lysis
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:450
+    quote: Dominated by partial_clot stage (40%)
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:451
+    quote: No lysis observed
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: 40%
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+- id: f-issues-protocol-and-publication-ch19-older-interpretation
+  claim_en: 'The study reads channel 19 samples as ''older'': accelerated through the coagulation lifecycle.'
+  claim_ru: 'Исследование трактует образцы канала 19 как «более старые»: ускоренно прошедшие жизненный цикл свёртывания.'
+  type: mechanism
+  polarity: positive
+  scope_en: Interpretation of photo metrics (fewer clots, smaller area, higher contrast, one lysis case) in channel 19
+  scope_ru: Трактовка фото-метрик (меньше сгустков, меньше площадь, выше контраст, один случай лизиса) в канале 19
+  record_status: stated
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:439
+    quote: Samples appear "older" — accelerated through coagulation lifecycle
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A time-lapse series (planned, issue 6) showing channel 19 plasma following the same clot-then-lysis timeline as control, only shifted by no more than imaging noise, refutes it.
+  falsifiable_by_ru: Покадровая серия (запланирована, задача 6), где плазма канала 19 идёт по той же траектории сгусток-лизис, что и контроль, со сдвигом не больше шума съёмки, опровергает вывод.
+  alternatives_en:
+  - Fewer and smaller clots can mean less coagulation, not a later stage; a single snapshot cannot give direction in time.
+  - Lower clot count with higher texture contrast can come from tube handling or drying.
+  alternatives_ru:
+  - Меньше и мельче сгустки могут означать меньшее свёртывание, а не более позднюю стадию; один снимок не задаёт направление во времени.
+  - Малое число сгустков при высоком текстурном контрасте может возникать из-за обращения с пробиркой или высыхания.
+  assumptions_en:
+  - A snapshot of a sample can be placed on a coagulation timeline by appearance alone.
+  - '''Time acceleration'' by the field is a real physical effect (premise of the hypothesis).'
+  assumptions_ru:
+  - Единичный снимок образца можно поместить на временную шкалу свёртывания только по внешнему виду.
+  - «Ускорение времени» полем является реальным физическим эффектом (посылка гипотезы).
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+- id: f-issues-protocol-and-publication-ch21-younger-interpretation
+  claim_en: 'The study reads channel 21 samples as ''younger'': delayed coagulation onset, with dense, opaque, dome-shaped clots when they form.'
+  claim_ru: 'Исследование трактует образцы канала 21 как «более молодые»: замедленное начало свёртывания; когда сгустки возникают, они плотные, непрозрачные, куполообразные.'
+  type: mechanism
+  polarity: positive
+  scope_en: Interpretation of photo metrics in channel 21; clot shape is a visual description
+  scope_ru: Трактовка фото-метрик в канале 21; форма сгустка — визуальное описание
+  record_status: stated
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:446
+    quote: Samples appear "younger" — delayed coagulation onset
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:445
+    quote: 'When clots form: dense, opaque, dome-shaped'
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Time-lapse photos showing channel 21 clot onset at the same time as control, or showing no dome-shaped, dense clots beyond control.
+  falsifiable_by_ru: Покадровая съёмка, показывающая начало сгустка в канале 21 в то же время, что в контроле, или отсутствие более плотных куполообразных сгустков, чем в контроле.
+  alternatives_en:
+  - Channel 21 shows a lower clot rate (41% vs 65%) but the same clot count as control (-3%); both can arise from sampling, not delayed onset.
+  - Same non-specific causes as in channel 19 (position, handling).
+  alternatives_ru:
+  - Канал 21 даёт меньшую долю сгустков (41% против 65%), но то же число сгустков, что в контроле (-3%); оба результата могут быть следствием выборки, а не замедленного начала.
+  - Те же неспецифические причины, что и в канале 19 (положение, обращение).
+  assumptions_en:
+  - Clot rate on a single snapshot reflects onset time.
+  - '''Time deceleration'' by the field is a real physical effect.'
+  assumptions_ru:
+  - Доля сгустков на одном снимке отражает время начала свёртывания.
+  - «Замедление времени» полем является реальным физическим эффектом.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+- id: f-issues-protocol-and-publication-hypothesis-supported
+  claim_en: 'The master protocol declares the hypothesis supported: hyperbolic field exposure produces measurable, distinguishable effects on plasma coagulation dynamics, consistent with temporal modulation.'
+  claim_ru: 'Мастер-протокол объявляет гипотезу подтверждённой: воздействие гиперболического поля даёт измеримые, различимые эффекты на динамику свёртывания плазмы, согласующиеся с временной модуляцией.'
+  type: causal
+  polarity: positive
+  scope_en: 7 donors, photo-derived metrics only, no biochemical data, no inferential statistics reported for the group comparison; the same document lists 'statistical significance requires ≥30 patients'
+  scope_ru: '7 доноров, только метрики по фото, биохимии нет, выводных статистик для сравнения групп не приведено; тот же документ указывает: «статистическая значимость требует ≥30 пациентов»'
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:482
+    quote: 'Hypothesis Supported / Гипотеза Подтверждена:'
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:497
+    quote: Hyperbolic field exposure produces measurable, distinguishable effects on blood plasma coagulation dynamics consistent with temporal modulation hypothesis
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:503
+    quote: Statistical significance requires ≥30 patients
+    quote_lang: en
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A repeat with at least 30 donors, standardised imaging, blinded analysis and an unexposed second control at the same position in which channel 19 and channel 21 differ from control
+    by no more than the control-control difference.
+  falsifiable_by_ru: Повтор не менее чем с 30 донорами, стандартизированной съёмкой, слепым анализом и вторым необлучённым контролем в том же положении, где каналы 19 и 21 отличаются от контроля не больше,
+    чем контроль от контроля.
+  alternatives_en:
+  - Imaging and handling differences between exposed tubes and the control tube placed 1.5 m away.
+  - Non-blinded analysis (blinding is only recommended for future work) and small groups.
+  - 'Both channels lower clot area (-42%, -35%) and SigLIP2 lysis rises in both (+20%, +26%): a non-specific effect of exposure setup fits as well as opposite time modulation.'
+  - Antibiotic use in 2 of 7 donors.
+  alternatives_ru:
+  - Различия в съёмке и обращении между облучёнными пробирками и контрольной пробиркой в 1,5 м от излучателей.
+  - Анализ без ослепления (ослепление лишь рекомендовано на будущее) и малые группы.
+  - 'Оба канала уменьшают площадь сгустков (-42%, -35%), а лизис по SigLIP2 растёт в обоих (+20%, +26%): неспецифический эффект условий облучения объясняет это не хуже противоположной временной модуляции.'
+  - Приём антибиотиков у 2 из 7 доноров.
+  assumptions_en:
+  - Photo-derived clot metrics are a valid measure of plasma coagulation.
+  - The hyperbolic field acts on blood plasma through a 'time acceleration/deceleration' mechanism (the hypothesis itself).
+  - Group differences are caused by the field and not by set-up differences.
+  assumptions_ru:
+  - Метрики сгустков по фото являются допустимой мерой свёртывания плазмы.
+  - Гиперболическое поле действует на плазму через механизм «ускорения/замедления времени» (сама гипотеза).
+  - Различия между группами вызваны полем, а не различиями условий опыта.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+- id: f-issues-protocol-and-publication-primary-hypothesis-temporal-modulation
+  claim_en: 'The study''s primary hypothesis: hyperbolic field exposure affects blood plasma coagulation dynamics through temporal modulation (channel 19 as time acceleration, channel 21 as time deceleration).'
+  claim_ru: 'Основная гипотеза исследования: воздействие гиперболического поля влияет на динамику свёртывания плазмы через временную модуляцию (канал 19 — ускорение времени, канал 21 — замедление времени).'
+  type: prediction
+  polarity: 'null'
+  scope_en: Hypothesis stated before the analysis in the protocol; the same document later declares it supported
+  scope_ru: Гипотеза сформулирована в протоколе до анализа; тот же документ позже объявляет её подтверждённой
+  record_status: stated
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:105
+    quote: Hyperbolic field exposure affects blood plasma coagulation dynamics through temporal modulation
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:109
+    quote: Faster coagulation lifecycle — rapid clot formation progressing to lysis
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Plasma coagulation time (clotting assay) under channel 19 or 21 exposure not different from unexposed plasma in blinded, repeated runs.
+  falsifiable_by_ru: Время свёртывания плазмы (коагулометрия) под каналами 19 и 21 не отличается от необлучённой плазмы в слепых повторных опытах.
+  alternatives_en:
+  - No mechanism is given for how a field changes 'time' in plasma; any measured difference is more simply explained by set-up effects.
+  alternatives_ru:
+  - Механизм изменения «времени» в плазме полем не приведён; любая измеренная разница проще объясняется условиями опыта.
+  assumptions_en:
+  - Hyperbolic field channels 19 and 21 act as time acceleration and deceleration (premise from sibling emitter work, not shown here).
+  assumptions_ru:
+  - Каналы 19 и 21 гиперболического поля действуют как ускорение и замедление времени (посылка из смежных работ об излучателях, здесь не показана).
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+- id: f-issues-protocol-and-publication-siglip2-lysis-up-both-channels
+  claim_en: SigLIP2 zero-shot scoring gives higher lysis in both exposed groups against control (+20% channel 19, +26% channel 21), and higher 'no fibrin' (+14%, +23%).
+  claim_ru: Оценка SigLIP2 (zero-shot) даёт более высокий лизис в обеих облучённых группах относительно контроля (+20% канал 19, +26% канал 21) и более высокий «нет фибрина» (+14%, +23%).
+  type: observation
+  polarity: positive
+  scope_en: SigLIP2 zero-shot scores; the study states the model is not trained on plasma and scores are relative
+  scope_ru: Оценки SigLIP2 zero-shot; исследование отмечает, что модель не обучена на плазме и оценки относительные
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:494
+    quote: ↑ +20% vs control
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:494
+    quote: ↑ +26% vs control
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:508
+    quote: Model not trained on blood plasma; scores are relative
+    quote_lang: en
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A SigLIP2 lysis score for unexposed tubes at the emitter position equal to that of channels 19 and 21.
+  falsifiable_by_ru: Оценка лизиса SigLIP2 для необлучённых пробирок в положении излучателей, равная оценке каналов 19 и 21.
+  alternatives_en:
+  - A lysis rise in both channels, one meant as acceleration and one as deceleration, does not match the stated opposite-effect hypothesis; it fits a non-specific exposure-setup effect or classifier bias.
+  alternatives_ru:
+  - Рост лизиса в обоих каналах (один задуман как ускорение, другой как замедление) не соответствует заявленной гипотезе противоположных эффектов; он согласуется с неспецифическим эффектом условий облучения
+    или смещением классификатора.
+  assumptions_en:
+  - Zero-shot SigLIP2 scores are comparable between groups.
+  assumptions_ru:
+  - Оценки SigLIP2 zero-shot сопоставимы между группами.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+- id: f-issues-protocol-and-publication-limitation-small-sample-significance
+  claim_en: The study states that statistical significance requires at least 30 patients; the current sample is 7 patients and 40 single-channel photos.
+  claim_ru: Исследование указывает, что статистическая значимость требует не менее 30 пациентов; текущая выборка — 7 пациентов и 40 одноканальных фото.
+  type: observation
+  polarity: negative
+  scope_en: Own limitation of the master protocol
+  scope_ru: Собственное ограничение мастер-протокола
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:503
+    quote: Statistical significance requires ≥30 patients
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:515
+    quote: Target ≥20 patients for statistical power
+    quote_lang: en
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 7
+    p: null
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+- id: f-issues-protocol-and-publication-limitation-visual-only-no-biochem
+  claim_en: 'The analysis rests solely on visual features: no biochemical data (fibrinogen, basic panel) are available.'
+  claim_ru: 'Анализ основан исключительно на визуальных признаках: биохимических данных (фибриноген, базовая панель) нет.'
+  type: observation
+  polarity: negative
+  scope_en: Own limitation of the master protocol
+  scope_ru: Собственное ограничение мастер-протокола
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:505
+    quote: Analysis based solely on visual features
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:513
+    quote: At minimum, basic panel + fibrinogen
+    quote_lang: en
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+- id: f-issues-protocol-and-publication-limitation-photo-angles-noise
+  claim_en: Non-standardised photo angles add noise to absolute metrics; the study holds that relative comparisons remain valid.
+  claim_ru: Нестандартизированные углы съёмки добавляют шум в абсолютные метрики; исследование считает относительные сравнения допустимыми.
+  type: observation
+  polarity: negative
+  scope_en: Own limitation; 'relative comparisons valid' is an unproved assumption
+  scope_ru: Собственное ограничение; «относительные сравнения допустимы» — недоказанное допущение
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:504
+    quote: Adds noise to absolute metrics; relative comparisons valid
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:252
+    quote: Variable (side, top, bottom macro, tilted)
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  alternatives_en:
+  - Angle can differ systematically between groups, so even relative comparisons are biased.
+  alternatives_ru:
+  - Угол может систематически отличаться между группами, тогда смещены и относительные сравнения.
+  assumptions_en:
+  - Angle and exposure noise is the same across control, channel 19 and channel 21.
+  assumptions_ru:
+  - Шум от угла и экспозиции одинаков в контроле, канале 19 и канале 21.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+- id: f-issues-protocol-and-publication-limitation-antibiotics-two-patients
+  claim_en: Two of the seven patients were on antibiotics; the study notes possible artefacts of accelerated clotting.
+  claim_ru: Двое из семи пациентов принимали антибиотики; исследование отмечает возможные артефакты ускоренного свёртывания.
+  type: observation
+  polarity: negative
+  scope_en: Own limitation; the identity of the two patients is not given in these files
+  scope_ru: Собственное ограничение; в этих файлах не указано, кто эти двое
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:506
+    quote: 2 patients on antibiotics
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:514
+    quote: Exclude patients on antibiotics
+    quote_lang: en
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+- id: f-issues-protocol-and-publication-method-control-placed-1-5m
+  claim_en: Control plasma was placed 1.5 m from the emitters; exposed samples were irradiated for about 35-40 min per channel (about 1 h 12 min per patient in total).
+  claim_ru: Контрольная плазма стояла в 1,5 м от излучателей; облучаемые образцы облучались около 35-40 мин на канал (около 1 ч 12 мин на пациента в сумме).
+  type: method
+  polarity: positive
+  scope_en: Protocol description; no sham-exposed control at the emitter position is described
+  scope_ru: Описание протокола; контроля с имитацией облучения в положении излучателей не описано
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:176
+    quote: Placed 1.5m from emitters (no exposure)
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:177
+    quote: 'Total irradiation duration: ~1 hour 12 minutes per patient'
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  alternatives_en:
+  - Control differs from exposed tubes by position, light and handling as well as by field.
+  alternatives_ru:
+  - Контроль отличается от облучённых пробирок положением, светом и обращением, а не только полем.
+  assumptions_en:
+  - A 1.5 m distance gives no field exposure to control.
+  assumptions_ru:
+  - На расстоянии 1,5 м контроль не получает воздействия поля.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+- id: f-issues-protocol-and-publication-method-sample-and-photo-counts
+  claim_en: 'The data set is 7 donors, 101 photographs: 40 labelled single-channel (13 control, 14 channel 19, 13 channel 21), 15 EXIF-inferred single-channel (patient 07), 34 multi-channel, 12 unclassified.'
+  claim_ru: 'Набор данных: 7 доноров, 101 фотография: 40 маркированных одноканальных (13 контроль, 14 канал 19, 13 канал 21), 15 одноканальных, выведенных из EXIF (пациент 07), 34 многоканальных, 12 неклассифицированных.'
+  type: observation
+  polarity: positive
+  scope_en: Counts as written in the master protocol
+  scope_ru: Количества как указано в мастер-протоколе
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:256
+    quote: 40 labeled single-channel
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:134
+    quote: 7 donors (patients 01-07)
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 101
+    p: null
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+- id: f-issues-protocol-and-publication-method-blinding-sample-abc
+  claim_en: 'The LLM analysis is described as blinded: models see only ''Sample A / B / C'' and do not know which channel is which.'
+  claim_ru: 'Анализ LLM описан как слепой: модели видят только «Образец A / B / C» и не знают, какой канал какой.'
+  type: method
+  polarity: positive
+  scope_en: Description in FAQ Q3 of the publication issue; the master protocol separately recommends blind analysis for future studies
+  scope_ru: Описание в Q3 задачи о публикации; мастер-протокол отдельно рекомендует слепой анализ на будущее
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: issue-8-publication
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:167
+    quote: Models see "Sample A / B / C" only
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:518
+    quote: Analysts should not know channel assignments
+    quote_lang: en
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Prompt and run logs showing channel labels or filenames visible to the models.
+  falsifiable_by_ru: Журналы промптов и запусков, показывающие, что метки каналов или имена файлов были видны моделям.
+  alternatives_en:
+  - Photos may carry channel cues (tube position, labels, image order) visible to the model even without text labels.
+  alternatives_ru:
+  - Фото могут содержать признаки канала (положение пробирки, надписи, порядок), доступные модели и без текстовых меток.
+  assumptions_en:
+  - Image content carries no channel information the model can read.
+  assumptions_ru:
+  - Содержимое изображений не несёт информации о канале, доступной модели.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+- id: f-issues-protocol-and-publication-perplexity-blinding-reversal-53-to-0
+  claim_en: The study reports that Perplexity accuracy fell from 53% to 0% when blinding was applied, and takes this as proof that blinding works and prevents hallucination.
+  claim_ru: Исследование сообщает, что точность Perplexity упала с 53% до 0% при применении ослепления, и считает это доказательством работы ослепления и защиты от галлюцинаций.
+  type: observation
+  polarity: positive
+  scope_en: Single model, one comparison; no run details in these files
+  scope_ru: Одна модель, одно сравнение; деталей запусков в этих файлах нет
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: issue-8-publication
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:159
+    quote: 'Perplexity reversal: 53% → 0%'
+    quote_lang: en
+    relation: supports
+  - source: issue-8-publication
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:169
+    quote: Perplexity reversal proves blinding works (53% → 0%)
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Repeating blinded and unblinded Perplexity runs with several seeds, and finding that the blinded run still scores about chance (33%), not 0%.
+  falsifiable_by_ru: Повтор слепых и неслепых запусков Perplexity с несколькими seed и результат слепого запуска около случайного уровня (33%), а не 0%.
+  alternatives_en:
+  - 0% accuracy on a three-class task is below chance (33%), which hints at a systematic label mismatch or a scoring error, not at working blinding.
+  - The same table lists Perplexity batch at 53.3% as 'consistent' (line 209), so the blinded result and the headline result are in tension.
+  alternatives_ru:
+  - 0% точности в задаче с тремя классами ниже случайного уровня (33%), что указывает на систематическое несовпадение меток или ошибку подсчёта, а не на работающее ослепление.
+  - В той же таблице Perplexity batch указан как 53,3% «согласованный» (строка 209), так что слепой результат и основной результат противоречат друг другу.
+  assumptions_en:
+  - The unblinded 53% came from label leakage, not from signal in the images.
+  assumptions_ru:
+  - Неслепые 53% получены из-за утечки меток, а не из-за сигнала в изображениях.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+- id: f-issues-protocol-and-publication-gemini-25-flash-accuracy-57-9
+  claim_en: Gemini 2.5 Flash classifies the channel of plasma photos with 57.9% accuracy (p=0.027), against about 33% chance; the study calls this statistically significant.
+  claim_ru: Gemini 2.5 Flash определяет канал по фото плазмы с точностью 57,9% (p=0,027) при случайном уровне около 33%; исследование называет это статистически значимым.
+  type: observation
+  polarity: positive
+  scope_en: 'Three-class task; ''Current: 5 patients (19 triplets)'' is the stated data size for this analysis; no correction for multiple models tested'
+  scope_ru: Задача с тремя классами; «5 пациентов (19 триплетов)» — заявленный размер данных для этого анализа; поправки на множественные модели нет
+  record_status: stated
+  evidence_level: E1
+  design: observation
+  evidence:
+  - source: issue-8-publication
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:149
+    quote: 57.9% (p=0.027)
+    quote_lang: en
+    relation: supports
+  - source: issue-8-publication
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:336
+    quote: Above chance level (33%)
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:408
+    quote: Complete (p=0.027)
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: 57.9% accuracy
+    ci: null
+    n: 19
+    p: 0.027
+  falsifiable_by_en: A pre-registered repeat on new donors with the model version and prompt fixed, where accuracy is not above 33% at the planned alpha; or the same p after correction for the number of
+    models tried.
+  falsifiable_by_ru: Предрегистрированный повтор на новых донорах с зафиксированными версией модели и промптом, где точность не выше 33% при плановом alpha; или тот же p после поправки на число испытанных
+    моделей.
+  alternatives_en:
+  - Gemini was one of about 8 providers and several model types tried; the best of many looks significant by chance (no multiple-testing correction shown).
+  - The model can read non-biological cues (tube position, image order, lighting) that differ between groups.
+  - 19 triplets give a small n; 57.9% = 11/19.
+  alternatives_ru:
+  - Gemini — один из примерно 8 провайдеров и нескольких типов моделей; лучший из многих выглядит значимым случайно (поправки на множественные сравнения не показано).
+  - Модель может читать небиологические признаки (положение пробирки, порядок кадров, освещение), различающиеся между группами.
+  - 19 триплетов — малое n; 57,9% = 11/19.
+  assumptions_en:
+  - Chance level is 33% (balanced three classes).
+  - Photos carry no non-biological cue for the channel.
+  - The p-value assumes independent triplets, but photos come from 5 donors.
+  assumptions_ru:
+  - Случайный уровень — 33% (сбалансированные три класса).
+  - Фото не несут небиологического признака канала.
+  - p-значение предполагает независимые триплеты, но фото получены от 5 доноров.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+- id: f-issues-protocol-and-publication-dinov2-linear-probe-47-4-not-significant
+  claim_en: A DINOv2 linear probe reaches 47.4% accuracy at p=0.15, which the study calls suggestive; it is not significant at the usual 0.05 level.
+  claim_ru: Линейный пробинг DINOv2 даёт точность 47,4% при p=0,15; исследование называет это «предполагающим»; на обычном уровне 0,05 результат не значим.
+  type: null-result
+  polarity: 'null'
+  scope_en: Linear probe on the same small photo set
+  scope_ru: Линейный пробинг на том же малом наборе фото
+  record_status: stated
+  evidence_level: E1
+  design: observation
+  evidence:
+  - source: issue-8-publication
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:150
+    quote: 47.4% (p=0.15)
+    quote_lang: en
+    relation: supports
+  - source: issue-8-publication
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:207
+    quote: 47.4%
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: 47.4% accuracy
+    ci: null
+    n: null
+    p: 0.15
+  falsifiable_by_en: A larger data set where the probe reaches p<0.05, or a cross-validated accuracy not above 33%.
+  falsifiable_by_ru: Больший набор данных, где пробинг достигает p<0,05, либо кросс-валидированная точность не выше 33%.
+  alternatives_en:
+  - With this n the probe cannot be told apart from chance.
+  alternatives_ru:
+  - При таком n пробинг неотличим от случайности.
+  assumptions_en:
+  - Chance level is 33%.
+  assumptions_ru:
+  - Случайный уровень — 33%.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+- id: f-issues-protocol-and-publication-gpt5-perplexity-batch-accuracy
+  claim_en: GPT-5 batch reaches 46.7% accuracy and Perplexity batch 53.3%; the study labels both 'consistent', with no p-value.
+  claim_ru: GPT-5 в пакетном режиме достигает точности 46,7%, Perplexity — 53,3%; исследование называет оба результата «согласованными», p-значения не приведено.
+  type: observation
+  polarity: positive
+  scope_en: No p-values or intervals given
+  scope_ru: P-значения и интервалы не приведены
+  record_status: stated
+  evidence_level: E1
+  design: observation
+  evidence:
+  - source: issue-8-publication
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:208
+    quote: 46.7%
+    quote_lang: en
+    relation: supports
+  - source: issue-8-publication
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:209
+    quote: 53.3%
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: 46.7%; 53.3%
+    ci: null
+    n: null
+    p: null
+  alternatives_en:
+  - Perplexity 53% falls to 0% under blinding (separate finding), so the batch 53.3% may reflect label leakage.
+  alternatives_ru:
+  - Perplexity 53% падает до 0% при ослеплении (отдельный вывод), так что 53,3% в пакетном режиме может отражать утечку меток.
+  assumptions_en:
+  - Batch runs were blinded.
+  assumptions_ru:
+  - Пакетные запуски были слепыми.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+- id: f-issues-protocol-and-publication-medical-models-at-chance
+  claim_en: 'Specialised medical models perform at chance level: BiomedCLIP 36.8%, SigLIP2 zero-shot 26-37%; MedSigLIP is reported as out-of-distribution.'
+  claim_ru: 'Специализированные медицинские модели работают на уровне случайности: BiomedCLIP 36,8%, SigLIP2 zero-shot 26-37%; MedSigLIP описан как «вне распределения».'
+  type: null-result
+  polarity: 'null'
+  scope_en: Same photo set; chance level 33% is used by the study
+  scope_ru: Тот же набор фото; исследование использует случайный уровень 33%
+  record_status: stated
+  evidence_level: E1
+  design: observation
+  evidence:
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:412
+    quote: Chance level (36.8%)
+    quote_lang: en
+    relation: supports
+  - source: issue-8-publication
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:153
+    quote: 26-37%
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:413
+    quote: Out-of-distribution
+    quote_lang: en
+    relation: supports
+  - source: issue-8-publication
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:157
+    quote: Specialized medical models performed at chance level
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: 36.8%; 26-37%
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A medical model reaching accuracy above chance on the same photos with proper preprocessing.
+  falsifiable_by_ru: Медицинская модель, достигающая точности выше случайной на тех же фото при корректной предобработке.
+  alternatives_en:
+  - Chance-level results can mean that the images carry little signal, which also bears on the positive LLM results; or that the models do not suit tube photographs.
+  alternatives_ru:
+  - Результат на уровне случайности может означать, что в изображениях мало сигнала (это относится и к положительным результатам LLM), либо что модели не подходят для фото пробирок.
+  assumptions_en:
+  - Models were run with correct preprocessing.
+  assumptions_ru:
+  - Модели запускались с корректной предобработкой.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+- id: f-issues-protocol-and-publication-llm-signal-not-proof-of-effect
+  claim_en: 'The study''s own conclusion on the model results: multiple architectures give 46-58% accuracy against about 33% chance; this is ''not proof of effect, but reproducible signal across different
+    models''.'
+  claim_ru: 'Собственный вывод исследования по результатам моделей: разные архитектуры дают точность 46-58% при случайном уровне около 33%; это «не доказательство эффекта, но воспроизводимый сигнал на разных
+    моделях».'
+  type: review-statement
+  polarity: positive
+  scope_en: FAQ Q5 of the publication issue; accuracy figures come from the same 5 patients / 19 triplets
+  scope_ru: Q5 в задаче о публикации; цифры точности получены на тех же 5 пациентах / 19 триплетах
+  record_status: stated
+  evidence_level: E1
+  design: observation
+  evidence:
+  - source: issue-8-publication
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:213
+    quote: This is not proof of effect, but reproducible signal across different models.
+    quote_lang: en
+    relation: supports
+  - source: issue-8-publication
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:213
+    quote: If no effect existed, all models would show ~33% (chance level).
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: 'Models agree because they read the same non-biological cue: re-run with randomised tube position and image order, accuracy returns to about 33%.'
+  falsifiable_by_ru: 'Модели согласуются, потому что читают один и тот же небиологический признак: при случайном положении пробирок и порядке кадров точность возвращается к ~33%.'
+  alternatives_en:
+  - Models trained on similar web data share biases; agreement is not independent replication.
+  - Of five models in the table only one is significant, one is suggestive, and the specialised ones are at chance; 'multiple architectures' overstates it.
+  alternatives_ru:
+  - Модели, обученные на схожих веб-данных, имеют общие смещения; согласие не является независимым воспроизведением.
+  - Из пяти моделей в таблице значима одна, ещё одна «предполагающая», специализированные на уровне случайности; «множественные архитектуры» — преувеличение.
+  assumptions_en:
+  - Models are independent of each other.
+  - Chance level is 33% for every model.
+  assumptions_ru:
+  - Модели независимы друг от друга.
+  - Случайный уровень равен 33% для каждой модели.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+- id: f-issues-protocol-and-publication-no-public-plasma-models-no-finetune
+  claim_en: The study holds that no public model is trained on plasma tube photography and that fine-tuning on the current 5 patients (19 triplets) would overfit.
+  claim_ru: Исследование утверждает, что публичных моделей, обученных на фото пробирок с плазмой, нет, а дообучение на текущих 5 пациентах (19 триплетов) привело бы к переобучению.
+  type: review-statement
+  polarity: 'null'
+  scope_en: Statement without a literature search shown
+  scope_ru: Утверждение без показанного поиска литературы
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: issue-8-publication
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:191
+    quote: No public models trained on plasma tube photography
+    quote_lang: en
+    relation: supports
+  - source: issue-8-publication
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:186
+    quote: 'Current: 5 patients (19 triplets)'
+    quote_lang: en
+    relation: supports
+  - source: issue-8-publication
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:187
+    quote: Fine-tuning would overfit on this size
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A public model or data set of plasma tube photographs found in a literature search.
+  falsifiable_by_ru: Публичная модель или набор фото пробирок с плазмой, найденные в литературном поиске.
+  alternatives_en:
+  - The claim is a negative existence claim; absence can be search failure.
+  alternatives_ru:
+  - Утверждение об отсутствии; отсутствие может быть следствием неполного поиска.
+  assumptions_en:
+  - The study searched for such models.
+  assumptions_ru:
+  - Исследование искало такие модели.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+- id: f-issues-protocol-and-publication-publication-claims-significant-findings-ready
+  claim_en: The publication issue states that the channel 19 results (37% fewer clots, 42% smaller area, one lysis case) and Gemini 57.9% (p=0.027) are 'statistically significant findings ready for publication'.
+  claim_ru: Задача о публикации заявляет, что результаты канала 19 (на 37% меньше сгустков, на 42% меньше площадь, один случай лизиса) и Gemini 57,9% (p=0,027) — «статистически значимые находки, готовые
+    к публикации».
+  type: review-statement
+  polarity: positive
+  scope_en: Only the Gemini result carries a p-value; the master protocol itself says significance needs at least 30 patients; no test for the clot metrics is shown in these files
+  scope_ru: P-значение приведено только для Gemini; сам мастер-протокол говорит, что для значимости нужно не менее 30 пациентов; критериев для метрик сгустков в этих файлах нет
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: issue-8-publication
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:317
+    quote: 'Statistically significant findings ready for publication:'
+    quote_lang: en
+    relation: supports
+  - source: issue-8-publication
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:329
+    quote: Only Channel 19 shows lysis (clot decomposition)
+    quote_lang: en
+    relation: supports
+  - source: issue-1-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md:503
+    quote: Statistical significance requires ≥30 patients
+    quote_lang: en
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A statistical test of the clot-count and clot-area differences (per donor, paired) that gives no significant result, or independent review that rejects the claim.
+  falsifiable_by_ru: Статистический критерий для различий числа и площади сгустков (парный, по донорам), не дающий значимого результата, или независимое рецензирование, отвергающее утверждение.
+  alternatives_en:
+  - The word 'significant' is used for descriptive percent differences without a test; one lysis case is an anecdote.
+  alternatives_ru:
+  - Слово «значимые» применено к описательным процентным различиям без критерия; один случай лизиса — анекдот.
+  assumptions_en:
+  - Percent differences in group means are meaningful without variance.
+  assumptions_ru:
+  - Процентные различия средних групп осмысленны без указания дисперсии.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105
+- id: f-issues-protocol-and-publication-publication-plan-internal-peer-review
+  claim_en: The publication issue plans external blind peer review (14 April - 13 May 2026), journal ASRP.science, and publication in April-May 2026; its status is 'In Production'.
+  claim_ru: Задача о публикации планирует внешнее слепое рецензирование (14 апреля - 13 мая 2026), журнал ASRP.science и публикацию в апреле-мае 2026; статус — «в производстве».
+  type: prediction
+  polarity: 'null'
+  scope_en: Plan and status; no review or publication record is present in the file (last updated 26 March 2026)
+  scope_ru: План и статус; записей о рецензировании или публикации в файле нет (последнее обновление 26 марта 2026)
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: issue-8-publication
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:50
+    quote: Expected Publication / Ожидаемая Публикация:** April-May 2026
+    quote_lang: en
+    relation: supports
+  - source: issue-8-publication
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:387
+    quote: ASRP.science
+    quote_lang: en
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  alternatives_en:
+  - ASRP.science is ASRP-affiliated (DOI prefix 10.66082); review there is not independent of the authors by default.
+  alternatives_ru:
+  - ASRP.science связан с ASRP (префикс DOI 10.66082); рецензирование там по умолчанию не независимо от авторов.
+  assumptions_en:
+  - Reviewers are independent of ASRP.
+  assumptions_ru:
+  - Рецензенты независимы от ASRP.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0105

@@ -1,0 +1,2456 @@
+- id: f-early-reports-and-planned-work-channel-meaning-definition
+  claim_en: The study defines emitter channel 19 as "acceleration of biological time" and channel 21 as "deceleration of biological time"; the whole experiment design rests on this premise, and no source in this part measures biological time directly.
+  claim_ru: Исследование определяет канал 19 излучателя как «ускорение биологического времени», а канал 21 как «замедление биологического времени»; весь дизайн эксперимента опирается на эту посылку, и ни один источник этой части не измеряет биологическое время напрямую.
+  type: definition
+  polarity: 'null'
+  scope_en: Study premise, plasma of 7 donors, 40 labelled single-channel photos
+  scope_ru: Посылка исследования, плазма 7 доноров, 40 маркированных одноканальных фото
+  record_status: stated
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:25
+    quote: '| Channel 19 | `19.X.X` | Acceleration of biological time |'
+    relation: supports
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:26
+    quote: '| Channel 21 | `21.X.X` | Deceleration of biological time |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A sham-controlled blinded run in which tubes are exposed to an inactive emitter, or channel labels are shuffled, gives the same group differences as channels 19 and 21; or an independent biological-time readout (for example enzymatic kinetics) shows no shift under channel 19 or 21.
+  falsifiable_by_ru: Слепой опыт с имитацией (неактивный излучатель) или с перемешанными метками каналов даёт те же различия между группами, что и каналы 19 и 21; либо независимый показатель биологического времени (например, кинетика ферментов) не показывает сдвига при каналах 19 и 21.
+  alternatives_en:
+  - The channel names are labels chosen by the team; they do not show any physical effect on plasma.
+  - Differences between tubes may come from handling, position or time to photography, not from the field.
+  alternatives_ru:
+  - Названия каналов — метки команды; они не доказывают физического воздействия на плазму.
+  - Различия между пробирками могут возникать из-за обращения, положения или времени до съёмки, а не из-за поля.
+  assumptions_en:
+  - A hyperbolic emitter changes the pace of biological processes in blood plasma in vitro.
+  - Channels 19 and 21 act in opposite directions on the same time scale.
+  assumptions_ru:
+  - Гиперболический излучатель меняет темп биологических процессов в плазме крови in vitro.
+  - Каналы 19 и 21 действуют в противоположных направлениях на одной шкале времени.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-prediction-ch19-older-ch21-younger
+  claim_en: Before the analysis the study expected that channel 19 clots form and break down faster, so the photos look "older" (lysis stage), and that channel 21 clots form more slowly, so the photos look "younger" (early stage).
+  claim_ru: До анализа исследование ожидало, что сгустки канала 19 образуются и разрушаются быстрее, и фото выглядят «старше» (стадия лизиса), а сгустки канала 21 образуются медленнее, и фото выглядят «моложе» (ранняя стадия).
+  type: prediction
+  polarity: 'null'
+  scope_en: Hypothesis stated in the AI report of 2026-02-25; no pre-registration is cited in this file
+  scope_ru: Гипотеза из ИИ-отчёта от 2026-02-25; в этом файле нет ссылки на пререгистрацию
+  record_status: open
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:28
+    quote: '- Channel 19 (acceleration) → clots form faster and break down faster → photos look "older" (lysis stage)'
+    relation: supports
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:29
+    quote: '- Channel 21 (deceleration) → clots form more slowly → photos look "younger" (early stage)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Blinded stage scoring of the labelled photos finds channel 19 not older and channel 21 not younger than control.
+  falsifiable_by_ru: Слепая оценка стадий на маркированных фото показывает, что канал 19 не «старше», а канал 21 не «моложе» контроля.
+  alternatives_en:
+  - The "older/younger" scale is chosen after the fact and can fit many patterns, including the opposite ones.
+  alternatives_ru:
+  - Шкала «старше/моложе» выбрана задним числом и подходит ко многим картинам, в том числе к противоположным.
+  assumptions_en:
+  - Photo appearance reflects the coagulation stage on a single time axis.
+  assumptions_ru:
+  - Вид на фото отражает стадию свёртывания на одной оси времени.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-dataset-40-single-channel
+  claim_en: The CV/ML analysis used 7 patients and 101 photos; only 40 single-channel photos were compared (13 control, 14 channel 19, 13 channel 21), and 61 photos were excluded.
+  claim_ru: В CV/ML-анализе использованы 7 пациентов и 101 фото; сравнивались только 40 одноканальных фото (13 контроль, 14 канал 19, 13 канал 21), 61 фото исключено.
+  type: method
+  polarity: 'null'
+  scope_en: Early automated analysis, single session per patient
+  scope_ru: Ранний автоматический анализ, одна сессия на пациента
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:35
+    quote: '- **Single-channel photos:** 40 (used for comparison)'
+    relation: supports
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:39
+    quote: '- **Excluded:** 61 photos with multiple channels in frame'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:34
+    quote: '- **40** labeled single-channel (13 control, 14 ch19, 13 ch21)'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:36
+    quote: '- **34** multi-channel comparison shots (2–6 tubes per photo, 75 tubes total)'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 40
+    p: null
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: 02-25 report calls all 61 excluded photos multi-channel; 02-26 report splits them into 15 inferred, 34 multi-channel, 12 unclassified
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-control-covers-five-patients
+  claim_en: In the 40-photo comparison the control group covers 5 patients (02, 03, 04, 05, 07), while channel 19 and channel 21 each cover 6 patients (01, 02, 03, 04, 05, 07), so the groups are not paired on the same patients.
+  claim_ru: В сравнении 40 фото контрольная группа охватывает 5 пациентов (02, 03, 04, 05, 07), а каналы 19 и 21 — по 6 пациентов (01, 02, 03, 04, 05, 07), поэтому группы не парные по одним и тем же пациентам.
+  type: observation
+  polarity: 'null'
+  scope_en: 40 labelled single-channel photos
+  scope_ru: 40 маркированных одноканальных фото
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:36
+    quote: '- Control: 13 photos (patients 02, 03, 04, 05, 07)'
+    relation: supports
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:37
+    quote: '- Channel 19: 14 photos (patients 01, 02, 03, 04, 05, 07)'
+    relation: supports
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:38
+    quote: '- Channel 21: 13 photos (patients 01, 02, 03, 04, 05, 07)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 40
+    p: null
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-cv-clot-count-ch19-minus-37
+  claim_en: The automated clot detector (SAM-2 plus OpenCV) counted a mean of 5.64 clots per channel 19 photo against 8.92 for control (-36.8%), and a total clot area 42.2% smaller than control; channel 21 clot count was 8.69 (-2.6%).
+  claim_ru: Автоматический детектор сгустков (SAM-2 и OpenCV) насчитал в среднем 5,64 сгустка на фото канала 19 против 8,92 в контроле (-36,8 %), а суммарная площадь сгустков меньше контроля на 42,2 %; в канале 21 — 8,69 (-2,6 %).
+  type: observation
+  polarity: positive
+  scope_en: 13 control, 14 channel 19, 13 channel 21 photos; smartphone, mixed angles
+  scope_ru: 13 контрольных, 14 фото канала 19, 13 фото канала 21; смартфон, разные ракурсы
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:75
+    quote: '| Clot count (mean) | **8.92** | **5.64** | **8.69** | **−36.8%** | −2.6% |'
+    relation: supports
+  - source: report-2026-02-26-cv-ml-comparison
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/cv_ml_comparison.md:15
+    quote: '| Clot count | 8.92 | 5.64 | 8.69 | -36.77% | -2.58% |'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:229
+    quote: '| **CV clot detection** | Control: 8.9 clots, Ch19: 5.6, Ch21: 8.7 | Counter-intuitive results; detects glass artifacts |'
+    relation: undermines
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:228
+    quote: '| **CV segment analysis** (SAM-2 + HSV) | 95%+ false positive rate | Glass tube walls detected as plasma; IoU = 48% |'
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 40
+    p: null
+  falsifiable_by_en: A manual count on the same 40 photos, done blind to channel, does not reproduce the 36.8% lower count in channel 19; or the detector counts glass-wall artefacts in the same proportion in all groups.
+  falsifiable_by_ru: Ручной подсчёт на тех же 40 фото вслепую по каналу не воспроизводит снижение числа сгустков на 36,8 % в канале 19; либо детектор считает артефакты стекла в одинаковой доле во всех группах.
+  alternatives_en:
+  - The 02-26 report itself says the detector produced counter-intuitive results and detects glass artefacts, so the count may measure glass, not clots.
+  - Different shooting angles and lighting between photos can change the count.
+  alternatives_ru:
+  - Отчёт от 02-26 сам сообщает, что детектор даёт контринтуитивные результаты и ловит артефакты стекла, поэтому счёт может отражать стекло, а не сгустки.
+  - Разные ракурсы и освещение на фото могут менять счёт.
+  assumptions_en:
+  - The detector counts fibrin clots and not glass or meniscus artefacts.
+  - Photos of different groups are comparable in geometry.
+  assumptions_ru:
+  - Детектор считает сгустки фибрина, а не артефакты стекла или мениска.
+  - Фото разных групп сопоставимы по геометрии.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-cv-clot-area-ch21-minus-35
+  claim_en: The automated detector measured a total clot area of 0.58% of the frame in channel 21 against 0.90% in control (-35.3%), while the clot count stayed close to control.
+  claim_ru: Автоматический детектор измерил суммарную площадь сгустков 0,58 % кадра в канале 21 против 0,90 % в контроле (-35,3 %), при этом число сгустков осталось близким к контролю.
+  type: observation
+  polarity: positive
+  scope_en: 13 control and 13 channel 21 photos
+  scope_ru: 13 контрольных и 13 фото канала 21
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:76
+    quote: '| Total clot area | 0.90% | 0.52% | 0.58% | **−42.2%** | **−35.3%** |'
+    relation: supports
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:80
+    quote: Channel 21 (deceleration) — clot count is close to control, but area is 35% smaller.
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:229
+    quote: '| **CV clot detection** | Control: 8.9 clots, Ch19: 5.6, Ch21: 8.7 | Counter-intuitive results; detects glass artifacts |'
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 26
+    p: null
+  falsifiable_by_en: A blind manual area measure on the same photos shows no 35% smaller clot area in channel 21.
+  falsifiable_by_ru: Слепое ручное измерение площади на тех же фото не показывает уменьшения площади сгустков на 35 % в канале 21.
+  alternatives_en:
+  - Plasma mask and threshold choice can change area by tens of percent; the later report says SAM-2 masks include glass walls.
+  alternatives_ru:
+  - Выбор маски плазмы и порога может менять площадь на десятки процентов; поздний отчёт сообщает, что маски SAM-2 захватывают стенки стекла.
+  assumptions_en:
+  - Dark regions in the plasma mask are fibrin clots.
+  assumptions_ru:
+  - Тёмные области в маске плазмы — это сгустки фибрина.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-interp-fewer-clots-means-faster-lysis
+  claim_en: 'The study interprets the 37% lower clot count and 42% smaller clot area in channel 19 as support for the accelerated-time hypothesis: clots pass through formation, maturation and lysis faster, so most have already broken down at fixation.'
+  claim_ru: 'Исследование трактует на 37 % меньшее число сгустков и на 42 % меньшую площадь в канале 19 как подтверждение гипотезы ускоренного времени: сгустки быстрее проходят образование, созревание и лизис, и к моменту фиксации большая часть уже разрушена.'
+  type: mechanism
+  polarity: positive
+  scope_en: Interpretation of the CV clot detector output, 40 photos
+  scope_ru: Трактовка вывода CV-детектора сгустков, 40 фото
+  record_status: stated
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:78
+    quote: 'This matches the accelerated-time hypothesis: clots pass through the full cycle (formation → maturation → lysis) more quickly, so by fixation most have already broken down.'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:229
+    quote: '| **CV clot detection** | Control: 8.9 clots, Ch19: 5.6, Ch21: 8.7 | Counter-intuitive results; detects glass artifacts |'
+    relation: undermines
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:150
+    quote: is the only photograph out of 101 showing lysis
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 40
+    p: null
+  falsifiable_by_en: Only one of 101 photos shows lysis, and the detector is rejected by the later report; time-resolved imaging of the same tube would show no earlier or faster breakdown in channel 19.
+  falsifiable_by_ru: Лизис виден лишь на одном фото из 101, а детектор отвергнут поздним отчётом; покадровая съёмка одной и той же пробирки не покажет более раннего или быстрого распада в канале 19.
+  alternatives_en:
+  - Fewer detected clots can come from detector error on glass artefacts (the later report).
+  - Less clot formation, not faster lysis, would also give fewer clots.
+  alternatives_ru:
+  - Меньшее число найденных сгустков может быть ошибкой детектора на артефактах стекла (поздний отчёт).
+  - Меньшее образование сгустков, а не быстрый лизис, тоже даст меньше сгустков.
+  assumptions_en:
+  - Clot count measures stage progression, not amount of clot formation.
+  - The detector is valid for plasma tubes.
+  assumptions_ru:
+  - Число сгустков отражает продвижение стадии, а не количество образованных сгустков.
+  - Детектор применим к пробиркам с плазмой.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-siglip2-lysis-score-ch19-plus-20
+  claim_en: The report states that channel 19 has the highest SigLIP2 lysis score relative to control (+20%), read as the model detecting breakdown features; its own table gives channel 21 a higher lysis score (0.626) than channel 19 (0.595).
+  claim_ru: Отчёт утверждает, что у канала 19 самый высокий балл лизиса SigLIP2 относительно контроля (+20 %), что трактуется как обнаружение признаков распада; но по его же таблице у канала 21 балл лизиса (0,626) выше, чем у канала 19 (0,595).
+  type: observation
+  polarity: positive
+  scope_en: SigLIP2-base zero-shot scores, 13 control, 14 channel 19, 13 channel 21 photos
+  scope_ru: Нулевые баллы SigLIP2-base, 13 контрольных, 14 фото канала 19, 13 фото канала 21
+  record_status: stated
+  evidence_level: E0
+  design: case-series
+  evidence:
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:99
+    quote: '- Channel 19 has the highest lysis score relative to control (+20%) — model detects breakdown features'
+    relation: supports
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:96
+    quote: '| Lysis | 0.495 | **0.595** | 0.626 |'
+    relation: undermines
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:148
+    quote: 6. **SigLIP2 zero-shot:** model is not trained specifically on blood plasma; scores are relative
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 40
+    p: null
+  falsifiable_by_en: Zero-shot scores that rank channel 21 above channel 19 on lysis (already in the table), or a blind rater who sees no more lysis in channel 19.
+  falsifiable_by_ru: Нулевые баллы, ставящие канал 21 выше канала 19 по лизису (уже есть в таблице), либо слепой эксперт не видит большего лизиса в канале 19.
+  alternatives_en:
+  - Both treated groups score higher than control on every stage, so the shift may be a general photo-brightness or tube-geometry effect.
+  alternatives_ru:
+  - Обе обработанные группы получают более высокие баллы, чем контроль, по каждой стадии, поэтому сдвиг может быть общим эффектом яркости или геометрии пробирок.
+  assumptions_en:
+  - SigLIP2 label scores are comparable across photos taken at different angles.
+  assumptions_ru:
+  - Баллы меток SigLIP2 сопоставимы между фото с разными ракурсами.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-siglip2-no-fibrin-ch21-highest
+  claim_en: The SigLIP2 "no fibrin" score is highest in channel 21 (0.791) against 0.643 in control and 0.732 in channel 19; the study reads this as cleaner plasma consistent with delayed clot formation.
+  claim_ru: Балл SigLIP2 «нет фибрина» самый высокий в канале 21 (0,791) против 0,643 в контроле и 0,732 в канале 19; исследование трактует это как более чистую плазму, согласующуюся с задержкой образования сгустков.
+  type: observation
+  polarity: positive
+  scope_en: SigLIP2-base zero-shot, 40 photos
+  scope_ru: SigLIP2-base без дообучения, 40 фото
+  record_status: stated
+  evidence_level: E0
+  design: case-series
+  evidence:
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:92
+    quote: '| No fibrin | 0.643 | 0.732 | **0.791** |'
+    relation: supports
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:100
+    quote: '- Channel 21 has the highest "no fibrin" score (0.791 vs 0.643 control) — model sees plasma as cleaner, consistent with delayed formation'
+    relation: supports
+  - source: report-2026-02-26-cv-ml-comparison
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/cv_ml_comparison.md:44
+    quote: '  - none: 0.7907'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 40
+    p: null
+  falsifiable_by_en: The same ordering appears with channel labels shuffled, or blind raters see equal clarity in channel 21 and control.
+  falsifiable_by_ru: Тот же порядок получается при перемешанных метках каналов, либо слепые эксперты видят одинаковую прозрачность в канале 21 и в контроле.
+  alternatives_en:
+  - Channel 19 also scores above control on "no fibrin" (0.732), and every other stage score is higher too; the model scores are shifted in both groups.
+  alternatives_ru:
+  - Канал 19 тоже выше контроля по «нет фибрина» (0,732), и все остальные баллы тоже выше; баллы модели сдвинуты в обеих группах.
+  assumptions_en:
+  - A higher "no fibrin" score means less fibrin in the tube.
+  assumptions_ru:
+  - Более высокий балл «нет фибрина» означает меньше фибрина в пробирке.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-glcm-contrast-ch19-plus-28
+  claim_en: GLCM texture contrast is 27.6% higher in channel 19 (5.26) than in control (4.12); the study reads this as texture heterogeneity typical of fragmented, dissolving clots.
+  claim_ru: Контраст текстуры GLCM в канале 19 выше на 27,6 % (5,26), чем в контроле (4,12); исследование трактует это как неоднородность текстуры, типичную для фрагментированных, растворяющихся сгустков.
+  type: observation
+  polarity: positive
+  scope_en: 13 control and 14 channel 19 photos, classical CV
+  scope_ru: 13 контрольных и 14 фото канала 19, классический CV
+  record_status: stated
+  evidence_level: E0
+  design: case-series
+  evidence:
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:109
+    quote: '| GLCM contrast | 4.12 | **5.26** | 4.16 | **+27.6%** | +1.0% |'
+    relation: supports
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:115
+    quote: '- **GLCM contrast** in Channel 19 is 28% higher than control — increased texture heterogeneity typical of fragmented, dissolving clots'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 27
+    p: null
+  falsifiable_by_en: Blinded re-measurement on photos standardised for angle and lighting shows no contrast difference; or the contrast difference does not correlate with a rater-scored lysis.
+  falsifiable_by_ru: Слепое повторное измерение на фото со стандартизованными ракурсом и освещением не показывает различия контраста; либо различие контраста не коррелирует с оценкой лизиса экспертом.
+  alternatives_en:
+  - GLCM contrast reacts to camera angle, glass reflections and lighting, which the report says varied.
+  alternatives_ru:
+  - Контраст GLCM реагирует на ракурс, блики и освещение, которые, по отчёту, менялись.
+  assumptions_en:
+  - GLCM contrast measures clot fragmentation in this setup.
+  assumptions_ru:
+  - Контраст GLCM отражает фрагментацию сгустков в данной постановке.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-edge-density-ch21-plus-113
+  claim_en: Canny edge density is 112.5% higher in channel 21 (0.0034) than in control (0.0016); the study reads this as sharp structural boundaries typical of actively forming fibrin strands.
+  claim_ru: Плотность краёв Canny в канале 21 выше на 112,5 % (0,0034), чем в контроле (0,0016); исследование трактует это как резкие структурные границы, типичные для активно формирующихся нитей фибрина.
+  type: observation
+  polarity: positive
+  scope_en: 13 control and 13 channel 21 photos, classical CV
+  scope_ru: 13 контрольных и 13 фото канала 21, классический CV
+  record_status: stated
+  evidence_level: E0
+  design: case-series
+  evidence:
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:112
+    quote: '| Edge density | 0.0016 | 0.0012 | **0.0034** | −25.0% | **+112.5%** |'
+    relation: supports
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:116
+    quote: '- **Edge density** in Channel 21 is 113% higher than control — more sharp structural boundaries typical of actively forming fibrin strands'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 26
+    p: null
+  falsifiable_by_en: The edge-density difference disappears when angle, focus and lighting are standardised, or does not track rater-scored early fibrin.
+  falsifiable_by_ru: Различие плотности краёв исчезает при стандартизации ракурса, фокуса и освещения либо не совпадает с оценкой раннего фибрина экспертом.
+  alternatives_en:
+  - Edge density of 0.0034 vs 0.0016 is a tiny absolute value and can follow focus, glass edges or label text in the frame.
+  alternatives_ru:
+  - Плотность краёв 0,0034 против 0,0016 — очень малая абсолютная величина, она может зависеть от фокуса, краёв стекла или текста этикеток в кадре.
+  assumptions_en:
+  - Edges in the frame come from fibrin and not from glass or labels.
+  assumptions_ru:
+  - Края в кадре создаёт фибрин, а не стекло или этикетки.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-claim-statistically-distinguishable
+  claim_en: The AI report states that the automated analysis found "statistically distinguishable patterns" between the three groups, while the same report reports no significance test and says significance needs at least 30 patients.
+  claim_ru: ИИ-отчёт утверждает, что автоматический анализ нашёл «статистически различимые паттерны» между тремя группами, при этом тот же отчёт не приводит ни одного теста значимости и говорит, что для значимости нужно не менее 30 пациентов.
+  type: review-statement
+  polarity: positive
+  scope_en: Seven patients, 40 photos, no p-values in the report
+  scope_ru: Семь пациентов, 40 фото, в отчёте нет p-значений
+  record_status: stated
+  evidence_level: E0
+  design: case-series
+  evidence:
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:126
+    quote: 'Automated AI analysis found **statistically distinguishable patterns** between the three sample groups:'
+    relation: supports
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:143
+    quote: 1. **Small sample size:** 40 single-channel photos across 7 patients. Statistical significance requires expansion to ≥30 patients
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 40
+    p: null
+  falsifiable_by_en: A permutation or mixed-effects test with patient as a random factor on the 40 photos gives no group difference.
+  falsifiable_by_ru: Перестановочный тест или смешанная модель с пациентом как случайным фактором на 40 фото не даёт различий между группами.
+  alternatives_en:
+  - The words "statistically distinguishable" describe different means, not a tested difference; the photos of one patient are not independent.
+  alternatives_ru:
+  - Слова «статистически различимые» описывают разные средние, а не проверенное различие; фото одного пациента не независимы.
+  assumptions_en:
+  - Photos are independent observations.
+  assumptions_ru:
+  - Фото — независимые наблюдения.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-relative-comparison-valid-within-patient
+  claim_en: The study asserts that because angles are consistent across control, channel 19 and channel 21 within one patient session, relative comparisons between channels are valid despite non-standardised imaging.
+  claim_ru: Исследование утверждает, что, поскольку ракурсы одинаковы для контроля, канала 19 и канала 21 внутри сессии одного пациента, относительные сравнения между каналами корректны, несмотря на нестандартизованную съёмку.
+  type: method
+  polarity: 'null'
+  scope_en: Early CV/ML report, 7 patients
+  scope_ru: Ранний CV/ML-отчёт, 7 пациентов
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:144
+    quote: '**within each patient** angles are consistent across all three channels (control, ch19, ch21 photographed in the same session), so **relative comparisons between channels are valid**'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:245
+    quote: '6. **Photography variation**: No standardized camera distance, angle, or lighting intensity. Some photos are macro close-ups, others show full tubes.'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Within one patient the photos of the three channels differ in angle, distance or lighting (macro versus full-tube), which the later report says occurs.
+  falsifiable_by_ru: Внутри одного пациента фото трёх каналов отличаются ракурсом, расстоянием или освещением (макро против целой пробирки), что поздний отчёт признаёт.
+  alternatives_en:
+  - Per-patient angle consistency is stated, not shown; the LLM report lists macro close-ups and full-tube photos as mixed.
+  alternatives_ru:
+  - Постоянство ракурса внутри пациента заявлено, но не показано; отчёт LLM указывает на смесь макро-снимков и снимков целых пробирок.
+  assumptions_en:
+  - Same-session photos share angle, distance and lighting.
+  assumptions_ru:
+  - Фото одной сессии имеют одинаковые ракурс, расстояние и освещение.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-antibiotics-patients-artifact
+  claim_en: Two patients were on antibiotics, which the study notes as a possible artefact of accelerated clotting; the later report links patient 03 to fast coagulation during collection (antibiotics).
+  claim_ru: Два пациента принимали антибиотики, что исследование отмечает как возможный артефакт ускоренного свёртывания; поздний отчёт связывает быстрое свёртывание при заборе у пациента 03 с антибиотиками.
+  type: observation
+  polarity: negative
+  scope_en: Two of seven donors, no donor-level data shown
+  scope_ru: Два из семи доноров, данных по донорам нет
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:146
+    quote: 4. **2 patients on antibiotics:** possible artifacts of accelerated clotting
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:210
+    quote: '| 03 | early→partial | partial→full | early→full | Fast coagulation during collection (antibiotics) |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 2
+    p: null
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-no-biochemical-data-in-early-report
+  claim_en: The early AI analysis is based solely on visual features of photographs and has no biochemical data.
+  claim_ru: Ранний ИИ-анализ основан только на визуальных признаках фотографий и не содержит биохимических данных.
+  type: observation
+  polarity: negative
+  scope_en: Report of 2026-02-25
+  scope_ru: Отчёт от 2026-02-25
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:145
+    quote: 3. **No biochemical data:** analysis is based solely on visual features
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-recommend-timelapse-shots-every-10-min
+  claim_en: In February 2026 the study listed time-lapse photography with a shot every 10 minutes as a recommended addition for the next experiment, which means no time-lapse series existed at that date.
+  claim_ru: В феврале 2026 исследование указало покадровую съёмку с кадром каждые 10 минут как рекомендуемое дополнение к следующему эксперименту, то есть на ту дату покадровой серии не существовало.
+  type: observation
+  polarity: 'null'
+  scope_en: Recommendation list of the 2026-02-25 report
+  scope_ru: Список рекомендаций отчёта от 2026-02-25
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:156
+    quote: 5. Add time-lapse photography (shots every 10 min) to track dynamics
+    relation: supports
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:153
+    quote: 2. Add biochemical blood analysis (at least basic panel + fibrinogen)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-protocol-pooled-plasma-control-1-5m
+  claim_en: In the experiment, plasma from 4 collection tubes was pooled and redistributed into samples, the control was placed 1.5 m from the emitters, and exposure lasted about 1 h 12 min at a constant 17 C.
+  claim_ru: В эксперименте плазма из 4 пробирок была объединена и разлита по образцам, контроль стоял в 1,5 м от излучателей, а экспозиция длилась около 1 ч 12 мин при постоянной температуре 17 °C.
+  type: method
+  polarity: 'null'
+  scope_en: Protocol as summarised in the LLM vision report
+  scope_ru: Протокол в изложении отчёта LLM vision
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:14
+    quote: The plasma from 4 collection tubes was combined and redistributed into samples
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:16
+    quote: '- **Control** (channel 0) — no irradiation, placed 1.5 m from emitters'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:20
+    quote: 'Irradiation duration: ~1 hour 12 minutes. Sample volume: 1–1.5 ml. Constant temperature: 17°C.'
+    relation: supports
+  - source: issue-6-timelapse
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_6_UPDATED.md:38
+    quote: 17°C constant / 17°C постоянно
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-llm-vision-clot-frequency-labeled-71-62-54
+  claim_en: Claude Opus 4.6 vision rated clots as visible in 71% of labelled channel 19 photos, 62% of control and 54% of channel 21 (n = 14, 13, 13).
+  claim_ru: Claude Opus 4.6 (vision) отметил видимые сгустки на 71 % маркированных фото канала 19, 62 % контроля и 54 % канала 21 (n = 14, 13, 13).
+  type: observation
+  polarity: positive
+  scope_en: 40 labelled single-channel photos, single LLM rater, not blinded
+  scope_ru: 40 маркированных одноканальных фото, один LLM-оценщик, не слепо
+  record_status: stated
+  evidence_level: E0
+  design: case-series
+  evidence:
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:143
+    quote: '| Labeled (40) | 71% | 62% | 54% |'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:89
+    quote: '| **Photos with clots** | **8 (62%)** | **10 (71%)** | **7 (54%)** |'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:244
+    quote: '3. **Not blinded**: The LLM was provided with experiment context (channel meanings, expected effects). This may introduce confirmation bias.'
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 40
+    p: null
+  falsifiable_by_en: A blind second rater, human or model without channel context, gives clot-visible shares with no ordering 19 > control > 21; the differences are 3 to 4 photos in a group of 13 to 14.
+  falsifiable_by_ru: Слепой второй оценщик (человек или модель без контекста каналов) даёт доли видимых сгустков без порядка 19 > контроль > 21; различия составляют 3–4 фото в группах по 13–14.
+  alternatives_en:
+  - The LLM saw the expected effect for each channel, so confirmation bias is possible.
+  - Differences of 1 to 3 photos are within chance for groups of 13 to 14.
+  alternatives_ru:
+  - LLM знала ожидаемый эффект каждого канала, возможно смещение подтверждения.
+  - Различия в 1–3 фото в группах по 13–14 укладываются в случайность.
+  assumptions_en:
+  - The LLM clot-visible label is a valid measure of coagulation.
+  - Photo angle does not change clot visibility.
+  assumptions_ru:
+  - Метка LLM «сгусток виден» — валидная мера свёртывания.
+  - Ракурс не влияет на видимость сгустка.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-llm-vision-clot-frequency-combined-78-65-41
+  claim_en: With the 15 EXIF-inferred photos added (55 single-channel photos), the LLM rated clots visible in 78% of channel 19, 65% of control and 41% of channel 21 photos, a clot rate 1.9 times higher in channel 19 than in channel 21.
+  claim_ru: После добавления 15 фото с каналом, выведенным по EXIF (55 одноканальных фото), LLM отметила видимые сгустки в 78 % фото канала 19, 65 % контроля и 41 % канала 21, то есть частота сгустков в канале 19 в 1,9 раза выше, чем в канале 21.
+  type: observation
+  polarity: positive
+  scope_en: 55 single-channel photos (20 control, 18 ch19, 17 ch21), 15 with inferred channel
+  scope_ru: 55 одноканальных фото (20 контроль, 18 к19, 17 к21), у 15 канал выведен
+  record_status: stated
+  evidence_level: E0
+  design: case-series
+  evidence:
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:144
+    quote: '| Combined (55) | **78%** | **65%** | **41%** |'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:146
+    quote: Ch19 shows 1.9× higher clot rate than Ch21 in the combined dataset.
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:243
+    quote: '2. **Small sample size**: 7 donors, 55 single-channel photos. Statistical significance testing not applicable at this scale.'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 55
+    p: null
+  falsifiable_by_en: A blind rater applied to the same 55 photos does not reproduce the ordering; or the ordering vanishes when the 15 EXIF-inferred photos are removed (labelled data alone gives 71% / 62% / 54%).
+  falsifiable_by_ru: Слепой оценщик на тех же 55 фото не воспроизводит порядок; либо порядок исчезает без 15 фото с выведенным по EXIF каналом (на одних маркированных — 71 % / 62 % / 54 %).
+  alternatives_en:
+  - Photos of one patient (07) dominate the inferred set and drive the gradient.
+  - Unit of analysis is a photo, not a tube or a donor; photos of one tube are not independent.
+  alternatives_ru:
+  - Фото одного пациента (07) преобладают в выведенном наборе и создают градиент.
+  - Единица анализа — фото, а не пробирка или донор; фото одной пробирки не независимы.
+  assumptions_en:
+  - EXIF-time inference assigns the channel correctly.
+  - Clot visibility on a photo is independent of angle.
+  assumptions_ru:
+  - Вывод канала по времени EXIF верен.
+  - Видимость сгустка на фото не зависит от ракурса.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-exif-channel-inference-patient07
+  claim_en: For 15 unlabelled patient 07 single-tube photos the channel was assigned from EXIF timestamps within 6 to 97 seconds of labelled reference photos, with 11 cases of high and 4 of medium confidence.
+  claim_ru: 'Для 15 неподписанных фото одиночных пробирок пациента 07 канал был назначен по меткам времени EXIF в пределах 6–97 секунд от маркированных опорных фото: 11 случаев с высокой и 4 со средней уверенностью.'
+  type: method
+  polarity: 'null'
+  scope_en: Patient 07 only, 15 photos
+  scope_ru: Только пациент 07, 15 фото
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:75
+    quote: '3. **EXIF temporal inference** (15 photos): For patient-07 unlabeled single-tube photos, channel assigned by temporal proximity to labeled reference photos (EXIF timestamps within 6–97 seconds). Confidence: 11 high, 4 medium.'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:246
+    quote: '5. **Temporal inference**: 15 photos assigned by EXIF proximity — indirect evidence. 4 of 15 have medium confidence.'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 15
+    p: null
+  falsifiable_by_en: Tube labels or the patient README table contradict the channel assigned by time proximity for some of the 15 photos.
+  falsifiable_by_ru: Метки на пробирках или таблица в README пациента противоречат каналу, назначенному по близости времени, у части из 15 фото.
+  alternatives_en:
+  - Photos taken seconds apart can show different tubes held in sequence.
+  alternatives_ru:
+  - Фото, снятые с интервалом в секунды, могут показывать разные пробирки подряд.
+  assumptions_en:
+  - The photographer shot one tube at a time and did not interleave tubes.
+  assumptions_ru:
+  - Фотограф снимал по одной пробирке и не перемежал пробирки.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-lysis-only-one-photo-img3284
+  claim_en: Only one photograph out of 101, IMG_3284 (patient 02, channel 19, sample 19.2.1), shows lysis, described as a cracked fibrin network with a mosaic pattern; the study treats this as lysis occurring exclusively in channel 19.
+  claim_ru: Лизис показывает лишь одна фотография из 101 — IMG_3284 (пациент 02, канал 19, образец 19.2.1), описанная как растрескавшаяся сеть фибрина с мозаичным рисунком; исследование считает это лизисом, возникающим только в канале 19.
+  type: observation
+  polarity: positive
+  scope_en: n = 1 photo, 1 sample, 1 donor (patient 02), rated by one LLM
+  scope_ru: n = 1 фото, 1 образец, 1 донор (пациент 02), оценка одной LLM
+  record_status: stated
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:150
+    quote: is the only photograph out of 101 showing lysis — a cracked fibrin network with a distinctive mosaic/crackle pattern indicating clot decomposition.
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:95
+    quote: '| Stage: lysis | 0 | **1** | 0 |'
+    relation: supports
+  - source: issue-6-timelapse
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_6_UPDATED.md:127
+    quote: '- Patient-02 Channel 19 shows lysis / Пациент-02 Канал 19 показывает лизис'
+    quote_lang: ru
+    relation: supports
+  - source: report-2026-02-26-cv-ml-comparison
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/cv_ml_comparison.md:42
+    quote: '- Distribution: {''none'': 12, ''lysis'': 1}'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 1
+    p: null
+  falsifiable_by_en: A blind hematologist classifies IMG_3284 as drying, cracking or syneresis and not lysis; or an equal cracked pattern appears in a control or channel 21 sample; or a repeat of patient 02 channel 19 under the same protocol shows no lysis.
+  falsifiable_by_ru: Слепой гематолог относит IMG_3284 к высыханию, растрескиванию или синерезису, а не к лизису; либо такой же растрескавшийся рисунок появляется в контроле или в канале 21; либо повтор канала 19 у пациента 02 по тому же протоколу не даёт лизиса.
+  alternatives_en:
+  - A cracked mosaic is a known sign of gel drying or retraction, which needs no lysis.
+  - One sample can differ by chance, by donor plasma or by handling time.
+  - SigLIP2 gave top label "lysis" to one channel 21 photo (cv_ml_comparison), so the label appears outside channel 19 in the other method.
+  alternatives_ru:
+  - Растрескавшаяся мозаика — известный признак высыхания или ретракции геля и не требует лизиса.
+  - Один образец может отличаться случайно, из-за плазмы донора или времени обращения.
+  - SigLIP2 присвоила метку «лизис» одному фото канала 21 (cv_ml_comparison), то есть метка встречается вне канала 19 в другом методе.
+  assumptions_en:
+  - The LLM label "lysis" describes real fibrinolysis, not drying.
+  - A single photo represents the sample state.
+  assumptions_ru:
+  - Метка LLM «лизис» описывает реальный фибринолиз, а не высыхание.
+  - Одно фото представляет состояние образца.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-lysis-requires-acceleration-premise
+  claim_en: The study calls lysis exclusively in channel 19 its strongest single finding, because lysis needs the cycle to run through formation into decomposition, "a timeline only achievable under accelerated conditions".
+  claim_ru: Исследование называет лизис только в канале 19 своей сильнейшей находкой, поскольку для лизиса цикл должен пройти от образования к распаду, «временная шкала, достижимая только в ускоренных условиях».
+  type: causal
+  polarity: positive
+  scope_en: Interpretation of one lysis photo
+  scope_ru: Трактовка одного фото с лизисом
+  record_status: stated
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:157
+    quote: 'This is consistent with the acceleration hypothesis: if biological time is accelerated, the coagulation cycle progresses faster, reaching the decomposition phase within the observation window.'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:262
+    quote: 4. **Lysis exclusively in ch19** is the strongest single finding, as it requires the coagulation cycle to progress through formation and into decomposition — a timeline only achievable under accelerated conditions.
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:243
+    quote: '2. **Small sample size**: 7 donors, 55 single-channel photos. Statistical significance testing not applicable at this scale.'
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 1
+    p: null
+  falsifiable_by_en: Lysis or cracked-fibrin photos in control tubes held for the same time, or no lysis in other channel 19 samples under repeat; or lysis in any control sample left longer.
+  falsifiable_by_ru: Фото с лизисом или растрескавшимся фибрином в контрольных пробирках за то же время; либо отсутствие лизиса в других образцах канала 19 при повторе; либо лизис в любом контроле при более долгой выдержке.
+  alternatives_en:
+  - A natural timeline difference between patient 02 samples (19.2.1 versus other tubes) can place one tube later in its cycle.
+  - Plasma re-clotting in a tube after pooling can end in retraction without fibrinolysis.
+  alternatives_ru:
+  - Естественная разница по времени между образцами пациента 02 (19.2.1 и другие пробирки) может поставить одну пробирку позже в цикле.
+  - Плазма, сгустившаяся в пробирке после объединения, может закончить ретракцией без фибринолиза.
+  assumptions_en:
+  - Plasma without cells shows fibrinolysis within the observation window in the control state at a slower rate.
+  - Biological time can be shifted by the emitter.
+  assumptions_ru:
+  - Бесклеточная плазма в контрольном состоянии показывает фибринолиз в наблюдаемом окне с меньшей скоростью.
+  - Излучатель способен сдвигать биологическое время.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-patient02-ch19-lifecycle-composite
+  claim_en: The study states that patient 02 channel 19 shows the complete coagulation lifecycle (none, early fibrin, full coagulation, lysis) across photos IMG_3265 to IMG_3288, although the photos come from different samples or timepoints and no other channel progresses beyond full coagulation.
+  claim_ru: Исследование утверждает, что канал 19 пациента 02 показывает полный жизненный цикл свёртывания (нет, ранний фибрин, полная коагуляция, лизис) на фото IMG_3265–IMG_3288, хотя фото относятся к разным образцам или моментам, а другие каналы не заходят дальше полной коагуляции.
+  type: observation
+  polarity: positive
+  scope_en: Patient 02, channel 19, 6 photos, one LLM rater
+  scope_ru: Пациент 02, канал 19, 6 фото, один LLM-оценщик
+  record_status: stated
+  evidence_level: E0
+  design: case-series
+  evidence:
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:159
+    quote: 'Patient-02 ch19 shows the complete coagulation lifecycle:'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:164
+    quote: '`full_coagulation` (different sample/timepoint)'
+    relation: undermines
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:166
+    quote: No other channel shows progression beyond `full_coagulation`.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 6
+    p: null
+  falsifiable_by_en: Photos of the lifecycle belong to different tubes (19.2.1 and 19.2.2) and cannot form one time series; a time-resolved record of one tube would not show the sequence.
+  falsifiable_by_ru: Фото цикла принадлежат разным пробиркам (19.2.1 и 19.2.2) и не образуют одного временного ряда; покадровая запись одной пробирки не покажет этой последовательности.
+  alternatives_en:
+  - Different tubes at different times give an ordering by chance, not a lifecycle of one sample.
+  alternatives_ru:
+  - Разные пробирки в разное время дают упорядочение случайно, а не жизненный цикл одного образца.
+  assumptions_en:
+  - Photos of different tubes of the same channel represent successive states of one process.
+  assumptions_ru:
+  - Фото разных пробирок одного канала представляют последовательные состояния одного процесса.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-ch21-stage-bimodal-few-partial
+  claim_en: Among 17 single-channel channel 21 photos, 6 show no coagulation (35%), 7 early fibrin (41%), 1 partial clot and 3 full coagulation; poured samples of patients 03 and 05 show dense, opaque, dome-shaped full clots.
+  claim_ru: Среди 17 одноканальных фото канала 21 у 6 коагуляции нет (35 %), у 7 ранний фибрин (41 %), у 1 частичный сгусток и у 3 полная коагуляция; вылитые образцы пациентов 03 и 05 показывают плотные, непрозрачные куполообразные сгустки.
+  type: observation
+  polarity: positive
+  scope_en: 17 channel 21 photos (labelled and inferred)
+  scope_ru: 17 фото канала 21 (маркированные и выведенные)
+  record_status: stated
+  evidence_level: E0
+  design: case-series
+  evidence:
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:117
+    quote: '**Ch21 (deceleration)**: Bimodal distribution — either no visible coagulation (35%) or early_fibrin (41%). Only 1 partial_clot out of 17.'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:175
+    quote: '- **Poured samples** (patients 03, 05): `full_coagulation` with dense, opaque, dome-shaped clots.'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:212
+    quote: '| 05 | **full_coag** | none | **full_coag** | Poured samples; ch21 dense dome |'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 17
+    p: null
+  alternatives_en:
+  - Channel 19 of patient 05 is also full_coag (poured), so dense clots after pouring are not specific to channel 21.
+  - '"Poured" samples differ in preparation from in-tube samples.'
+  alternatives_ru:
+  - Канал 19 пациента 05 тоже full_coag (вылитый), поэтому плотные сгустки после выливания не специфичны для канала 21.
+  - «Вылитые» образцы отличаются по подготовке от образцов в пробирках.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-ch21-threshold-delayed-onset-mechanism
+  claim_en: The study explains channel 21 results as delayed coagulation onset, after which the clot forms rapidly and completely once the fibrin concentration threshold is reached, skipping the gradual partial phase.
+  claim_ru: Исследование объясняет результаты канала 21 задержкой начала свёртывания, после которой сгусток образуется быстро и полностью по достижении порога концентрации фибрина, минуя постепенную стадию частичного сгустка.
+  type: mechanism
+  polarity: positive
+  scope_en: Interpretation of 17 channel 21 photos
+  scope_ru: Трактовка 17 фото канала 21
+  record_status: stated
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:178
+    quote: 'Interpretation: Under deceleration, coagulation onset is delayed. But once the fibrin concentration threshold is reached, the clot forms rapidly and completely — skipping the gradual partial phase seen in control samples.'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:212
+    quote: '| 05 | **full_coag** | none | **full_coag** | Poured samples; ch21 dense dome |'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A time-resolved record of channel 21 tubes shows a gradual partial-clot phase; or no delay in onset compared with control tubes of the same donor.
+  falsifiable_by_ru: Покадровая запись пробирок канала 21 показывает постепенную стадию частичного сгустка; либо нет задержки начала по сравнению с контрольными пробирками того же донора.
+  alternatives_en:
+  - 'Fewer intermediate stages may be a sampling artefact: one photo is one moment, and few photos per group (17) may miss the transition.'
+  alternatives_ru:
+  - 'Мало промежуточных стадий может быть артефактом выборки: фото — один момент, и малое число фото (17) может пропускать переход.'
+  assumptions_en:
+  - A fibrin concentration threshold exists and photo timing is equal across channels.
+  assumptions_ru:
+  - Существует порог концентрации фибрина, и время съёмки одинаково для каналов.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-patient02-petri-series-21h
+  claim_en: A patient 02 Petri dish series with all three channels shows visible coagulation progression over 21 hours (poured, +6 h, +16 h, +21 h) under identical ambient conditions, from small clot cores to dried reticulated fibrin.
+  claim_ru: Серия пациента 02 в чашке Петри со всеми тремя каналами показывает видимое продвижение свёртывания за 21 час (сразу, +6 ч, +16 ч, +21 ч) при одинаковых условиях среды, от малых ядер сгустков до высохших сетчатых структур фибрина.
+  type: observation
+  polarity: 'null'
+  scope_en: One donor, 4 photos, Petri dish, three channels together
+  scope_ru: Один донор, 4 фото, чашка Петри, три канала вместе
+  record_status: stated
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:187
+    quote: 'Patient-02 provides a unique Petri dish time series with all 3 channels side by side:'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:196
+    quote: This series demonstrates visible coagulation progression over 21 hours under identical ambient conditions.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 1
+    p: null
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-patient07-gradient-100-71-0
+  claim_en: For patient 07, the 15 EXIF-inferred photos give clots in 4 of 4 channel 19 photos (100%), 5 of 7 control photos (71%) and 0 of 4 channel 21 photos (0%); the study calls this its strongest per-patient evidence for the gradient channel 19 > control > channel 21.
+  claim_ru: Для пациента 07 по 15 фото с каналом, выведенным по EXIF, сгустки есть в 4 из 4 фото канала 19 (100 %), 5 из 7 фото контроля (71 %) и 0 из 4 фото канала 21 (0 %); исследование называет это сильнейшим доказательством на уровне пациента для градиента канал 19 > контроль > канал 21.
+  type: observation
+  polarity: positive
+  scope_en: One donor, 15 inferred photos; channels not read from labels
+  scope_ru: Один донор, 15 фото; каналы получены не по меткам
+  record_status: stated
+  evidence_level: E0
+  design: case-series
+  evidence:
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:215
+    quote: 'Patient-07 provides the strongest per-patient evidence with 15 inferred photos confirming the gradient: ch19 100% clots, control 71%, ch21 0%.'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:349
+    quote: '**Patient-07 inferred summary**: Ch19 — 4/4 (100%) clots, all partial_clot. Ch21 — 0/4 (0%) clots, all early_fibrin. Control — 5/7 (71%) clots.'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:246
+    quote: '5. **Temporal inference**: 15 photos assigned by EXIF proximity — indirect evidence. 4 of 15 have medium confidence.'
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 15
+    p: null
+  falsifiable_by_en: Unblinded channel assignment by time proximity fails when tube labels are checked; or a blind rater finds clots in channel 21 photos labelled early_fibrin (the table reports clots "no" but stage early_fibrin).
+  falsifiable_by_ru: 'Назначение канала по времени не подтверждается при проверке меток на пробирках; либо слепой оценщик находит сгустки на фото канала 21 с меткой early_fibrin (в таблице «сгустки: нет», но стадия early_fibrin).'
+  alternatives_en:
+  - Patient 07 shows only 4 or 7 photos per group and these are few tubes (two per channel), not 15 independent samples.
+  - 'Early fibrin is recorded for channel 21 while "clots: no", so the 0% depends on the label scheme.'
+  alternatives_ru:
+  - У пациента 07 по 4–7 фото на группу, это малое число пробирок (по две на канал), а не 15 независимых образцов.
+  - 'Для канала 21 записан early_fibrin при «сгустки: нет», поэтому 0 % зависит от схемы меток.'
+  assumptions_en:
+  - Photos of the same tube count as independent evidence.
+  assumptions_ru:
+  - Фото одной пробирки считаются независимыми доказательствами.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-multichannel-photos-differences-detectable
+  claim_en: The study states that 34 multi-channel comparison photos (75 tubes, 64 with visible clots, 85%) confirm that coagulation differences between channels are visually detectable, but gives no per-channel breakdown of those tubes.
+  claim_ru: Исследование утверждает, что 34 многоканальных фото (75 пробирок, у 64 видны сгустки, 85 %) подтверждают визуальную различимость различий свёртывания между каналами, но не приводит разбивки этих пробирок по каналам.
+  type: observation
+  polarity: positive
+  scope_en: 34 photos, 75 tubes, 2-6 tubes per photo
+  scope_ru: 34 фото, 75 пробирок, 2–6 пробирок на фото
+  record_status: stated
+  evidence_level: E0
+  design: case-series
+  evidence:
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:123
+    quote: '| Metric | Value |'
+    relation: qualifies
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:125
+    quote: '| Tubes with visible clots | **64 / 75 (85%)** |'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:131
+    quote: These photos show 2–6 tubes from different channels side by side under identical conditions, confirming that coagulation differences are visually detectable.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 75
+    p: null
+  falsifiable_by_en: The per-channel split of the 75 tubes shows equal clot shares in all channels.
+  falsifiable_by_ru: Разбивка 75 пробирок по каналам показывает одинаковые доли сгустков во всех каналах.
+  alternatives_en:
+  - 85% of all tubes have clots, a high rate in all channels, which does not by itself show a difference between channels.
+  alternatives_ru:
+  - У 85 % всех пробирок есть сгустки — высокая доля во всех каналах, что само по себе не показывает различия между каналами.
+  assumptions_en:
+  - '"Detectable" is judged by the same unblinded LLM rater.'
+  assumptions_ru:
+  - «Различимость» оценивает та же неслепая LLM.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-siglip2-classified-ch19-all-none
+  claim_en: SigLIP2 zero-shot classified 100% of channel 19 photos (14 of 14) as stage "none", and the study concludes it cannot distinguish coagulation stages in plasma photos.
+  claim_ru: SigLIP2 без дообучения отнесла 100 % фото канала 19 (14 из 14) к стадии «none», и исследование заключает, что она не различает стадии свёртывания на фото плазмы.
+  type: null-result
+  polarity: negative
+  scope_en: 14 channel 19 photos, SigLIP2-base
+  scope_ru: 14 фото канала 19, SigLIP2-base
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:227
+    quote: '| **SigLIP2** (zero-shot CLIP) | Classified 100% of ch19 as `none` | Cannot distinguish coagulation stages in plasma photos |'
+    relation: supports
+  - source: report-2026-02-26-cv-ml-comparison
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/cv_ml_comparison.md:32
+    quote: '- Distribution: {''none'': 14}'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 14
+    p: null
+  falsifiable_by_en: A calibrated or fine-tuned SigLIP2 gives stage labels on these photos that agree with blind human raters.
+  falsifiable_by_ru: Откалиброванная или дообученная SigLIP2 даёт на этих фото метки стадий, согласующиеся со слепыми экспертами.
+  alternatives_en:
+  - Argmax over 5 stage labels uses uncalibrated scores that all sit in 0.2 to 0.8; the failure may come from prompts, not from the model class.
+  alternatives_ru:
+  - Argmax по 5 меткам стадий использует некалиброванные баллы в диапазоне 0,2–0,8; сбой может быть из-за подсказок, а не из-за класса модели.
+  assumptions_en:
+  - The zero-shot labels and prompts in the run were valid for plasma photos.
+  assumptions_ru:
+  - Метки и подсказки нулевого обучения в прогоне были пригодны для фото плазмы.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-siglip2-hypothesis-check-all-none
+  claim_en: The automatic hypothesis check of the CV/ML run found the top SigLIP2 stage "none" in control, channel 19 and channel 21, so the expected "lysis or late" stage for channel 19 and "early" stage for channel 21 were not found.
+  claim_ru: Автоматическая проверка гипотезы в CV/ML-прогоне дала верхнюю стадию SigLIP2 «none» в контроле, канале 19 и канале 21, поэтому ожидаемая стадия «лизис или поздняя» для канала 19 и «ранняя» для канала 21 не найдена.
+  type: null-result
+  polarity: negative
+  scope_en: 40 photos, SigLIP2-base top-label per group
+  scope_ru: 40 фото, верхняя метка SigLIP2-base по группам
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: report-2026-02-26-cv-ml-comparison
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/cv_ml_comparison.md:65
+    quote: '- Control stage: **none**'
+    relation: supports
+  - source: report-2026-02-26-cv-ml-comparison
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/cv_ml_comparison.md:66
+    quote: '- Ch19 stage: **none**(expect: lysis or late)'
+    relation: supports
+  - source: report-2026-02-26-cv-ml-comparison
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/cv_ml_comparison.md:67
+    quote: '- Ch21 stage: **none**(expect: early_fibrin or early)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 40
+    p: null
+  falsifiable_by_en: A re-run with the same photos and a calibrated classifier shows channel 19 with a later top stage than control.
+  falsifiable_by_ru: Повторный прогон на тех же фото с откалиброванным классификатором показывает у канала 19 более позднюю верхнюю стадию, чем у контроля.
+  alternatives_en:
+  - The zero-shot classifier cannot read stages (see the separate finding), so the null says nothing about the field.
+  alternatives_ru:
+  - Классификатор без дообучения не читает стадии (см. отдельное наблюдение), поэтому нулевой результат ничего не говорит о поле.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-siglip2-ch21-one-photo-lysis
+  claim_en: In the SigLIP2 run one channel 21 photo got "lysis" as top stage (12 none, 1 lysis), and one control photo got "partial_clot", so the zero-shot model also marked lysis outside channel 19.
+  claim_ru: В прогоне SigLIP2 одно фото канала 21 получило верхнюю стадию «lysis» (12 none, 1 lysis), а одно контрольное фото — «partial_clot», то есть модель без дообучения отметила лизис и вне канала 19.
+  type: observation
+  polarity: 'null'
+  scope_en: Control 13 photos, channel 21 13 photos
+  scope_ru: Контроль 13 фото, канал 21 13 фото
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: report-2026-02-26-cv-ml-comparison
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/cv_ml_comparison.md:22
+    quote: '- Distribution: {''none'': 12, ''partial_clot'': 1}'
+    relation: supports
+  - source: report-2026-02-26-cv-ml-comparison
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/cv_ml_comparison.md:42
+    quote: '- Distribution: {''none'': 12, ''lysis'': 1}'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:113
+    quote: '**Ch19 (acceleration)**: Skewed toward advanced stages. 22% of photos show full_coagulation or lysis (4 out of 18). Includes the only observed lysis case.'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 26
+    p: null
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-ch19-advanced-stage-share-22
+  claim_en: In the combined 55-photo set 22% of channel 19 photos (4 of 18) show full coagulation or lysis, which the study reads as a skew toward advanced stages; control has 3 of 20 and channel 21 has 3 of 17 photos at full coagulation.
+  claim_ru: В объединённом наборе из 55 фото 22 % фото канала 19 (4 из 18) показывают полную коагуляцию или лизис, что исследование трактует как смещение к поздним стадиям; в контроле полная коагуляция у 3 из 20, в канале 21 — у 3 из 17.
+  type: observation
+  polarity: positive
+  scope_en: 55 single-channel photos, single LLM rater
+  scope_ru: 55 одноканальных фото, один LLM-оценщик
+  record_status: stated
+  evidence_level: E0
+  design: case-series
+  evidence:
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:113
+    quote: '**Ch19 (acceleration)**: Skewed toward advanced stages. 22% of photos show full_coagulation or lysis (4 out of 18).'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:106
+    quote: '| Stage: full_coagulation | 3 | 3 | 3 |'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 55
+    p: null
+  alternatives_en:
+  - Full coagulation is 3 photos in each group (15%, 17%, 17%); the 22% share comes from one added lysis photo.
+  alternatives_ru:
+  - Полная коагуляция — по 3 фото в каждой группе (15 %, 17 %, 17 %); доля 22 % возникает из-за одного добавленного фото с лизисом.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-llm-vision-validated-primary-tool
+  claim_en: The study declares Claude Opus 4.6 vision the only validated method for coagulation stage classification in this dataset, outperforming zero-shot CLIP and classical CV, although no human reference or inter-rater metric is reported.
+  claim_ru: Исследование объявляет Claude Opus 4.6 (vision) единственным валидированным методом классификации стадий свёртывания на этом наборе, превосходящим CLIP без дообучения и классический CV, хотя эталон от человека или метрика согласия оценщиков не приведены.
+  type: review-statement
+  polarity: positive
+  scope_en: One LLM, 101 photos, no ground truth
+  scope_ru: Одна LLM, 101 фото, нет эталона
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:234
+    quote: LLM Vision is currently the only validated approach for coagulation stage classification in this dataset.
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:264
+    quote: 5. **LLM Vision** is validated as the primary classification tool for this dataset, outperforming both zero-shot CLIP models and classical CV methods.
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:236
+    quote: '**Planned validators**: ChatGPT-4o Vision, Gemini Pro Vision, human hematology expert review.'
+    relation: undermines
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:242
+    quote: '1. **LLM subjectivity**: Assessments are qualitative, not numeric. No inter-rater reliability metric available for a single LLM.'
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Blind hematology experts and other vision models rate the same photos and disagree with the Opus labels beyond chance-level agreement; or Opus labels change when channel context is removed from the prompt.
+  falsifiable_by_ru: Слепые гематологи и другие модели vision оценивают те же фото и не согласуются с метками Opus лучше случайного; либо метки Opus меняются при удалении контекста каналов из подсказки.
+  alternatives_en:
+  - The LLM was told what each channel should show, so agreement with the hypothesis is expected.
+  - '"Outperforming" other methods is judged by agreement with the hypothesis, not by a reference standard.'
+  alternatives_ru:
+  - LLM сообщили, что должен показывать каждый канал, поэтому согласие с гипотезой ожидаемо.
+  - «Превосходство» над другими методами судится по согласию с гипотезой, а не по эталону.
+  assumptions_en:
+  - Agreement with the expected ordering is a measure of correct classification.
+  assumptions_ru:
+  - Согласие с ожидаемым порядком — мера правильной классификации.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-llm-not-blinded-context-given
+  claim_en: The LLM rater received the experiment context (channel meanings and expected effects), which the study itself says may introduce confirmation bias.
+  claim_ru: LLM-оценщик получил контекст эксперимента (смысл каналов и ожидаемые эффекты), что, по словам самого исследования, может вносить смещение подтверждения.
+  type: method
+  polarity: negative
+  scope_en: All LLM vision results of the 2026-02-26 report
+  scope_ru: Все результаты LLM vision отчёта от 2026-02-26
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:244
+    quote: '3. **Not blinded**: The LLM was provided with experiment context (channel meanings, expected effects). This may introduce confirmation bias.'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:79
+    quote: Each batch received identical instructions with experiment context.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-llm-single-model-no-interrater
+  claim_en: Only one model (Claude Opus 4.6) rated the photos, and no inter-rater reliability metric exists; multi-model consensus is pending.
+  claim_ru: Фото оценивала только одна модель (Claude Opus 4.6), метрики согласия оценщиков нет; консенсус нескольких моделей ожидается.
+  type: method
+  polarity: negative
+  scope_en: All LLM vision results
+  scope_ru: Все результаты LLM vision
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:248
+    quote: '7. **Single-model analysis**: Only Claude Opus 4.6 used. Multi-model consensus pending.'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:242
+    quote: No inter-rater reliability metric available for a single LLM.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-llm-small-sample-no-significance-test
+  claim_en: The LLM vision report states that with 7 donors and 55 single-channel photos, statistical significance testing is not applicable.
+  claim_ru: Отчёт LLM vision сообщает, что при 7 донорах и 55 одноканальных фото проверка статистической значимости неприменима.
+  type: method
+  polarity: negative
+  scope_en: 7 donors, 55 photos
+  scope_ru: 7 доноров, 55 фото
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:243
+    quote: '2. **Small sample size**: 7 donors, 55 single-channel photos. Statistical significance testing not applicable at this scale.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 55
+    p: null
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-cv-segment-analysis-rejected-95-false-positive
+  claim_en: 'The classical CV segment analysis (SAM-2 plus HSV) is rejected by the later report: 95% or more false positives, glass tube walls detected as plasma, and an IoU of 48%; its clot counts (control 8.9, channel 19 5.6, channel 21 8.7) are called counter-intuitive and driven by glass artefacts.'
+  claim_ru: 'Классический CV-анализ сегментов (SAM-2 и HSV) отвергнут поздним отчётом: 95 % и более ложных срабатываний, стенки стеклянных пробирок распознаны как плазма, IoU 48 %; его числа сгустков (контроль 8,9, канал 19 5,6, канал 21 8,7) названы контринтуитивными и вызванными артефактами стекла.'
+  type: null-result
+  polarity: negative
+  scope_en: The 40-photo CV pipeline; no per-photo validation data are shown in this file
+  scope_ru: Конвейер CV на 40 фото; в этом файле нет данных валидации по фото
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:228
+    quote: '| **CV segment analysis** (SAM-2 + HSV) | 95%+ false positive rate | Glass tube walls detected as plasma; IoU = 48% |'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:229
+    quote: '| **CV clot detection** | Control: 8.9 clots, Ch19: 5.6, Ch21: 8.7 | Counter-intuitive results; detects glass artifacts |'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:234
+    quote: Traditional CV methods fail due to glass transparency and plasma optical similarity.
+    relation: supports
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:47
+    quote: '### 3.1. Segment analysis (SAM-2 + OpenCV)'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 40
+    p: null
+  falsifiable_by_en: A manual annotation of 40 photos shows the SAM-2 masks cover plasma and the detector counts real clots with low false positive rate.
+  falsifiable_by_ru: Ручная разметка 40 фото показывает, что маски SAM-2 покрывают плазму, а детектор считает реальные сгустки с малой долей ложных срабатываний.
+  alternatives_en:
+  - The 02-25 report names the method "SAM-2 + OpenCV adaptive thresholding", the 02-26 report "SAM-2 + HSV"; the two labels may describe the same pipeline or two variants.
+  alternatives_ru:
+  - Отчёт от 02-25 называет метод «SAM-2 + OpenCV, адаптивный порог», отчёт от 02-26 — «SAM-2 + HSV»; метки могут описывать один конвейер или два варианта.
+  assumptions_en:
+  - The 95% false positive rate and IoU = 48% were measured on photos; the figures are stated and no evaluation table is in this file.
+  assumptions_ru:
+  - Уровень ложных срабатываний 95 % и IoU = 48 % получены на фото; цифры заявлены, таблицы оценки в этом файле нет.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-issue5-pt-aptt-platelets-marked-complete
+  claim_en: Issue 5 marks the PT, APTT and platelet count analyses as "Complete", while its data locations for raw and processed biochemical data, scripts and results are all marked "(planned)"; no biochemical data exist in the repository text read here.
+  claim_ru: Задача 5 отмечает анализы ПВ, АЧТВ и подсчёта тромбоцитов как «Завершено», но места данных (сырые и обработанные биохимические данные, скрипты, результаты) помечены «(planned)»; в прочитанном тексте репозитория биохимических данных нет.
+  type: observation
+  polarity: 'null'
+  scope_en: Issue 5 of 2026-03-26; no values in the file
+  scope_ru: Задача 5 от 2026-03-26; значений в файле нет
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: issue-5-biochem
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md:27
+    quote: Complete / Завершено | Time for plasma to clot / Время свёртывания плазмы
+    quote_lang: ru
+    relation: supports
+  - source: issue-5-biochem
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md:28
+    quote: Complete / Завершено | Activated Partial Thromboplastin Time / Активированное частичное тромбопластиновое время
+    quote_lang: ru
+    relation: supports
+  - source: issue-5-biochem
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md:29
+    quote: Complete / Завершено | Number of platelets per volume / Количество тромбоцитов на объём
+    quote_lang: ru
+    relation: supports
+  - source: issue-5-biochem
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md:151
+    quote: '**Raw Biochemical Data / Сырые Биохимические Данные** | `data/biochemical/`'
+    quote_lang: ru
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Raw PT, APTT and platelet values per donor and sample are published in the repository.
+  falsifiable_by_ru: Сырые значения ПВ, АЧТВ и тромбоцитов по донорам и образцам опубликованы в репозитории.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-issue5-fibrinogen-dimer-in-progress
+  claim_en: Issue 5 lists fibrinogen (ELISA) and D-dimer (immunoturbidimetry) as still "In Progress".
+  claim_ru: Задача 5 указывает фибриноген (ИФА) и D-димер (иммунотурбидиметрия) как ещё «В Производстве».
+  type: observation
+  polarity: 'null'
+  scope_en: Issue 5, 2026-03-26
+  scope_ru: Задача 5 от 2026-03-26
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: issue-5-biochem
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md:25
+    quote: In Progress / В Производстве | Blood clotting protein / Белок свёртывания крови
+    quote_lang: ru
+    relation: supports
+  - source: issue-5-biochem
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md:26
+    quote: In Progress / В Производстве | Fibrin degradation product / Продукт деградации фибрина
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-issue5-fibrinogen-clot-area-r-072
+  claim_en: Issue 5 reports a preliminary correlation between fibrinogen level and clot area (higher fibrinogen, larger clots) with r = 0.72, without sample size, p-value, data files or the sample unit; fibrinogen is listed as still in progress.
+  claim_ru: Задача 5 сообщает предварительную корреляцию уровня фибриногена с площадью сгустка (выше фибриноген — больше сгустки) с r = 0,72 без объёма выборки, p-значения, файлов данных и единицы наблюдения; фибриноген при этом указан как ещё в работе.
+  type: correlation
+  polarity: positive
+  scope_en: Samples and n not stated; preliminary
+  scope_ru: Образцы и n не указаны; предварительно
+  record_status: stated
+  evidence_level: E0
+  design: observational
+  evidence:
+  - source: issue-5-biochem
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md:179
+    quote: '- Correlation coefficient: r = 0.72 / Коэффициент корреляции: r = 0.72'
+    quote_lang: ru
+    relation: supports
+  - source: issue-5-biochem
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md:178
+    quote: '- Higher fibrinogen → larger clots / Выше фибриноген → больше сгустки'
+    quote_lang: ru
+    relation: supports
+  - source: issue-5-biochem
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md:25
+    quote: In Progress / В Производстве | Blood clotting protein / Белок свёртывания крови
+    quote_lang: ru
+    relation: undermines
+  - source: issue-5-biochem
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md:151
+    quote: '**Raw Biochemical Data / Сырые Биохимические Данные** | `data/biochemical/`'
+    quote_lang: ru
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Recomputing r from the per-sample fibrinogen values and clot areas gives r near zero, or its confidence interval includes zero; or r vanishes within a donor.
+  falsifiable_by_ru: Пересчёт r по значениям фибриногена и площадям сгустков для каждого образца даёт r около нуля или доверительный интервал включает ноль; либо r исчезает внутри донора.
+  alternatives_en:
+  - Between-donor differences in both variables can create r without a within-sample link.
+  - Clot area comes from the detector the later report rejects for glass artefacts.
+  alternatives_ru:
+  - Различия между донорами по обеим переменным могут создавать r без связи внутри образца.
+  - Площадь сгустка получена детектором, который поздний отчёт отвергает из-за артефактов стекла.
+  assumptions_en:
+  - Fibrinogen was measured on the same tubes that were photographed.
+  - Clot area is a valid measure of clot size.
+  assumptions_ru:
+  - Фибриноген измерен в тех же пробирках, что и снимались.
+  - Площадь сгустка — валидная мера размера сгустка.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-issue5-ddimer-only-ch19-elevated
+  claim_en: Issue 5 states that only channel 19 shows elevated D-dimer and that this confirms the visual lysis detection, with no values, units, reference range or number of samples given.
+  claim_ru: Задача 5 утверждает, что повышенный D-димер показывает только канал 19 и что это подтверждает визуальное обнаружение лизиса, при этом не приведены значения, единицы, референсный диапазон и число образцов.
+  type: correlation
+  polarity: positive
+  scope_en: Samples and n not stated; D-dimer marked "In Progress"
+  scope_ru: Образцы и n не указаны; D-димер отмечен как «В Производстве»
+  record_status: stated
+  evidence_level: E0
+  design: observational
+  evidence:
+  - source: issue-5-biochem
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md:182
+    quote: '- Only Channel 19 shows elevated D-dimer / Только Канал 19 показывает повышенный Д-димер'
+    quote_lang: ru
+    relation: supports
+  - source: issue-5-biochem
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md:183
+    quote: '- Confirms visual lysis detection / Подтверждает визуальное обнаружение лизиса'
+    quote_lang: ru
+    relation: supports
+  - source: issue-5-biochem
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md:26
+    quote: In Progress / В Производстве | Fibrin degradation product / Продукт деградации фибрина
+    quote_lang: ru
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The D-dimer values per tube show no higher level in channel 19 than in control and channel 21, or the elevation appears in all donors and not only in patient 02, where the one lysis photo comes from.
+  falsifiable_by_ru: Значения D-димера по пробиркам не показывают более высокого уровня в канале 19, чем в контроле и канале 21, либо повышение есть у всех доноров, а не только у пациента 02, откуда единственное фото лизиса.
+  alternatives_en:
+  - D-dimer rises with any fibrin formation and degradation, including ordinary clot retraction.
+  - If lysis appears in one sample only, an across-channel D-dimer difference would need another explanation, for example donor effects.
+  alternatives_ru:
+  - D-димер растёт при любом образовании и распаде фибрина, включая обычную ретракцию сгустка.
+  - Если лизис виден лишь в одном образце, разницу D-димера между каналами нужно объяснять иначе, например эффектом донора.
+  assumptions_en:
+  - D-dimer was measured in the same plasma tubes that were photographed.
+  - A higher D-dimer in one channel shows fibrinolysis in that channel.
+  assumptions_ru:
+  - D-димер измерен в тех же пробирках плазмы, что и снимались.
+  - Более высокий D-димер в одном канале показывает фибринолиз в этом канале.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-issue5-prediction-lysis-ddimer-positive
+  claim_en: Issue 5 predicts a positive correlation between imaging-detected lysis and D-dimer.
+  claim_ru: Задача 5 предсказывает положительную корреляцию между лизисом, найденным по изображениям, и D-димером.
+  type: prediction
+  polarity: 'null'
+  scope_en: Planned analysis, no data
+  scope_ru: Плановый анализ, данных нет
+  record_status: open
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: issue-5-biochem
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md:125
+    quote: '| **Lysis Detection / Обнаружение Лизиса** | D-Dimer / Д-димер | Positive / Положительная |'
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-issue5-prediction-clot-density-platelets
+  claim_en: Issue 5 predicts a positive correlation between clot density and platelet count in the plasma samples.
+  claim_ru: Задача 5 предсказывает положительную корреляцию между плотностью сгустка и числом тромбоцитов в образцах плазмы.
+  type: prediction
+  polarity: 'null'
+  scope_en: Planned analysis, no data
+  scope_ru: Плановый анализ, данных нет
+  record_status: open
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: issue-5-biochem
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md:124
+    quote: '| **Clot Density / Плотность Сгустка** | Platelet Count / Подсчёт Тромбоцитов | Positive / Положительная |'
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-issue5-prediction-time-pt-positive
+  claim_en: Issue 5 predicts a positive correlation between coagulation time in the images and prothrombin time.
+  claim_ru: Задача 5 предсказывает положительную корреляцию между временем свёртывания по изображениям и протромбиновым временем.
+  type: prediction
+  polarity: 'null'
+  scope_en: Planned analysis, no data
+  scope_ru: Плановый анализ, данных нет
+  record_status: open
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: issue-5-biochem
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md:126
+    quote: '| **Coagulation Time / Время Свёртывания** | PT / ПВ | Positive / Положительная |'
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-issue5-prediction-edge-density-aptt-negative
+  claim_en: Issue 5 predicts a negative correlation between image edge density and APTT.
+  claim_ru: Задача 5 предсказывает отрицательную корреляцию между плотностью краёв на изображении и АЧТВ.
+  type: prediction
+  polarity: 'null'
+  scope_en: Planned analysis, no data
+  scope_ru: Плановый анализ, данных нет
+  record_status: open
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: issue-5-biochem
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_5_UPDATED.md:127
+    quote: '| **Edge Density / Плотность Краёв** | APTT / АЧТВ | Negative / Отрицательная |'
+    quote_lang: ru
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-issue6-timelapse-spec-19-triplets
+  claim_en: Issue 6 states that a time-lapse system with one frame per 5 minutes for 24 to 48 hours per sample recorded 19 triplets from 5 patients (about 500 to 1000 frames per sample); the raw time-lapse frames location is marked "(planned)" and the 2026-02 report recommended starting time-lapse with 10-minute shots.
+  claim_ru: Задача 6 утверждает, что система покадровой съёмки с кадром раз в 5 минут в течение 24–48 часов на образец записала 19 триплетов от 5 пациентов (около 500–1000 кадров на образец); место сырых покадровых кадров помечено «(planned)», а отчёт от 02-2026 рекомендовал только начать покадровую съёмку с кадром раз в 10 минут.
+  type: observation
+  polarity: 'null'
+  scope_en: 19 triplets, 5 patients; no frames in the repository text read here
+  scope_ru: 19 триплетов, 5 пациентов; кадров в прочитанном тексте репозитория нет
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: issue-6-timelapse
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_6_UPDATED.md:33
+    quote: 1 frame per 5 minutes / 1 кадр в 5 минут
+    quote_lang: ru
+    relation: supports
+  - source: issue-6-timelapse
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_6_UPDATED.md:34
+    quote: 24-48 hours per sample / 24-48 часа на образец
+    quote_lang: ru
+    relation: supports
+  - source: issue-6-timelapse
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_6_UPDATED.md:35
+    quote: 19 triplets (5 patients) / 19 триплетов (5 пациентов)
+    quote_lang: ru
+    relation: supports
+  - source: issue-6-timelapse
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_6_UPDATED.md:171
+    quote: Raw Images / Сырые Изображения** | `results/imaging/time-lapse/`
+    quote_lang: ru
+    relation: qualifies
+  - source: report-2026-02-25-ai-analysis
+    locator: original_research/reports/2026-02-25_ai-analysis/report_en.md:156
+    quote: 5. Add time-lapse photography (shots every 10 min) to track dynamics
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 19
+    p: null
+  falsifiable_by_en: The time-lapse frames of the 19 triplets are published (about 500 to 1000 frames per sample) and match the stated rate and duration.
+  falsifiable_by_ru: Кадры покадровой съёмки 19 триплетов опубликованы (около 500–1000 кадров на образец) и соответствуют заявленной частоте и длительности.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-issue6-ch19-acceleration-confirmed
+  claim_en: Issue 6 states that time-lapse analysis confirmed channel 19 acceleration (faster clot formation, earlier lysis onset), while the same issue says the time-lapse analysis is still ongoing and no time-resolved result is shown.
+  claim_ru: Задача 6 утверждает, что анализ покадровой съёмки подтвердил ускорение в канале 19 (более быстрое образование сгустка, более раннее начало лизиса), но в той же задаче сказано, что анализ ещё продолжается и временных результатов не приведено.
+  type: causal
+  polarity: positive
+  scope_en: Issue 6 of 2026-03-26; no frames, curves or numbers
+  scope_ru: Задача 6 от 2026-03-26; нет кадров, кривых и чисел
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: issue-6-timelapse
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_6_UPDATED.md:129
+    quote: Channel 19 acceleration confirmed / Ускорение Канала 19 подтверждено
+    quote_lang: ru
+    relation: supports
+  - source: issue-6-timelapse
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_6_UPDATED.md:131
+    quote: Earlier lysis onset / Более раннее начало лизиса
+    quote_lang: ru
+    relation: supports
+  - source: issue-6-timelapse
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_6_UPDATED.md:137
+    quote: Time-lapse analysis ongoing / Анализ покадровой съёмки продолжается
+    quote_lang: ru
+    relation: undermines
+  - source: issue-6-timelapse
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_6_UPDATED.md:138
+    quote: Full temporal dynamics being processed / Полная временная динамика обрабатывается
+    quote_lang: ru
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Time-to-clot and time-to-lysis curves from the time-lapse frames of the 19 triplets show no earlier clotting or lysis in channel 19 than in control.
+  falsifiable_by_ru: Кривые времени до свёртывания и до лизиса по покадровым кадрам 19 триплетов не показывают более раннего свёртывания или лизиса в канале 19, чем в контроле.
+  alternatives_en:
+  - The only published lysis is a single still (IMG_3284), not a time-lapse frame.
+  - The word "confirmed" may refer to the earlier still-photo ordering, not to a time-lapse measurement.
+  alternatives_ru:
+  - Единственный опубликованный лизис — одно статичное фото (IMG_3284), а не кадр покадровой съёмки.
+  - Слово «подтверждено» может относиться к прежнему порядку на статичных фото, а не к покадровому измерению.
+  assumptions_en:
+  - Time-lapse frames exist and were analysed for the claim.
+  - Time to clot is the same as photo appearance of stage.
+  assumptions_ru:
+  - Покадровые кадры существуют и анализировались для этого утверждения.
+  - Время до свёртывания равно виду стадии на фото.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-issue6-ch21-deceleration-confirmed
+  claim_en: Issue 6 states that time-lapse analysis confirmed channel 21 deceleration (slower clot formation, denser clot structure), with no time-resolved result shown while the analysis is marked ongoing.
+  claim_ru: Задача 6 утверждает, что анализ покадровой съёмки подтвердил замедление в канале 21 (более медленное образование сгустка, более плотная структура сгустка), но временных результатов не приведено, а анализ отмечен как продолжающийся.
+  type: causal
+  polarity: positive
+  scope_en: Issue 6 of 2026-03-26; no frames, curves or numbers
+  scope_ru: Задача 6 от 2026-03-26; нет кадров, кривых и чисел
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: issue-6-timelapse
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_6_UPDATED.md:133
+    quote: Channel 21 deceleration confirmed / Замедление Канала 21 подтверждено
+    quote_lang: ru
+    relation: supports
+  - source: issue-6-timelapse
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_6_UPDATED.md:135
+    quote: Denser clot structure / Более плотная структура сгустка
+    quote_lang: ru
+    relation: supports
+  - source: issue-6-timelapse
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_6_UPDATED.md:137
+    quote: Time-lapse analysis ongoing / Анализ покадровой съёмки продолжается
+    quote_lang: ru
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Time-resolved clot onset and density from the time-lapse frames show no delay in channel 21 relative to control.
+  falsifiable_by_ru: Временные данные начала и плотности сгустка по покадровым кадрам не показывают задержки в канале 21 относительно контроля.
+  alternatives_en:
+  - Dense poured clots also occur in channel 19 (patient 05), so density does not separate channel 21.
+  alternatives_ru:
+  - Плотные вылитые сгустки встречаются и в канале 19 (пациент 05), поэтому плотность не отделяет канал 21.
+  assumptions_en:
+  - Time-lapse data exist and were analysed.
+  assumptions_ru:
+  - Покадровые данные существуют и проанализированы.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103
+- id: f-early-reports-and-planned-work-issue6-photo-counts-101
+  claim_en: Issue 6 gives the photo gallery counts as 101 photographs for 7 patients, split into 40 labelled single-channel, 15 EXIF-inferred, 34 multi-channel and 12 unclassified photos.
+  claim_ru: 'Задача 6 приводит число фото галереи — 101 фотография для 7 пациентов: 40 маркированных одноканальных, 15 выведенных по EXIF, 34 многоканальных и 12 неклассифицированных.'
+  type: observation
+  polarity: 'null'
+  scope_en: 7 patients, 101 photos
+  scope_ru: 7 пациентов, 101 фото
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: issue-6-timelapse
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_6_UPDATED.md:73
+    quote: '**TOTAL / ВСЕГО:** 101 photographs / 101 фотография'
+    quote_lang: ru
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:35
+    quote: '- **15** single-channel inferred from EXIF temporal proximity (patient-07)'
+    relation: supports
+  - source: report-2026-02-26-llm-vision
+    locator: original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:37
+    quote: '- **12** truly unclassified (no protocol label available)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 101
+    p: null
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0103

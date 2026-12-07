@@ -1,0 +1,2881 @@
+- id: f-donor-sessions-hub-dataset-totals
+  claim_en: The data hub reports 7 patients, 101 photographs and 33 samples, collected between 24 January and 7 February 2026.
+  claim_ru: Хаб данных сообщает о 7 пациентах, 101 фотографии и 33 образцах, собранных с 24 января по 7 февраля 2026 года.
+  type: observation
+  polarity: positive
+  scope_en: Seven donors, one session each, 24 Jan - 7 Feb 2026, one laboratory, ASRP's own data
+  scope_ru: Семь доноров, по одной сессии, 24 янв - 7 фев 2026, одна лаборатория, собственные данные ASRP
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: exp-photo-dataset
+    locator: original_research/data/README.md:22
+    quote: 101 images
+    relation: supports
+  - source: exp-photo-dataset
+    locator: original_research/data/README.md:23
+    quote: 33 samples
+    relation: supports
+  - source: exp-photo-dataset
+    locator: original_research/data/README.md:24
+    quote: Jan 24 — Feb 7, 2026
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 7
+    p: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-hub-totals-match-donor-logs
+  claim_en: The per-donor photo counts in the hub table (13, 25, 16, 4, 10, 3, 30) add up to the stated 101, and the per-donor sample tables (4, 6, 4, 4, 3, 6, 6 samples) add up to the stated 33.
+  claim_ru: Число фотографий по донорам в таблице хаба (13, 25, 16, 4, 10, 3, 30) в сумме даёт заявленные 101, а число образцов в таблицах доноров (4, 6, 4, 4, 3, 6, 6) даёт заявленные 33.
+  type: observation
+  polarity: positive
+  scope_en: Arithmetic consistency of the study's own tables; says nothing about the quality of the data
+  scope_ru: Арифметическая согласованность собственных таблиц исследования; ничего не говорит о качестве данных
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: exp-photo-dataset
+    locator: original_research/data/README.md:100
+    quote: '| 2 | **Patient 02** |  25 | Jan 28'
+    relation: supports
+  - source: exp-photo-dataset
+    locator: original_research/data/README.md:105
+    quote: '| 7 | **Patient 07** |  30 | Feb 07'
+    relation: supports
+  - source: exp-donor-07-session
+    locator: original_research/data/patient-07/en/README.md:25
+    quote: '| 21.7.2 | Sample | Sample 4 | 1 ml | 20:11:56 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-hub-temperature-17c
+  claim_en: The hub states that the whole experiment ran at a constant 17 deg C.
+  claim_ru: Хаб утверждает, что весь эксперимент шёл при постоянной температуре 17 °C.
+  type: observation
+  polarity: positive
+  scope_en: All seven sessions
+  scope_ru: Все семь сессий
+  record_status: stated
+  evidence_level: E0
+  design: case-series
+  evidence:
+  - source: exp-photo-dataset
+    locator: original_research/data/README.md:25
+    quote: 17°C constant
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A temperature log or a donor record with a different value; the donor session logs hold no temperature record at all.
+  falsifiable_by_ru: Журнал температуры или запись донора с другим значением; в журналах сессий доноров температуры нет вообще.
+  alternatives_en:
+  - The 17 deg C is the planned room temperature copied from the protocol, not a measurement.
+  alternatives_ru:
+  - 17 °C - это плановая температура помещения, скопированная из протокола, а не результат измерения.
+  assumptions_en:
+  - A thermometer reading exists but was not stored in the repository.
+  assumptions_ru:
+  - Показания термометра существуют, но не сохранены в репозитории.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-hub-ch19-clot-count
+  claim_en: Mean clot count per sample is 8.92 in control, 5.64 in channel 19 (-37 %) and 8.69 in channel 21 (-3 %).
+  claim_ru: 'Среднее число сгустков на образец: 8,92 в контроле, 5,64 в канале 19 (-37 %) и 8,69 в канале 21 (-3 %).'
+  type: correlation
+  polarity: positive
+  scope_en: Computer-vision count on photographs of 7 donors; hub shows no raw counts, spread or test
+  scope_ru: Подсчёт по фотографиям 7 доноров методом компьютерного зрения; хаб не показывает ни сырых значений, ни разброса, ни теста
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: exp-cv-ml-per-photo-results
+    locator: original_research/data/README.md:38
+    quote: '| Ch19 (−37%) | 5.64 |'
+    relation: supports
+  - source: exp-cv-ml-per-photo-results
+    locator: original_research/data/README.md:37
+    quote: '| Control / Контроль | 8.92 |'
+    relation: supports
+  - source: exp-cv-ml-per-photo-results
+    locator: original_research/data/README.md:39
+    quote: '| Ch21 (−3%) | 8.69 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: -37 % clot count (ch19 vs control)
+    ci: null
+    n: 7
+    p: null
+  falsifiable_by_en: A blinded recount by a different method (manual count by a haematologist, or the same CV pipeline on re-photographed tubes) that gives equal counts in control and channel 19; or a per-donor breakdown that shows the mean is driven by one donor.
+  falsifiable_by_ru: Слепой пересчёт другим методом (ручной подсчёт гематологом или тот же CV-конвейер на заново снятых пробирках), который даёт одинаковые числа в контроле и канале 19; или разбивка по донорам, показывающая, что среднее держится на одном доноре.
+  alternatives_en:
+  - Photographs of different tubes differ in lighting, angle and tube volume (1 ml vs 1.5 ml), and the CV count follows these, not the exposure.
+  - The pipeline counts bubbles, reflections or labels as clots.
+  - 'Position effects: tubes were photographed in a fixed order and left to stand at different times.'
+  alternatives_ru:
+  - Фотографии разных пробирок различаются освещением, ракурсом и объёмом (1 мл и 1,5 мл), и CV-счёт следует за ними, а не за облучением.
+  - Конвейер принимает пузырьки, блики или этикетки за сгустки.
+  - 'Эффект положения: пробирки снимали в фиксированном порядке и выдерживали разное время.'
+  assumptions_en:
+  - The CV pipeline detects clots, not artefacts.
+  - Control, channel 19 and channel 21 tubes were handled, stored and photographed under identical conditions.
+  - The hub means are taken over the same photographs for all three arms.
+  assumptions_ru:
+  - CV-конвейер находит сгустки, а не артефакты.
+  - Пробирки контроля, канала 19 и канала 21 обрабатывали, хранили и снимали в одинаковых условиях.
+  - Средние в хабе взяты по одним и тем же фотографиям для всех трёх групп.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-hub-ch21-clot-count-null
+  claim_en: Channel 21 shows almost no change in mean clot count against control (8.69 against 8.92, -3 %).
+  claim_ru: Канал 21 почти не меняет среднее число сгустков по сравнению с контролем (8,69 против 8,92, -3 %).
+  type: null-result
+  polarity: negative
+  scope_en: Same CV pipeline and 7 donors as the channel 19 count
+  scope_ru: Тот же CV-конвейер и те же 7 доноров, что и для канала 19
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: exp-cv-ml-per-photo-results
+    locator: original_research/data/README.md:39
+    quote: '| Ch21 (−3%) | 8.69 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: -3 %
+    ci: null
+    n: 7
+    p: null
+  falsifiable_by_en: A clot-count difference between channel 21 and control that exceeds the donor-to-donor spread in a pre-registered rerun.
+  falsifiable_by_ru: Разница в числе сгустков между каналом 21 и контролем, превышающая разброс между донорами, в предварительно зарегистрированном повторе.
+  alternatives_en:
+  - The effect of channel 21 is real but not visible in clot count; it may show in other metrics (edge density rises 113 %).
+  alternatives_ru:
+  - Эффект канала 21 реален, но не виден в числе сгустков; он может проявляться в других метриках (плотность краёв растёт на 113 %).
+  assumptions_en:
+  - Clot count is the right outcome for a 'time deceleration' effect.
+  assumptions_ru:
+  - Число сгустков - подходящий показатель для эффекта «замедления времени».
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-hub-clot-area
+  claim_en: Total clot area is 0.90 % of the sample in control, 0.52 % in channel 19 (-42 %) and 0.58 % in channel 21 (-35 %).
+  claim_ru: 'Общая площадь сгустков: 0,90 % образца в контроле, 0,52 % в канале 19 (-42 %) и 0,58 % в канале 21 (-35 %).'
+  type: correlation
+  polarity: positive
+  scope_en: CV area measure on photographs, 7 donors; no spread or test shown
+  scope_ru: Площадь по фотографиям (CV), 7 доноров; разброс и тест не показаны
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: exp-cv-ml-per-photo-results
+    locator: original_research/data/README.md:48
+    quote: '| Ch19 (−42%) | 0.52 |'
+    relation: supports
+  - source: exp-cv-ml-per-photo-results
+    locator: original_research/data/README.md:49
+    quote: '| Ch21 (−35%) | 0.58 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: -42 % (ch19), -35 % (ch21)
+    ci: null
+    n: 7
+    p: null
+  falsifiable_by_en: An area measurement on the same tubes by a method independent of the CV pipeline (for example image thresholding by a blinded rater) that shows no area difference.
+  falsifiable_by_ru: Измерение площади на тех же пробирках методом, не зависящим от CV-конвейера (например, пороговая сегментация слепым оценщиком), не показывающее разницы.
+  alternatives_en:
+  - Differences in tube fill volume and in lighting change the segmented area.
+  - Both treated arms look similar to each other (-42 % and -35 %) and both differ from control, which also fits a handling effect of any irradiation setup.
+  alternatives_ru:
+  - Разница в объёме заполнения и освещении меняет сегментированную площадь.
+  - Обе облучённые группы близки друг к другу (-42 % и -35 %) и обе отличаются от контроля; это согласуется и с эффектом обращения при любой схеме облучения.
+  assumptions_en:
+  - Segmentation is stable across photographs with different backgrounds (LED panel, paper, hand).
+  assumptions_ru:
+  - Сегментация устойчива к фотографиям с разным фоном (LED-панель, бумага, рука).
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-hub-glcm-texture
+  claim_en: GLCM texture contrast is 4.12 in control, 5.26 in channel 19 (+28 %) and 4.16 in channel 21 (+1 %).
+  claim_ru: 'Текстурный контраст GLCM: 4,12 в контроле, 5,26 в канале 19 (+28 %) и 4,16 в канале 21 (+1 %).'
+  type: correlation
+  polarity: positive
+  scope_en: CV texture feature, 7 donors; no spread or test shown
+  scope_ru: Текстурный признак (CV), 7 доноров; разброс и тест не показаны
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: exp-cv-ml-per-photo-results
+    locator: original_research/data/README.md:58
+    quote: '| Ch19 (+28%) | 5.26 |'
+    relation: supports
+  - source: exp-cv-ml-per-photo-results
+    locator: original_research/data/README.md:59
+    quote: '| Ch21 (+1%) | 4.16 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: +28 % (ch19)
+    ci: null
+    n: 7
+    p: null
+  falsifiable_by_en: A texture re-computation on photographs normalised for exposure and background that removes the channel 19 difference.
+  falsifiable_by_ru: Пересчёт текстуры на фотографиях, нормированных по экспозиции и фону, который убирает разницу канала 19.
+  alternatives_en:
+  - GLCM contrast reacts to lighting and background, which differ between photographs (EXIF ISO 12 to 500 in donor 01).
+  alternatives_ru:
+  - Контраст GLCM реагирует на освещение и фон, различающиеся между снимками (ISO по EXIF от 12 до 500 у донора 01).
+  assumptions_en:
+  - Photographs are comparable in exposure and background across arms.
+  assumptions_ru:
+  - Фотографии сопоставимы по экспозиции и фону между группами.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-hub-edge-density
+  claim_en: Canny edge density is 0.0016 in control, 0.0012 in channel 19 (-25 %) and 0.0034 in channel 21 (+113 %).
+  claim_ru: 'Плотность краёв (Canny): 0,0016 в контроле, 0,0012 в канале 19 (-25 %) и 0,0034 в канале 21 (+113 %).'
+  type: correlation
+  polarity: positive
+  scope_en: CV feature, 7 donors; absolute values are very small and differences of 0.0004 to 0.0018 are given without spread
+  scope_ru: Признак CV, 7 доноров; абсолютные значения очень малы, различия 0,0004-0,0018 даны без разброса
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: exp-cv-ml-per-photo-results
+    locator: original_research/data/README.md:69
+    quote: '| Ch21 (+113%) | 0.0034 |'
+    relation: supports
+  - source: exp-cv-ml-per-photo-results
+    locator: original_research/data/README.md:68
+    quote: '| Ch19 (−25%) | 0.0012 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: +113 % (ch21), -25 % (ch19)
+    ci: null
+    n: 7
+    p: null
+  falsifiable_by_en: The same edge-density metric on repeat photographs of the same tubes gives a spread larger than the 0.0018 gap.
+  falsifiable_by_ru: Та же метрика на повторных снимках тех же пробирок даёт разброс, превышающий разрыв 0,0018.
+  alternatives_en:
+  - Whitish film or surface reflections create edges (donor 02 notes a whitish film on 21.2.1).
+  alternatives_ru:
+  - Белёсая плёнка или блики создают края (у донора 02 отмечена белёсая плёнка на 21.2.1).
+  assumptions_en:
+  - Edges in the photographs come from clots and fibrin, not from tube edges or labels.
+  assumptions_ru:
+  - Края на снимках создают сгустки и фибрин, а не стенки пробирок или этикетки.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-hub-llm-detection-rate
+  claim_en: An LLM-vision pass detects clots in 65 % of control photographs, 78 % of channel 19 photographs (+13 points) and 41 % of channel 21 photographs (-24 points).
+  claim_ru: LLM-анализ изображений находит сгустки на 65 % фотографий контроля, 78 % фотографий канала 19 (+13 пунктов) и 41 % фотографий канала 21 (-24 пункта).
+  type: correlation
+  polarity: positive
+  scope_en: LLM vision on 101 photographs; the hub gives no number of photographs per arm, no prompts and no blinding status
+  scope_ru: LLM-анализ 101 фотографии; хаб не даёт числа фотографий по группам, промптов и статуса слепоты
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: exp-llm-vision-raw-results
+    locator: original_research/data/README.md:77
+    quote: '| Control / Контроль | 65 |'
+    relation: supports
+  - source: exp-llm-vision-raw-results
+    locator: original_research/data/README.md:78
+    quote: '| Ch19 (+13%) | 78 |'
+    relation: supports
+  - source: exp-llm-vision-raw-results
+    locator: original_research/data/README.md:79
+    quote: '| Ch21 (−24%) | 41 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: +13 / -24 percentage points
+    ci: null
+    n: 101
+    p: null
+  falsifiable_by_en: A blinded rerun with randomised sample labels and fixed prompts in which detection rates are equal across arms.
+  falsifiable_by_ru: Слепой повтор со случайными метками образцов и фиксированными промптами, в котором частоты обнаружения равны во всех группах.
+  alternatives_en:
+  - LLM output depends on image framing and on the order of the images.
+  - Channel 19 tubes are photographed more often against a bright panel, which makes clots easier to see.
+  alternatives_ru:
+  - Ответ LLM зависит от кадрирования и порядка изображений.
+  - Пробирки канала 19 чаще снимали на яркой панели, где сгустки заметнее.
+  assumptions_en:
+  - The LLM reports what is in the image and not what the prompt suggests.
+  assumptions_ru:
+  - LLM описывает то, что на изображении, а не то, что подсказывает промпт.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-hub-lysis-one-case
+  claim_en: The hub counts one lysis case in channel 19 and none in control or channel 21.
+  claim_ru: Хаб насчитывает один случай лизиса в канале 19 и ни одного в контроле и канале 21.
+  type: observation
+  polarity: positive
+  scope_en: One tube, one donor; lysis is a visual call
+  scope_ru: Одна пробирка, один донор; лизис определён визуально
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-photo-dataset
+    locator: original_research/data/README.md:124
+    quote: '| **Lysis Cases** | 0 | 1  | 0 |'
+    relation: supports
+  - source: exp-photo-dataset
+    locator: original_research/data/README.md:100
+    quote: '| 2 | **Patient 02** |  25 | Jan 28 | III+ | Petri dish + LYSIS'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 1
+    p: null
+  falsifiable_by_en: A repeat session on another donor where channel 19 tubes show no lysis, or a control tube that shows lysis; the donor 02 log itself uses the words 'clot retraction' and 'crystallization' and never 'lysis'.
+  falsifiable_by_ru: Повторная сессия на другом доноре, где пробирки канала 19 не показывают лизиса, или контрольная пробирка с лизисом; в журнале донора 02 слова «лизис» нет, есть «clot retraction» и «crystallization».
+  alternatives_en:
+  - Drying of the drop and crystallisation, not enzymatic lysis, explain the Petri dish appearance.
+  - Clot retraction (serum expulsion) is mistaken for lysis.
+  alternatives_ru:
+  - Высыхание капли и кристаллизация, а не ферментативный лизис, объясняют вид чашки Петри.
+  - Ретракцию сгустка (отжатие сыворотки) принимают за лизис.
+  assumptions_en:
+  - '''Lysis'' in the hub means fibrin dissolution seen in the Petri dish of donor 02.'
+  assumptions_ru:
+  - «Лизис» в хабе означает растворение фибрина, замеченное в чашке Петри донора 02.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-hub-gemini-ch19-significant
+  claim_en: The hub reports that a Gemini LLM analysis gave 57.9 % for channel 19 with p = 0.027 and calls it significant.
+  claim_ru: Хаб сообщает, что анализ Gemini дал для канала 19 значение 57,9 % при p = 0,027 и называет результат значимым.
+  type: correlation
+  polarity: positive
+  scope_en: One LLM, 7 donors; the hub does not say which test, what the 57.9 % measures (likely a hit rate of picking channel 19 among three arms), or whether the p-value was corrected for the many analyses run
+  scope_ru: Одна LLM, 7 доноров; хаб не говорит, какой тест применён, что именно измеряют 57,9 % (вероятно, доля выбора канала 19 среди трёх групп) и вводилась ли поправка на множество проведённых анализов
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/data/README.md:130
+    quote: '| Gemini LLM | 57.9% ch19 | p = 0.027 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: 57.9 %
+    ci: null
+    n: null
+    p: 0.027
+  falsifiable_by_en: A pre-registered rerun with the same Gemini prompts on new donors where the channel 19 hit rate is near the 33 % chance level; or a multiplicity-corrected p-value above 0.05 (the study ran 8 LLM and several CV models).
+  falsifiable_by_ru: Предварительно зарегистрированный повтор с теми же промптами Gemini на новых донорах, где доля попаданий для канала 19 близка к случайным 33 %; или скорректированное на множественность p выше 0,05 (исследование прогоняло 8 LLM и несколько CV-моделей).
+  alternatives_en:
+  - With 8 LLMs and several CV models, one p below 0.05 is expected by chance.
+  - The model recognises tube layout or lighting typical of one arm.
+  alternatives_ru:
+  - При 8 LLM и нескольких CV-моделях одно p ниже 0,05 ожидаемо при чистой случайности.
+  - Модель узнаёт расположение пробирок или освещение, типичное для одной группы.
+  assumptions_en:
+  - The test used is valid for the data structure (7 donors, several photographs per donor, not independent).
+  assumptions_ru:
+  - Применённый тест корректен для структуры данных (7 доноров, несколько фотографий на донора - не независимые наблюдения).
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-hub-dinov2-ch19-not-significant
+  claim_en: The hub reports that the DINOv2 probe gave 47.4 % for channel 19 with p = 0.146 and labels it only 'Suggestive', that is not significant at the study's own 0.05 threshold.
+  claim_ru: Хаб сообщает, что зонд DINOv2 дал для канала 19 значение 47,4 % при p = 0,146 и отмечает его лишь как «Suggestive», то есть незначимый при собственном пороге исследования 0,05.
+  type: null-result
+  polarity: negative
+  scope_en: One ML model, same photographs; no correction shown
+  scope_ru: Одна ML-модель, те же фотографии; поправки нет
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: exp-cv-ml-per-photo-results
+    locator: original_research/data/README.md:131
+    quote: '| DINOv2 Probe | 47.4% ch19 | p = 0.146 |'
+    relation: supports
+  - source: exp-cv-ml-per-photo-results
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:80
+    quote: P-values < 0.05 considered significant
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: 47.4 %
+    ci: null
+    n: null
+    p: 0.146
+  falsifiable_by_en: A larger sample in which the DINOv2 probe separates channel 19 at p < 0.05.
+  falsifiable_by_ru: Большая выборка, в которой зонд DINOv2 отделяет канал 19 при p < 0,05.
+  alternatives_en:
+  - The probe is under-powered with 7 donors and a real difference exists.
+  alternatives_ru:
+  - У зонда мало мощности при 7 донорах, а реальная разница существует.
+  assumptions_en:
+  - The 0.05 threshold in the protocol is the one applied to this result.
+  assumptions_ru:
+  - К этому результату применён порог 0,05 из протокола.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-hub-donor-key-features
+  claim_en: 'The hub table assigns a key feature to each donor: Petri dish with lysis (02), rapid coagulation (03), no clots in channel 21 (04), a night session (05), the smallest dataset (06), the largest dataset (07).'
+  claim_ru: 'Таблица хаба приписывает каждому донору особенность: чашка Петри с лизисом (02), быстрая коагуляция (03), нет сгустков в канале 21 (04), ночная сессия (05), наименьший набор (06), наибольший набор (07).'
+  type: observation
+  polarity: positive
+  scope_en: Hub summary of 7 donors
+  scope_ru: Сводка хаба по 7 донорам
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: exp-photo-dataset
+    locator: original_research/data/README.md:101
+    quote: '| 3 | **Patient 03** |  16 | Jan 29 | IV- | Rapid coagulation'
+    relation: supports
+  - source: exp-photo-dataset
+    locator: original_research/data/README.md:102
+    quote: '| 4 | **Patient 04** |  4 | Jan 30 | IV+ | No clots in Ch21'
+    relation: supports
+  - source: exp-photo-dataset
+    locator: original_research/data/README.md:103
+    quote: '| 5 | **Patient 05** |  10 | Jan 31 | — | Night session'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d01-protocol-times
+  claim_en: 'Donor 01 (2026-01-24): blood was collected 18:56:10 - 18:59:59 into 4 tubes, centrifuged 19:00:30 - 19:06:10 at 2000 rpm for 5 min, and irradiated 19:18:29 - 20:30:00 (about 71.5 min).'
+  claim_ru: 'Донор 01 (24.01.2026): кровь взята с 18:56:10 до 18:59:59 в 4 пробирки, центрифугирована с 19:00:30 до 19:06:10 при 2000 об/мин 5 мин, облучение шло с 19:18:29 до 20:30:00 (около 71,5 мин).'
+  type: method
+  polarity: positive
+  scope_en: Donor 01, one session
+  scope_ru: Донор 01, одна сессия
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-donor-01-session
+    locator: original_research/data/patient-01/en/README.md:13
+    quote: '- **Blood collection:** 18:56:10 — 18:59:59 (4 test tubes)'
+    relation: supports
+  - source: exp-donor-01-session
+    locator: original_research/data/patient-01/en/README.md:14
+    quote: '- **Centrifugation:** 19:00:30 — 19:06:10 (2000 rpm, 5 min)'
+    relation: supports
+  - source: exp-donor-01-session
+    locator: original_research/data/patient-01/en/README.md:15
+    quote: '- **Irradiation:** 19:18:29 — 20:30:00'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d01-sample-table
+  claim_en: 'Donor 01 has four samples: two controls (0.1.1, 0.1.2), one channel 19 sample (19.1.1) and one channel 21 sample (21.1.1); volumes are recorded as ''no data''.'
+  claim_ru: 'У донора 01 четыре образца: два контроля (0.1.1, 0.1.2), один образец канала 19 (19.1.1) и один образец канала 21 (21.1.1); объёмы указаны как «no data».'
+  type: observation
+  polarity: positive
+  scope_en: Donor 01; one treated sample per channel, so no within-donor replicate
+  scope_ru: Донор 01; по одному облучённому образцу на канал, повторностей внутри донора нет
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-donor-01-session
+    locator: original_research/data/patient-01/en/README.md:22
+    quote: '| 19.1.1 | Sample | Sample 1 | no data | 19:13:25 |'
+    relation: supports
+  - source: exp-donor-01-session
+    locator: original_research/data/patient-01/en/README.md:23
+    quote: '| 21.1.1 | Sample | Sample 2 | no data | 19:13:40 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d01-sample-times-before-irradiation
+  claim_en: Donor 01 sample collection times (19:12:30 - 19:14:20) fall before the recorded irradiation start (19:18:29), so the log does not show when the exposed tubes were actually separated from the control tubes.
+  claim_ru: Время забора образцов донора 01 (19:12:30-19:14:20) предшествует записанному началу облучения (19:18:29), так что журнал не показывает, когда облучаемые пробирки были на деле отделены от контрольных.
+  type: observation
+  polarity: negative
+  scope_en: Donor 01 log timing
+  scope_ru: Хронометраж журнала донора 01
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-donor-01-session
+    locator: original_research/data/patient-01/en/README.md:20
+    quote: '| 0.1.1 | Control | Control 1 | no data | 19:12:30 |'
+    relation: supports
+  - source: exp-donor-01-session
+    locator: original_research/data/patient-01/en/README.md:15
+    quote: '- **Irradiation:** 19:18:29 — 20:30:00'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A protocol note stating that 'Collection time' means the time the aliquot was drawn from the plasma layer before exposure; the log has no such definition.
+  falsifiable_by_ru: Примечание протокола, что «Collection time» - время отбора аликвоты из слоя плазмы до облучения; в журнале такого определения нет.
+  alternatives_en:
+  - '''Collection time'' means pipetting the plasma into the exposure tube, which precedes irradiation by design.'
+  alternatives_ru:
+  - «Collection time» означает перенос плазмы в пробирку для облучения, который по замыслу предшествует облучению.
+  assumptions_en:
+  - The column was filled by the same person with the same meaning for all donors.
+  assumptions_ru:
+  - Столбец заполнял один человек с одинаковым смыслом для всех доноров.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d01-exif-before-collection
+  claim_en: Donor 01 photographs IMG_3253 (EXIF 2026-01-24 17:32:09) and IMG_3256/3257 (16:53) are time-stamped before the blood collection at 18:56:10, and IMG_3254, IMG_3255, IMG_3259 and IMG_3260 carry EXIF dates of 2026-01-23, the day before the session.
+  claim_ru: Фотографии донора 01 IMG_3253 (EXIF 24.01.2026 17:32:09) и IMG_3256/3257 (16:53) датированы раньше забора крови в 18:56:10, а IMG_3254, IMG_3255, IMG_3259 и IMG_3260 имеют EXIF-дату 23.01.2026, за день до сессии.
+  type: observation
+  polarity: negative
+  scope_en: Donor 01 photographs; the log lists EXIF time as ground truth
+  scope_ru: Фотографии донора 01; журнал считает время EXIF достоверным
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: exp-donor-01-session
+    locator: original_research/data/patient-01/en/README.md:31
+    quote: '| `photos/original/IMG_3253.HEIC` | 2026-01-24 17:32:09 (+02:00) |'
+    relation: supports
+  - source: exp-donor-01-session
+    locator: original_research/data/patient-01/en/README.md:32
+    quote: '| `photos/original/IMG_3254.HEIC` | 2026-01-23 20:46:15 (+02:00) |'
+    relation: supports
+  - source: exp-donor-01-session
+    locator: original_research/data/patient-01/en/README.md:80
+    quote: '- All metadata is taken from EXIF files (HEIC/JPG).'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Evidence that the camera clock was wrong by a known offset on that day (for example a second device log), which would explain all shifted timestamps.
+  falsifiable_by_ru: Свидетельство, что часы камеры в тот день шли с известным сдвигом (например, журнал второго устройства), которое объяснило бы все смещённые метки.
+  alternatives_en:
+  - The phone clock or time zone was set wrongly.
+  - Photos were taken at a rehearsal on 23 January and are filed with the session.
+  alternatives_ru:
+  - Часы или часовой пояс телефона были выставлены неверно.
+  - Снимки сделаны на репетиции 23 января и приложены к сессии.
+  assumptions_en:
+  - EXIF timestamps reflect the camera clock and were not edited.
+  assumptions_ru:
+  - Метки EXIF отражают часы камеры и не редактировались.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d01-plasma-appearance
+  claim_en: In donor 01 photographs taken right after centrifugation (IMG_3250-3252) the plasma is described as yellow-greenish and translucent without clots; photographs from other times in the same session are described as 'translucent + clots'.
+  claim_ru: На снимках донора 01 сразу после центрифугирования (IMG_3250-3252) плазма описана как желтовато-зеленоватая, прозрачная, без сгустков; на снимках другого времени той же сессии - «translucent + clots».
+  type: observation
+  polarity: positive
+  scope_en: Donor 01; descriptions are written annotations of photographs, not measurements; arm not stated for most photographs
+  scope_ru: Донор 01; описания - письменные аннотации снимков, а не измерения; группа для большинства снимков не указана
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-donor-01-session
+    locator: original_research/data/patient-01/en/README.md:62
+    quote: '| `IMG_3250.HEIC` | two test tubes on LED panel with bottom lighting, dark background | 2 | yellow-greenish, translucent |'
+    relation: supports
+  - source: exp-donor-01-session
+    locator: original_research/data/patient-01/en/README.md:65
+    quote: '| `IMG_3253.HEIC` | three test tubes on light surface (paper), held by hand | 3 | yellowish-beige, translucent + clots |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d02-protocol-times
+  claim_en: 'Donor 02 (2026-01-28): blood collected 19:50:50 - 19:54:16 into 4 tubes, centrifuged 19:54:10 - 20:00:10 at 2000 rpm for 5 min, irradiated 20:09:50 - 21:24:10 (about 74 min).'
+  claim_ru: 'Донор 02 (28.01.2026): кровь взята с 19:50:50 до 19:54:16 в 4 пробирки, центрифугирована с 19:54:10 до 20:00:10 при 2000 об/мин 5 мин, облучение с 20:09:50 до 21:24:10 (около 74 мин).'
+  type: method
+  polarity: positive
+  scope_en: Donor 02, one session
+  scope_ru: Донор 02, одна сессия
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-donor-02-session
+    locator: original_research/data/patient-02/en/README.md:13
+    quote: '- **Blood collection:** 19:50:50 — 19:54:16 (4 test tubes)'
+    relation: supports
+  - source: exp-donor-02-session
+    locator: original_research/data/patient-02/en/README.md:14
+    quote: '- **Centrifugation:** 19:54:10 — 20:00:10 (2000 rpm, 5 min)'
+    relation: supports
+  - source: exp-donor-02-session
+    locator: original_research/data/patient-02/en/README.md:15
+    quote: '- **Irradiation:** 20:09:50 — 21:24:10'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d02-sample-table-volumes
+  claim_en: 'Donor 02 has six samples in two volume series: 1.5 ml (0.2.1, 19.2.1, 21.2.1) and 1.0 ml (0.2.2, 19.2.2, 21.2.2), so each arm has two tubes.'
+  claim_ru: 'У донора 02 шесть образцов в двух сериях по объёму: 1,5 мл (0.2.1, 19.2.1, 21.2.1) и 1,0 мл (0.2.2, 19.2.2, 21.2.2), то есть в каждой группе по две пробирки.'
+  type: observation
+  polarity: positive
+  scope_en: Donor 02; the only session besides 06 and 07 with a within-donor replicate
+  scope_ru: Донор 02; одна из трёх сессий (с 06 и 07) с повторностью внутри донора
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-donor-02-session
+    locator: original_research/data/patient-02/en/README.md:22
+    quote: '| 19.2.1 | Sample | Sample 1 (channel 19) | 1.5 ml | 20:05:35 |'
+    relation: supports
+  - source: exp-donor-02-session
+    locator: original_research/data/patient-02/en/README.md:25
+    quote: '| 21.2.2 | Sample | Sample 4 (channel 21) | 1.0 ml | 20:05:25 |'
+    relation: supports
+  - source: exp-donor-02-session
+    locator: original_research/data/patient-02/en/README.md:21
+    quote: '| 0.2.2 | Control | Control 2 | 1.0 ml | 20:06:19 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d02-no-visible-difference-in-tubes
+  claim_en: In donor 02 photographs of the three 1.5 ml tubes, the plasma colour is described as uniform and identical across control, channel 19 and channel 21, with no visible difference.
+  claim_ru: На снимках трёх пробирок по 1,5 мл донора 02 цвет плазмы описан как одинаковый в контроле, канале 19 и канале 21, видимой разницы нет.
+  type: null-result
+  polarity: negative
+  scope_en: Donor 02, tubes photographed about 16 min after the recorded end of irradiation, colour only (clots not scored)
+  scope_ru: Донор 02, пробирки сняты примерно через 16 минут после записанного конца облучения, только цвет (сгустки не оценивались)
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-donor-02-session
+    locator: original_research/data/patient-02/en/README.md:97
+    quote: yellow-olive, uniform across all three, translucent
+    relation: supports
+  - source: exp-donor-02-session
+    locator: original_research/data/patient-02/en/README.md:98
+    quote: yellow-olive, identical across all three, translucent
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A blinded rating that separates the three tubes by colour or turbidity at the same time point.
+  falsifiable_by_ru: Слепая оценка, различающая три пробирки по цвету или мутности в тот же момент.
+  alternatives_en:
+  - Differences appear only later (after hours), not at the tube stage right after exposure.
+  alternatives_ru:
+  - Различия появляются только позже (через часы), а не на стадии пробирок сразу после облучения.
+  assumptions_en:
+  - Colour descriptions were written without knowledge of a hoped-for effect.
+  assumptions_ru:
+  - Описания цвета писались без знания ожидаемого эффекта.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d02-ch21-film-and-clots
+  claim_en: In donor 02, tube 21.2.1 (channel 21) is described with a whitish film on the surface and 'translucent + clots', while the three same-series photographs of all arms are described as uniform and translucent.
+  claim_ru: У донора 02 пробирка 21.2.1 (канал 21) описана с белёсой плёнкой на поверхности и «translucent + clots», тогда как снимки всех трёх групп той же серии описаны как однородные и прозрачные.
+  type: observation
+  polarity: positive
+  scope_en: Donor 02, one tube, one photograph
+  scope_ru: Донор 02, одна пробирка, один снимок
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-donor-02-session
+    locator: original_research/data/patient-02/en/README.md:94
+    quote: Test tube 21.2.1 (channel 21) backlit. Whitish film on surface
+    relation: supports
+  - source: exp-donor-02-session
+    locator: original_research/data/patient-02/en/README.md:95
+    quote: '| `IMG_3271.HEIC` | Repeated shot of test tube 21.2.1, tube tilted, different angle | 1 | yellow with greenish tint, translucent |'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A repeat shot of 21.2.1 in which no film is visible, or the same film in the control tube (the repeat shot IMG_3271 already lists no clots).
+  falsifiable_by_ru: Повторный снимок 21.2.1 без плёнки или такая же плёнка в контрольной пробирке (повторный снимок IMG_3271 уже без сгустков).
+  alternatives_en:
+  - Condensation or a lighting artefact on the glass produces the film.
+  alternatives_ru:
+  - Плёнку создаёт конденсат или артефакт освещения на стекле.
+  assumptions_en:
+  - The description matches what is in the image.
+  assumptions_ru:
+  - Описание соответствует изображению.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d02-petri-crystallization-all-arms
+  claim_en: In donor 02 the three drops on the Petri dish (arms 21, 19, 0) were pale yellow and translucent right after application, turbid with clots after about 6 hours, and pronouncedly crystallised after about 20 hours; no arm is described as different from the others.
+  claim_ru: У донора 02 три капли на чашке Петри (группы 21, 19, 0) сразу после нанесения были бледно-жёлтыми и прозрачными, через около 6 часов - мутными со сгустками, через около 20 часов - выраженно кристаллизованными; ни одна группа не описана как отличающаяся от остальных.
+  type: observation
+  polarity: positive
+  scope_en: Donor 02, one Petri dish, three drops, visual description
+  scope_ru: Донор 02, одна чашка Петри, три капли, визуальное описание
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-donor-02-session
+    locator: original_research/data/patient-02/en/README.md:104
+    quote: Petri dish, three drops of series 2.1 (21/19/0), immediately after application
+    relation: supports
+  - source: exp-donor-02-session
+    locator: original_research/data/patient-02/en/README.md:105
+    quote: Same Petri dish, three drops after ~6 hours of incubation
+    relation: supports
+  - source: exp-donor-02-session
+    locator: original_research/data/patient-02/en/README.md:106
+    quote: Petri dish, three dry drops after ~20 hours, pronounced crystallization
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  alternatives_en:
+  - Drying, not clotting biology, produces the turbid and crystalline appearance in open drops.
+  alternatives_ru:
+  - Мутный и кристаллический вид открытых капель создаёт высыхание, а не биология свёртывания.
+  assumptions_en:
+  - The drops were incubated side by side under the same conditions.
+  assumptions_ru:
+  - Капли выдерживали рядом в одинаковых условиях.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d02-clot-retraction-control-and-ch19
+  claim_en: After about 20 hours donor 02 control tube 0.2.1 and channel 19 tube 19.2.1 are both described as showing clot retraction, the channel 19 clot having a whitish shell.
+  claim_ru: Через около 20 часов у донора 02 контрольная пробирка 0.2.1 и пробирка канала 19 19.2.1 обе описаны как с ретракцией сгустка, причём у сгустка канала 19 белёсая оболочка.
+  type: observation
+  polarity: positive
+  scope_en: Donor 02, one tube per arm, visual description; channel 21 tube not described at this time point
+  scope_ru: Донор 02, по одной пробирке на группу, визуальное описание; пробирка канала 21 в этот момент не описана
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-donor-02-session
+    locator: original_research/data/patient-02/en/README.md:110
+    quote: Control test tube 0.2.1 held in hand ~20 hours, clot retraction
+    relation: supports
+  - source: exp-donor-02-session
+    locator: original_research/data/patient-02/en/README.md:112
+    quote: Test tube 19.2.1 (channel 19) held in hand ~20 hours, clot retraction
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  alternatives_en:
+  - Clot retraction occurs in any recalcified or spontaneously clotting plasma with time and is not a field effect.
+  alternatives_ru:
+  - Ретракция сгустка происходит в любой рекальцифицированной или самопроизвольно свёртывающейся плазме со временем и не является эффектом поля.
+  assumptions_en:
+  - The whitish shell is a real difference and not a lighting effect.
+  assumptions_ru:
+  - Белёсая оболочка - реальное различие, а не эффект освещения.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d02-photo-time-captions-conflict
+  claim_en: Donor 02 Petri dish photographs IMG_3282 and IMG_3283 are captioned 'After 16 hours' and 'After 21 hours' but their EXIF times (2026-01-29 17:15:31 and 17:17:25) are two minutes apart, and the photo descriptions call both about 20 hours.
+  claim_ru: Снимки чашки Петри донора 02 IMG_3282 и IMG_3283 подписаны «After 16 hours» и «After 21 hours», но их EXIF-время (29.01.2026 17:15:31 и 17:17:25) различается на две минуты, а в описаниях оба названы «около 20 часов».
+  type: observation
+  polarity: negative
+  scope_en: Donor 02 Petri dish photographs
+  scope_ru: Снимки чашки Петри донора 02
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-donor-02-session
+    locator: original_research/data/patient-02/en/README.md:48
+    quote: '| `photos/original/IMG_3282.HEIC` | 2026-01-29 17:15:31 (+02:00) | protocol_part-02.pdf | 6 | After 16 hours |'
+    relation: supports
+  - source: exp-donor-02-session
+    locator: original_research/data/patient-02/en/README.md:49
+    quote: '| `photos/original/IMG_3283.HEIC` | 2026-01-29 17:17:25 (+02:00) | protocol_part-02.pdf | 7 | After 21 hours |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The handwritten protocol pages showing which captions belong to which photographs; the repository states that PDF pages were matched by photo order.
+  falsifiable_by_ru: Рукописные страницы протокола, показывающие, какие подписи относятся к каким снимкам; репозиторий сообщает, что страницы PDF сопоставлены по порядку фото.
+  alternatives_en:
+  - Captions were written for different Petri dishes or by estimate and attached to the wrong photograph in the page matching.
+  alternatives_ru:
+  - Подписи относились к другим чашкам или сделаны на глаз и при сопоставлении страниц приписаны не тем снимкам.
+  assumptions_en:
+  - EXIF times are correct.
+  assumptions_ru:
+  - Времена EXIF верны.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d02-lysis-not-in-log
+  claim_en: The donor 02 session log never uses the word lysis; the hub's 'Petri dish + LYSIS' label for donor 02 is therefore not backed by a text description in that log.
+  claim_ru: В журнале сессии донора 02 слово «лизис» не встречается; метка хаба «Petri dish + LYSIS» для донора 02 поэтому не подкреплена текстовым описанием в этом журнале.
+  type: observation
+  polarity: negative
+  scope_en: Donor 02 log against hub label
+  scope_ru: Журнал донора 02 в сравнении с меткой хаба
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-donor-02-session
+    locator: original_research/data/patient-02/en/README.md:106
+    quote: Petri dish, three dry drops after ~20 hours, pronounced crystallization
+    relation: qualifies
+  - source: exp-donor-02-session
+    locator: original_research/data/README.md:100
+    quote: '| 2 | **Patient 02** |  25 | Jan 28 | III+ | Petri dish + LYSIS'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A photograph annotation or analysis report that identifies which Petri dish drop shows lysis.
+  falsifiable_by_ru: Аннотация снимка или отчёт анализа, указывающие, в какой капле чашки Петри виден лизис.
+  alternatives_en:
+  - Lysis is judged from the time-ordered photographs by the analysis reports, and the session log simply does not repeat it.
+  alternatives_ru:
+  - Лизис определён по снимкам во времени в аналитических отчётах, а журнал сессии его просто не повторяет.
+  assumptions_en:
+  - The log is meant to be complete about visible findings.
+  assumptions_ru:
+  - Журнал задуман полным в части видимых находок.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d03-protocol-times
+  claim_en: 'Donor 03 (2026-01-29): blood collected 21:17:30 - 21:21:30 into 4 tubes, centrifuged 21:22:10 - 21:28:00 at 2000 rpm for 5 min, irradiated 21:35:10 - 22:43:32 (about 68 min).'
+  claim_ru: 'Донор 03 (29.01.2026): кровь взята с 21:17:30 до 21:21:30 в 4 пробирки, центрифугирована с 21:22:10 до 21:28:00 при 2000 об/мин 5 мин, облучение с 21:35:10 до 22:43:32 (около 68 мин).'
+  type: method
+  polarity: positive
+  scope_en: Donor 03, one session
+  scope_ru: Донор 03, одна сессия
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-donor-03-session
+    locator: original_research/data/patient-03/en/README.md:13
+    quote: '- **Blood collection:** 21:17:30 — 21:21:30 (4 test tubes)'
+    relation: supports
+  - source: exp-donor-03-session
+    locator: original_research/data/patient-03/en/README.md:14
+    quote: '- **Centrifugation:** 21:22:10 — 21:28:00 (2000 rpm, 5 min)'
+    relation: supports
+  - source: exp-donor-03-session
+    locator: original_research/data/patient-03/en/README.md:15
+    quote: '- **Irradiation:** 21:35:10 — 22:43:32'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d03-rapid-coagulation
+  claim_en: For donor 03 the log states that the plasma samples coagulated rapidly, with initial clots visible from the moment of pouring.
+  claim_ru: Для донора 03 журнал сообщает, что образцы плазмы быстро свернулись, начальные сгустки были видны с момента переливания.
+  type: observation
+  polarity: positive
+  scope_en: Donor 03 (blood group IV-), all samples; no per-arm breakdown
+  scope_ru: Донор 03 (группа крови IV-), все образцы; разбивки по группам нет
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-donor-03-session
+    locator: original_research/data/patient-03/en/README.md:91
+    quote: 'Note: plasma samples coagulated rapidly; initial clots were visible from the moment of pouring.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Photographs of control tubes of donor 03 without clots at pouring time; or a coagulation assay on the donor's plasma showing normal clotting time.
+  falsifiable_by_ru: Снимки контрольных пробирок донора 03 без сгустков в момент переливания; или коагулограмма плазмы донора с нормальным временем свёртывания.
+  alternatives_en:
+  - Clotting at pouring points to a donor-specific coagulability or to handling before exposure (delay, temperature, anticoagulant) rather than to the field.
+  - With EDTA as the stated anticoagulant, spontaneous clots before exposure indicate an anticoagulant or tube problem.
+  alternatives_ru:
+  - Свёртывание при переливании указывает на свойства донора или на обращение до облучения (задержка, температура, антикоагулянт), а не на поле.
+  - Если антикоагулянт - ЭДТА, спонтанные сгустки до облучения указывают на проблему с антикоагулянтом или пробиркой.
+  assumptions_en:
+  - Pouring happened before or independently of exposure.
+  assumptions_ru:
+  - Переливание шло до облучения или независимо от него.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d03-sample-data-missing
+  claim_en: Donor 03 sample table gives 'no data' for volume and collection time of all four samples.
+  claim_ru: В таблице образцов донора 03 объём и время забора всех четырёх образцов указаны как «no data».
+  type: observation
+  polarity: negative
+  scope_en: Donor 03 log
+  scope_ru: Журнал донора 03
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-donor-03-session
+    locator: original_research/data/patient-03/en/README.md:20
+    quote: '| 0.3.1 | Control | Control 1 | no data | no data |'
+    relation: supports
+  - source: exp-donor-03-session
+    locator: original_research/data/patient-03/en/README.md:23
+    quote: '| 21.3.1 | Sample | Sample 2 | no data | no data |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d04-protocol-times-gaps
+  claim_en: 'Donor 04 (2026-01-30): blood collection time is recorded as ''no data''; centrifugation 16:00:40 - 16:06:02 at 2000 rpm for 5 min; irradiation 16:13:41 - 17:47:32 (about 94 min).'
+  claim_ru: 'Донор 04 (30.01.2026): время забора крови - «no data»; центрифугирование с 16:00:40 до 16:06:02 при 2000 об/мин 5 мин; облучение с 16:13:41 до 17:47:32 (около 94 мин).'
+  type: method
+  polarity: positive
+  scope_en: Donor 04, one session
+  scope_ru: Донор 04, одна сессия
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-donor-04-session
+    locator: original_research/data/patient-04/en/README.md:13
+    quote: '- **Blood collection:** no data'
+    relation: supports
+  - source: exp-donor-04-session
+    locator: original_research/data/patient-04/en/README.md:14
+    quote: '- **Centrifugation:** 16:00:40 — 16:06:02 (2000 rpm, 5 min)'
+    relation: supports
+  - source: exp-donor-04-session
+    locator: original_research/data/patient-04/en/README.md:15
+    quote: '- **Irradiation:** 16:13:41 — 17:47:32'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d04-photos-inside-irradiation
+  claim_en: All four donor 04 photographs have EXIF times 17:36:05 - 17:39:01, which is before the recorded end of irradiation at 17:47:32; they were either taken while the tubes were still exposed or the camera clock or the irradiation time is wrong.
+  claim_ru: Все четыре снимка донора 04 имеют время EXIF 17:36:05-17:39:01, то есть раньше записанного конца облучения в 17:47:32; их сделали, пока пробирки ещё облучались, либо неверны часы камеры или время облучения.
+  type: observation
+  polarity: negative
+  scope_en: Donor 04 photographs
+  scope_ru: Снимки донора 04
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: exp-donor-04-session
+    locator: original_research/data/patient-04/en/README.md:28
+    quote: '| `photos/original/IMG_3307.HEIC` | 2026-01-30 17:36:05 (+02:00) |'
+    relation: supports
+  - source: exp-donor-04-session
+    locator: original_research/data/patient-04/en/README.md:31
+    quote: '| `photos/original/IMG_3310.HEIC` | 2026-01-30 17:39:01 (+02:00) |'
+    relation: supports
+  - source: exp-donor-04-session
+    locator: original_research/data/patient-04/en/README.md:15
+    quote: '- **Irradiation:** 16:13:41 — 17:47:32'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A device log showing irradiation ended before 17:36, or a camera clock offset documented for that day.
+  falsifiable_by_ru: Журнал устройства, показывающий конец облучения до 17:36, или документированный сдвиг часов камеры в тот день.
+  alternatives_en:
+  - Camera clock offset.
+  - Irradiation end time was written down late.
+  - Photographs were taken with the tubes briefly removed from the field.
+  alternatives_ru:
+  - Сдвиг часов камеры.
+  - Время конца облучения записано с опозданием.
+  - Снимки сделаны при кратком извлечении пробирок из поля.
+  assumptions_en:
+  - EXIF times are correct and the irradiation log is correct; both cannot hold.
+  assumptions_ru:
+  - Времена EXIF верны и журнал облучения верен; оба сразу верными быть не могут.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d04-ch21-no-clots
+  claim_en: In donor 04 only the channel 21 tube (21.4.1) is described as 'translucent, no clots'; the control (0.4.1) and channel 19 (19.4.1) tubes are described as translucent + clots.
+  claim_ru: У донора 04 только пробирка канала 21 (21.4.1) описана как «translucent, no clots»; контрольная (0.4.1) и канала 19 (19.4.1) - как «translucent + clots».
+  type: observation
+  polarity: positive
+  scope_en: Donor 04 (blood group IV+), one tube per arm, one photograph per tube, visual description
+  scope_ru: Донор 04 (группа крови IV+), по одной пробирке на группу, по одному снимку на пробирку, визуальное описание
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-donor-04-session
+    locator: original_research/data/patient-04/en/README.md:46
+    quote: '| `IMG_3309.HEIC` | test tube on a lit surface, top-down view | 1 | light yellow uniform, translucent, no clots |'
+    relation: supports
+  - source: exp-donor-04-session
+    locator: original_research/data/patient-04/en/README.md:44
+    quote: '| `IMG_3307.HEIC` | test tube on a lit surface, top-down view | 1 | light yellow with a darker zone in the center, translucent + clots |'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 1
+    p: null
+  falsifiable_by_en: A second donor or repeat tube of channel 21 that shows clots in the same time window; one donor with one tube per arm cannot separate a field effect from tube-to-tube variation.
+  falsifiable_by_ru: Второй донор или повторная пробирка канала 21 со сгустками в то же время; один донор с одной пробиркой на группу не отделяет эффект поля от вариации между пробирками.
+  alternatives_en:
+  - Tube-to-tube variation in clotting.
+  - Lighting from above hides small clots in the photograph of 21.4.1.
+  alternatives_ru:
+  - Вариация свёртывания между пробирками.
+  - Освещение сверху скрывает мелкие сгустки на снимке 21.4.1.
+  assumptions_en:
+  - The three photographs were taken under the same conditions at the same time point.
+  assumptions_ru:
+  - Три снимка сделаны в одинаковых условиях в один момент.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d05-protocol-gaps
+  claim_en: 'Donor 05 (2026-01-31, night session): blood group, blood collection and centrifugation are recorded as ''no data''; irradiation start is ''no data'' and its end is 01:21:41.'
+  claim_ru: 'Донор 05 (31.01.2026, ночная сессия): группа крови, время забора и центрифугирование указаны как «no data»; начало облучения - «no data», конец - 01:21:41.'
+  type: observation
+  polarity: negative
+  scope_en: Donor 05 log
+  scope_ru: Журнал донора 05
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-donor-05-session
+    locator: original_research/data/patient-05/en/README.md:12
+    quote: '- **Blood group:** no data'
+    relation: supports
+  - source: exp-donor-05-session
+    locator: original_research/data/patient-05/en/README.md:14
+    quote: '- **Centrifugation:** no data'
+    relation: supports
+  - source: exp-donor-05-session
+    locator: original_research/data/patient-05/en/README.md:15
+    quote: '- **Irradiation:** no data — 01:21:41'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d05-three-samples-no-replicate
+  claim_en: Donor 05 has three samples (one control, one channel 19, one channel 21; 1.5 ml each), with no second control and no replicate per arm.
+  claim_ru: У донора 05 три образца (контроль, канал 19, канал 21; по 1,5 мл) без второго контроля и без повторностей по группам.
+  type: observation
+  polarity: positive
+  scope_en: Donor 05
+  scope_ru: Донор 05
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-donor-05-session
+    locator: original_research/data/patient-05/en/README.md:20
+    quote: '| 0.5.1 | Control | Control 1 | 1.5 ml | no data |'
+    relation: supports
+  - source: exp-donor-05-session
+    locator: original_research/data/patient-05/en/README.md:22
+    quote: '| 21.5.1 | Sample | Sample 2 | 1.5 ml | no data |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d05-photos-after-irradiation-end
+  claim_en: Donor 05 photographs are time-stamped 01:37:50 - 01:47:10, 16 to 26 minutes after the recorded end of irradiation at 01:21:41, and the three Petri dish photographs (19.5.1, 0.5.1, 21.5.1) were taken at 01:46:59 - 01:47:10.
+  claim_ru: Снимки донора 05 имеют время 01:37:50-01:47:10, то есть через 16-26 минут после записанного конца облучения в 01:21:41, а три снимка чашек Петри (19.5.1, 0.5.1, 21.5.1) сделаны в 01:46:59-01:47:10.
+  type: observation
+  polarity: positive
+  scope_en: Donor 05 photographs
+  scope_ru: Снимки донора 05
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: exp-donor-05-session
+    locator: original_research/data/patient-05/en/README.md:30
+    quote: '| `photos/original/IMG_3315.HEIC` | 2026-01-31 01:46:59 (+02:00) | protocol_part-01.pdf | 6 | 19.5.1 |'
+    relation: supports
+  - source: exp-donor-05-session
+    locator: original_research/data/patient-05/en/README.md:36
+    quote: '| `photos/original/IMG_3321.HEIC` | 2026-01-31 01:47:10 (+02:00) | protocol_part-01.pdf | 12 | 21.5.1 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d05-plasma-turbid-clots
+  claim_en: In donor 05 the three Petri dish photographs of 19.5.1, 0.5.1 and 21.5.1 are described with the same wording for the control and channel 21 ('pale yellow / greenish-yellow, turbid + clots') and a near-identical wording for channel 19, so no arm difference is described.
+  claim_ru: У донора 05 три снимка чашек Петри 19.5.1, 0.5.1 и 21.5.1 описаны одинаковыми словами для контроля и канала 21 («pale yellow / greenish-yellow, turbid + clots») и почти теми же словами для канала 19, то есть различия между группами не описаны.
+  type: null-result
+  polarity: negative
+  scope_en: Donor 05, one Petri dish per arm, visual description
+  scope_ru: Донор 05, по одной чашке Петри на группу, визуальное описание
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-donor-05-session
+    locator: original_research/data/patient-05/en/README.md:61
+    quote: '| `IMG_3318.HEIC` | Petri dish on dark surface, top-down view | 1 | pale yellow / greenish-yellow, turbid + clots |'
+    relation: supports
+  - source: exp-donor-05-session
+    locator: original_research/data/patient-05/en/README.md:64
+    quote: '| `IMG_3321.HEIC` | Petri dish on dark surface, top-down view | 1 | pale yellow / greenish-yellow, turbid + clots |'
+    relation: supports
+  - source: exp-donor-05-session
+    locator: original_research/data/patient-05/en/README.md:58
+    quote: '| `IMG_3315.HEIC` | Petri dish on dark surface, top-down view | 1 | pale yellow / yellowish-greenish, turbid + clots |'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A blinded quantitative image analysis of the three dishes that separates the arms.
+  falsifiable_by_ru: Слепой количественный анализ изображений трёх чашек, различающий группы.
+  alternatives_en:
+  - Free-text descriptions are too coarse to show an arm effect that a quantitative metric would find.
+  alternatives_ru:
+  - Свободные описания слишком грубы, чтобы показать эффект, который нашла бы количественная метрика.
+  assumptions_en:
+  - The description was written per image without comparing across arms.
+  assumptions_ru:
+  - Описание писалось по каждому снимку отдельно, без сравнения между группами.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d06-protocol-gaps-and-samples
+  claim_en: 'Donor 06 (2026-02-01, blood group I+): blood collection and centrifugation are ''no data'', irradiation end is 22:17:03 with no start; there are six samples (two controls, two channel 19, two channel 21) of 1 ml and 1.5 ml.'
+  claim_ru: 'Донор 06 (01.02.2026, группа крови I+): забор и центрифугирование - «no data», конец облучения 22:17:03 без начала; шесть образцов (два контроля, два канала 19, два канала 21) объёмом 1 мл и 1,5 мл.'
+  type: observation
+  polarity: positive
+  scope_en: Donor 06 log
+  scope_ru: Журнал донора 06
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-donor-06-session
+    locator: original_research/data/patient-06/en/README.md:15
+    quote: '- **Irradiation:** no data — 22:17:03'
+    relation: supports
+  - source: exp-donor-06-session
+    locator: original_research/data/patient-06/en/README.md:24
+    quote: '| 19.6.2 | Sample | Sample 3 | 1.5 ml | no data |'
+    relation: supports
+  - source: exp-donor-06-session
+    locator: original_research/data/patient-06/en/README.md:13
+    quote: '- **Blood collection:** no data'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d06-three-photos
+  claim_en: Donor 06 is documented by only three photographs, taken 22:25:48 - 22:29:11, about 9 - 12 minutes after the recorded irradiation end (22:17:03), and the plasma in the six-tube photograph is described as ranging 'from clear to pale yellow'.
+  claim_ru: Донор 06 задокументирован лишь тремя фотографиями, снятыми в 22:25:48-22:29:11, примерно через 9-12 минут после записанного конца облучения (22:17:03); плазма на снимке шести пробирок описана как «от прозрачной до бледно-жёлтой».
+  type: observation
+  polarity: positive
+  scope_en: Donor 06 photographs
+  scope_ru: Снимки донора 06
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: exp-donor-06-session
+    locator: original_research/data/patient-06/en/README.md:32
+    quote: '| `photos/original/IMG_3325.HEIC` | 2026-02-01 22:25:48 (+02:00) |'
+    relation: supports
+  - source: exp-donor-06-session
+    locator: original_research/data/patient-06/en/README.md:45
+    quote: six test tubes horizontal on light surface, top-down view | 6 | from clear to pale yellow
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d07-protocol-times
+  claim_en: 'Donor 07 (2026-02-07): blood collected 19:57:47 - 20:03:17 into 4 tubes, centrifuged 20:03:45 - 20:09:15 at 2000 rpm for 5 min, irradiated 20:15:10 - 21:36:07 (about 81 min); blood group is ''no data''.'
+  claim_ru: 'Донор 07 (07.02.2026): кровь взята с 19:57:47 до 20:03:17 в 4 пробирки, центрифугирована с 20:03:45 до 20:09:15 при 2000 об/мин 5 мин, облучение с 20:15:10 до 21:36:07 (около 81 мин); группа крови - «no data».'
+  type: method
+  polarity: positive
+  scope_en: Donor 07, one session
+  scope_ru: Донор 07, одна сессия
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-donor-07-session
+    locator: original_research/data/patient-07/en/README.md:13
+    quote: '- **Blood collection:** 19:57:47 — 20:03:17 (4 test tubes)'
+    relation: supports
+  - source: exp-donor-07-session
+    locator: original_research/data/patient-07/en/README.md:14
+    quote: '- **Centrifugation:** 20:03:45 — 20:09:15 (2000 rpm, 5 min)'
+    relation: supports
+  - source: exp-donor-07-session
+    locator: original_research/data/patient-07/en/README.md:15
+    quote: '- **Irradiation:** 20:15:10 — 21:36:07'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d07-photos-inside-irradiation
+  claim_en: Four donor 07 photographs (IMG_3353-3356, EXIF 20:30:48 - 20:34:35) fall inside the recorded irradiation window 20:15:10 - 21:36:07, and the last of them shows channel 19 and 21 tubes together.
+  claim_ru: Четыре снимка донора 07 (IMG_3353-3356, EXIF 20:30:48-20:34:35) попадают в записанное окно облучения 20:15:10-21:36:07, причём последний показывает вместе пробирки каналов 19 и 21.
+  type: observation
+  polarity: negative
+  scope_en: Donor 07 photographs
+  scope_ru: Снимки донора 07
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: exp-donor-07-session
+    locator: original_research/data/patient-07/en/README.md:56
+    quote: '| `photos/original/IMG_3353.HEIC` | 2026-02-07 20:30:48 (+02:00) |'
+    relation: supports
+  - source: exp-donor-07-session
+    locator: original_research/data/patient-07/en/README.md:59
+    quote: '| `photos/original/IMG_3356.HEIC` | 2026-02-07 20:34:35 (+02:00) | protocol_part-02.pdf | 16 | Left/bottom 19, right/top 21 |'
+    relation: supports
+  - source: exp-donor-07-session
+    locator: original_research/data/patient-07/en/README.md:15
+    quote: '- **Irradiation:** 20:15:10 — 21:36:07'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: An exposure device log showing the tubes were out of the field at 20:30 - 20:35, or a documented camera clock offset.
+  falsifiable_by_ru: Журнал установки облучения, показывающий, что пробирки были вне поля в 20:30-20:35, или документированный сдвиг часов камеры.
+  alternatives_en:
+  - Tubes were briefly taken out for photography.
+  - Camera clock offset.
+  - Irradiation times were noted for a different tube set.
+  alternatives_ru:
+  - Пробирки на время съёмки кратко извлекали.
+  - Сдвиг часов камеры.
+  - Время облучения записано для другого набора пробирок.
+  assumptions_en:
+  - EXIF times are correct.
+  assumptions_ru:
+  - Времена EXIF верны.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d07-sample-times-before-irradiation
+  claim_en: Donor 07 sample collection times (20:09:59 - 20:11:56) precede the recorded irradiation start (20:15:10) in the same way as in donors 01 and 02.
+  claim_ru: Время забора образцов донора 07 (20:09:59-20:11:56) предшествует записанному началу облучения (20:15:10), как и у доноров 01 и 02.
+  type: observation
+  polarity: positive
+  scope_en: Donor 07 log
+  scope_ru: Журнал донора 07
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-donor-07-session
+    locator: original_research/data/patient-07/en/README.md:22
+    quote: '| 19.7.1 | Sample | Sample 1 | 1.5 ml | 20:10:15 |'
+    relation: supports
+  - source: exp-donor-07-session
+    locator: original_research/data/patient-07/en/README.md:21
+    quote: '| 0.7.2 | Control | Control 2 | 1.5 ml | 20:09:59 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d07-clear-no-clot-tubes
+  claim_en: Donor 07 has two photographs described as 'bright yellow, rich; clear' without clots (IMG_3341 and IMG_3347), with EXIF times 20:07:48 and 20:09:55, while 28 of 30 photographs are described as 'translucent + clots'.
+  claim_ru: У донора 07 два снимка описаны как «bright yellow, rich; clear» без сгустков (IMG_3341 и IMG_3347), с временем EXIF 20:07:48 и 20:09:55, тогда как 28 из 30 снимков описаны как «translucent + clots».
+  type: observation
+  polarity: positive
+  scope_en: Donor 07 descriptions; the arm of each photograph is not stated in the description table
+  scope_ru: Донор 07, описания; группа на каждом снимке в таблице описаний не указана
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: exp-donor-07-session
+    locator: original_research/data/patient-07/en/README.md:112
+    quote: '| IMG_3341.HEIC | Test tube with plasma, vertical, laboratory setting in background | 1 | bright yellow, rich; clear |'
+    relation: supports
+  - source: exp-donor-07-session
+    locator: original_research/data/patient-07/en/README.md:118
+    quote: '| IMG_3347.HEIC | Test tube with plasma, held vertically, equipment and wires in background | 1 | bright yellow, rich; clear |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  alternatives_en:
+  - '''Clear'' versus ''translucent + clots'' is a subjective annotation by one reader; the photographs were not rated blind.'
+  alternatives_ru:
+  - «Clear» и «translucent + clots» - субъективная аннотация одного читателя; снимки не оценивались вслепую.
+  assumptions_en:
+  - IMG_3341 and IMG_3347 are control tubes, as their EXIF times and PDF pages suggest.
+  assumptions_ru:
+  - IMG_3341 и IMG_3347 - контрольные пробирки, как указывают их время EXIF и страницы PDF.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d07-photos-count-30
+  claim_en: Donor 07 is the largest session with 30 photographs of 6 samples; donor 06 is the smallest with 3.
+  claim_ru: 'Донор 07 - крупнейшая сессия: 30 фотографий 6 образцов; донор 06 - наименьшая: 3 фотографии.'
+  type: observation
+  polarity: positive
+  scope_en: Donors 06 and 07
+  scope_ru: Доноры 06 и 07
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: exp-donor-07-session
+    locator: original_research/data/README.md:105
+    quote: '| 7 | **Patient 07** |  30 | Feb 07 | — | Largest dataset'
+    relation: supports
+  - source: exp-donor-06-session
+    locator: original_research/data/README.md:104
+    quote: '| 6 | **Patient 06** |  3 | Feb 01 | I+ | Smallest dataset'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-d-design-unbalanced
+  claim_en: 'Donor sessions are not uniform in design: donors 01, 03 and 04 have four samples, donor 05 has three, donors 02, 06 and 07 have six; centrifugation is recorded only for donors 01-04 and 07.'
+  claim_ru: 'Сессии доноров неоднородны по дизайну: у доноров 01, 03 и 04 по четыре образца, у донора 05 - три, у доноров 02, 06 и 07 - шесть; центрифугирование записано только для доноров 01-04 и 07.'
+  type: observation
+  polarity: negative
+  scope_en: All seven donors
+  scope_ru: Все семь доноров
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: exp-donor-04-session
+    locator: original_research/data/patient-04/en/README.md:23
+    quote: '| 21.4.1 | Sample | Sample 2 | no data | no data |'
+    relation: supports
+  - source: exp-donor-05-session
+    locator: original_research/data/patient-05/en/README.md:22
+    quote: '| 21.5.1 | Sample | Sample 2 | 1.5 ml | no data |'
+    relation: supports
+  - source: exp-donor-06-session
+    locator: original_research/data/patient-06/en/README.md:25
+    quote: '| 21.6.2 | Sample | Sample 4 | 1.5 ml | no data |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  alternatives_en:
+  - The varying design reflects an exploratory pilot, not a protocol deviation.
+  alternatives_ru:
+  - Разный дизайн отражает разведочный пилот, а не отклонение от протокола.
+  assumptions_en:
+  - Pooled means in the hub weight donors by photograph count or sample count; the hub does not say which.
+  assumptions_ru:
+  - Общие средние в хабе взвешивают доноров по числу снимков или образцов; хаб не говорит, как именно.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-i3-screening-age
+  claim_en: The plasma protocol requires donors to be aged 18-65.
+  claim_ru: Протокол плазмы требует, чтобы доноры были в возрасте 18-65 лет.
+  type: method
+  polarity: positive
+  scope_en: Donor inclusion criterion in the protocol
+  scope_ru: Критерий включения доноров в протоколе
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: issue-3-plasma-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:31
+    quote: '- Age 18-65 / Возраст 18-65'
+    relation: supports
+  - source: issue-3-plasma-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:31
+    quote: Возраст 18-65
+    relation: supports
+    quote_lang: ru
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A donor record showing an age outside 18-65; the donor logs hold no age.
+  falsifiable_by_ru: Запись донора с возрастом вне 18-65; в журналах доноров возраст не указан.
+  alternatives_en:
+  - The criterion is stated but not checked.
+  alternatives_ru:
+  - Критерий заявлен, но не проверялся.
+  assumptions_en:
+  - Donors were screened as the protocol says.
+  assumptions_ru:
+  - Доноров отбирали так, как сказано в протоколе.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-i3-screening-antibiotics
+  claim_en: The plasma protocol excludes donors who took antibiotics in the last 14 days.
+  claim_ru: Протокол плазмы исключает доноров, принимавших антибиотики в последние 14 дней.
+  type: method
+  polarity: positive
+  scope_en: Donor exclusion criterion; no donor log records antibiotic status
+  scope_ru: Критерий исключения доноров; ни один журнал донора не фиксирует приём антибиотиков
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: issue-3-plasma-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:32
+    quote: '- No antibiotics in last 14 days / Нет антибиотиков в последние 14 дней'
+    relation: supports
+  - source: issue-3-plasma-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:32
+    quote: Нет антибиотиков в последние 14 дней
+    relation: supports
+    quote_lang: ru
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A donor with antibiotic use in the window; the seven donor logs contain no screening record that could confirm or refute it.
+  falsifiable_by_ru: Донор с приёмом антибиотиков в этом окне; семь журналов доноров не содержат записи скрининга, которая могла бы подтвердить или опровергнуть критерий.
+  alternatives_en:
+  - The criterion is a template line and was not applied to these seven donors.
+  alternatives_ru:
+  - Критерий - шаблонная строка и к этим семи донорам не применялся.
+  assumptions_en:
+  - Screening forms exist outside this repository.
+  assumptions_ru:
+  - Анкеты скрининга существуют вне этого репозитория.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-i3-screening-consent
+  claim_en: The plasma protocol requires a signed informed consent from every donor.
+  claim_ru: Протокол плазмы требует подписанного информированного согласия каждого донора.
+  type: method
+  polarity: positive
+  scope_en: Consent requirement; no donor log records that consent was obtained, and no ethics approval is cited in the files read
+  scope_ru: Требование согласия; ни один журнал донора не фиксирует получение согласия, а одобрение этического комитета в прочитанных файлах не упомянуто
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: issue-3-plasma-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:33
+    quote: '- Signed informed consent / Подписанное информированное согласие'
+    relation: supports
+  - source: issue-3-plasma-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:33
+    quote: Подписанное информированное согласие
+    relation: supports
+    quote_lang: ru
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A donor without a signed consent form; the consent forms themselves, which are not in the repository, would confirm the claim.
+  falsifiable_by_ru: Донор без подписанного согласия; сами формы согласия, которых нет в репозитории, подтвердили бы утверждение.
+  alternatives_en:
+  - Consent was given orally or collected by another body, and the protocol line describes a plan.
+  alternatives_ru:
+  - Согласие было устным или собиралось другой организацией, а строка протокола описывает план.
+  assumptions_en:
+  - The signed forms are kept elsewhere and could be shown to a reviewer.
+  assumptions_ru:
+  - Подписанные формы хранятся в другом месте и могут быть показаны рецензенту.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-i3-blood-collection-edta
+  claim_en: The plasma protocol collects 20 ml of blood per donor into EDTA tubes, 4 tubes per donor by standard venipuncture.
+  claim_ru: Протокол плазмы предписывает брать 20 мл крови на донора в пробирки с ЭДТА, по 4 пробирки на донора, стандартной венепункцией.
+  type: method
+  polarity: positive
+  scope_en: Protocol step 2; the donor logs confirm 4 tubes per donor in 4 of 7 sessions and name no anticoagulant
+  scope_ru: Шаг 2 протокола; журналы доноров подтверждают 4 пробирки на донора в 4 из 7 сессий и не называют антикоагулянт
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: issue-3-plasma-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:36
+    quote: '- 20ml per donor, EDTA tubes / 20мл на донора, пробирки ЭДТА'
+    relation: supports
+  - source: issue-3-plasma-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:38
+    quote: '- 4 tubes per donor / 4 пробирки на донора'
+    relation: supports
+  - source: exp-donor-01-session
+    locator: original_research/data/patient-01/en/README.md:13
+    quote: '- **Blood collection:** 18:56:10 — 18:59:59 (4 test tubes)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: The anticoagulant on the tube labels or the purchase record; if sodium citrate or none was used, the EDTA line is wrong.
+  falsifiable_by_ru: Антикоагулянт на этикетках пробирок или в закупочных документах; если использовали цитрат натрия или ничего, строка про ЭДТА неверна.
+  alternatives_en:
+  - EDTA binds calcium and stops normal clot formation, so visible fibrin clots and PT/APTT assays (step 7) are hard to reconcile with EDTA plasma; the tubes may have been citrate or serum tubes, or the clots may be precipitates, not fibrin.
+  alternatives_ru:
+  - ЭДТА связывает кальций и блокирует нормальное образование сгустка, поэтому видимые фибриновые сгустки и ПВ/АЧТВ (шаг 7) плохо согласуются с плазмой на ЭДТА; пробирки могли быть цитратными или сывороточными, либо «сгустки» - осадок, а не фибрин.
+  assumptions_en:
+  - The protocol line describes the tubes actually used.
+  assumptions_ru:
+  - Строка протокола описывает фактически использованные пробирки.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-i3-centrifugation-conflict
+  claim_en: The plasma protocol prescribes centrifugation at 3000 rpm for 10 min, but the donor logs of donors 01, 02, 03, 04 and 07 record 2000 rpm for 5 min.
+  claim_ru: Протокол плазмы предписывает центрифугирование при 3000 об/мин 10 мин, но журналы доноров 01, 02, 03, 04 и 07 фиксируют 2000 об/мин 5 мин.
+  type: observation
+  polarity: negative
+  scope_en: Protocol against five donor logs
+  scope_ru: Протокол в сравнении с пятью журналами доноров
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: issue-3-plasma-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:41
+    quote: '- Centrifugation 3000rpm, 10min / Центрифугирование 3000об/мин, 10мин'
+    relation: supports
+  - source: exp-donor-01-session
+    locator: original_research/data/patient-01/en/README.md:14
+    quote: '- **Centrifugation:** 19:00:30 — 19:06:10 (2000 rpm, 5 min)'
+    relation: undermines
+  - source: exp-donor-07-session
+    locator: original_research/data/patient-07/en/README.md:14
+    quote: '- **Centrifugation:** 20:03:45 — 20:09:15 (2000 rpm, 5 min)'
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A protocol version history showing 3000 rpm / 10 min was a later plan; or a centrifuge log showing 3000 rpm.
+  falsifiable_by_ru: История версий протокола, показывающая, что 3000 об/мин / 10 мин - более поздний план; или журнал центрифуги с 3000 об/мин.
+  alternatives_en:
+  - The issue text was written afterwards from a template and the logs are the true record.
+  - The centrifuge used 2000 rpm by its settings and the protocol line is an error.
+  alternatives_ru:
+  - Текст задачи написан позже по шаблону, а истинная запись - в журналах.
+  - Центрифуга была выставлена на 2000 об/мин, а строка протокола ошибочна.
+  assumptions_en:
+  - The logs record what was run.
+  assumptions_ru:
+  - Журналы фиксируют то, что реально выполнено.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-i3-exposure-duration-conflict
+  claim_en: The plasma protocol prescribes 30 minutes of exposure for channels 19 and 21, but donor logs record irradiation windows of about 68 to 94 minutes (donors 01-04, 07).
+  claim_ru: Протокол плазмы предписывает по 30 минут экспозиции для каналов 19 и 21, но журналы доноров фиксируют окна облучения около 68-94 минут (доноры 01-04, 07).
+  type: observation
+  polarity: negative
+  scope_en: Protocol against five donor logs
+  scope_ru: Протокол в сравнении с пятью журналами доноров
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: issue-3-plasma-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:52
+    quote: '- Channel 19: 30 minutes (time acceleration) / Канал 19: 30 минут (ускорение времени)'
+    relation: supports
+  - source: exp-donor-04-session
+    locator: original_research/data/patient-04/en/README.md:15
+    quote: '- **Irradiation:** 16:13:41 — 17:47:32'
+    relation: undermines
+  - source: exp-donor-03-session
+    locator: original_research/data/patient-03/en/README.md:15
+    quote: '- **Irradiation:** 21:35:10 — 22:43:32'
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A device log showing each channel ran 30 min inside the longer window, for example a sequential schedule; the logs give one window per donor without per-channel times.
+  falsifiable_by_ru: Журнал установки, показывающий, что каждый канал работал 30 минут внутри более длинного окна, например по очереди; журналы дают одно окно на донора без времён по каналам.
+  alternatives_en:
+  - The logged window covers setup, the 30 min exposure and wait time.
+  - Both channels ran in parallel for the full window, and the protocol is outdated.
+  alternatives_ru:
+  - Записанное окно включает подготовку, 30 минут экспозиции и ожидание.
+  - Оба канала работали параллельно всё окно, а протокол устарел.
+  assumptions_en:
+  - '''Irradiation'' in the logs means the field was on for the tubes.'
+  assumptions_ru:
+  - «Irradiation» в журналах означает, что поле действовало на пробирки.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-i3-channel-time-claim
+  claim_en: The protocol states that channel 19 accelerates time and channel 21 decelerates time for the exposed plasma.
+  claim_ru: Протокол утверждает, что канал 19 ускоряет время, а канал 21 замедляет время для облучаемой плазмы.
+  type: mechanism
+  polarity: positive
+  scope_en: Foundational premise of the study; stated, not measured in the files read
+  scope_ru: Базовая посылка исследования; заявлена, но в прочитанных файлах не измерена
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: issue-3-plasma-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:53
+    quote: '- Channel 21: 30 minutes (time deceleration) / Канал 21: 30 минут (замедление времени)'
+    relation: supports
+  - source: issue-3-plasma-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:52
+    quote: 'Канал 19: 30 минут (ускорение времени)'
+    relation: supports
+    quote_lang: ru
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A physical clock or chemical-kinetics probe (for example a known reaction rate) placed with the plasma that runs at the same rate in channel 19, channel 21 and control; or any quantitative time-dilation reading that is zero.
+  falsifiable_by_ru: Физические часы или проба кинетики реакции с известной скоростью, помещённые рядом с плазмой, идут одинаково в канале 19, канале 21 и контроле; либо любое количественное измерение замедления времени, равное нулю.
+  alternatives_en:
+  - Observed differences come from handling, position or photograph conditions and not from any change of time rate.
+  - The labels 'acceleration' and 'deceleration' are names of the two channel settings and carry no physical claim.
+  alternatives_ru:
+  - Наблюдаемые различия вызваны обращением, положением или условиями съёмки, а не изменением хода времени.
+  - Слова «ускорение» и «замедление» - названия двух настроек канала и не несут физического утверждения.
+  assumptions_en:
+  - The emitter channels produce a field that acts on blood plasma in a tube at the stated distance.
+  assumptions_ru:
+  - Каналы излучателей создают поле, действующее на плазму в пробирке на заявленном расстоянии.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-i3-control-distance
+  claim_en: The protocol defines the unexposed control as tubes kept 1.5 m from the emitters, not as shielded tubes.
+  claim_ru: Протокол определяет необлучаемый контроль как пробирки, находящиеся в 1,5 м от излучателей, а не как экранированные пробирки.
+  type: method
+  polarity: positive
+  scope_en: Protocol step 5
+  scope_ru: Шаг 5 протокола
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: issue-3-plasma-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:54
+    quote: '- Control: 1.5m from emitters (no exposure) / Контроль: 1.5м от излучателей (без воздействия)'
+    relation: supports
+  - source: issue-3-plasma-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:54
+    quote: 'Контроль: 1.5м от излучателей (без воздействия)'
+    relation: supports
+    quote_lang: ru
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A field map showing non-zero field at 1.5 m; the files read give no field measurement at that distance.
+  falsifiable_by_ru: Карта поля с ненулевым полем на расстоянии 1,5 м; в прочитанных файлах измерений поля на этом расстоянии нет.
+  alternatives_en:
+  - Control tubes also receive some field at 1.5 m, so the contrast with treated tubes is understated.
+  - Control and treated tubes differ in position, light and temperature, not only in exposure.
+  alternatives_ru:
+  - Контрольные пробирки тоже получают часть поля на 1,5 м, и контраст с облучёнными занижен.
+  - Контрольные и облучаемые пробирки различаются положением, светом и температурой, а не только облучением.
+  assumptions_en:
+  - The field at 1.5 m is negligible.
+  assumptions_ru:
+  - Поле на 1,5 м пренебрежимо мало.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-i3-timelapse-vs-stills
+  claim_en: The protocol plans time-lapse imaging of 24-48 h at one frame per 5 minutes (smartphone, 4032x3024), but the dataset the hub describes is 101 still photographs taken at irregular times.
+  claim_ru: Протокол планирует покадровую съёмку 24-48 ч с частотой 1 кадр в 5 минут (смартфон, 4032x3024), а набор данных, который описывает хаб, - это 101 отдельная фотография, снятая в нерегулярные моменты.
+  type: observation
+  polarity: negative
+  scope_en: Protocol step 6 against the dataset totals
+  scope_ru: Шаг 6 протокола в сравнении с итогами набора данных
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: issue-3-plasma-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:58
+    quote: '- 1 frame per 5 minutes / 1 кадр в 5 минут'
+    relation: supports
+  - source: exp-photo-dataset
+    locator: original_research/data/README.md:22
+    quote: 101 images
+    relation: undermines
+  - source: issue-3-plasma-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:209
+    quote: '| **#6** |  TIME-LAPSE PHOTOGRAPHY SYSTEM'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  alternatives_en:
+  - Time-lapse frames exist but are stored outside this repository; issue 6 on time-lapse is still open in the same file.
+  alternatives_ru:
+  - Покадровые снимки существуют, но хранятся вне репозитория; задача 6 про съёмку в этом же файле всё ещё открыта.
+  assumptions_en:
+  - The hub totals count all photographs.
+  assumptions_ru:
+  - Итоги хаба учитывают все фотографии.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-i3-coagulation-assays-planned
+  claim_en: The protocol lists PT, APTT, fibrinogen, D-dimer and platelet count as analyses, but issue 5 on biochemical analysis integration is still open in the same file and none of the donor logs holds an assay value.
+  claim_ru: Протокол перечисляет ПВ, АЧТВ, фибриноген, D-димер и число тромбоцитов как анализы, но задача 5 об интеграции биохимии в этом же файле всё ещё открыта, а в журналах доноров нет ни одного значения анализа.
+  type: observation
+  polarity: negative
+  scope_en: Protocol steps 7-8 against issue status
+  scope_ru: Шаги 7-8 протокола в сравнении со статусом задач
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: issue-3-plasma-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:63
+    quote: '- Prothrombin Time (PT) / Протромбиновое Время (ПВ)'
+    relation: supports
+  - source: issue-3-plasma-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:210
+    quote: '| **#5** |  BIOCHEMICAL ANALYSIS INTEGRATION'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  alternatives_en:
+  - Assays were run and are kept in another repository (issue 5 would link them).
+  alternatives_ru:
+  - Анализы выполнены и хранятся в другом репозитории (задача 5 дала бы на них ссылку).
+  assumptions_en:
+  - Issue status 'Open' in the table is current.
+  assumptions_ru:
+  - Статус «Open» в таблице актуален.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-i3-blinding-and-llm-protocol
+  claim_en: The protocol specifies blinded analysis (samples labelled A/B/C), triple-run validation and a multi-provider analysis with 8 LLM and CV models, while issue 7 on the blind analysis protocol is listed as open.
+  claim_ru: Протокол задаёт слепой анализ (образцы A/B/C), тройную проверку и мультипровайдерный анализ с 8 LLM и CV-моделями, при этом задача 7 о протоколе ослепления указана как открытая.
+  type: method
+  polarity: positive
+  scope_en: Protocol step 9
+  scope_ru: Шаг 9 протокола
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: issue-3-plasma-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:73
+    quote: '- Blinded protocol (Sample A/B/C) / Слепой протокол (Образец A/B/C)'
+    relation: supports
+  - source: issue-3-plasma-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:75
+    quote: '- Multi-provider analysis (8 LLM + CV models)'
+    relation: supports
+  - source: issue-3-plasma-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:208
+    quote: '| **#7** |  BLIND ANALYSIS PROTOCOL'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A run log showing the A/B/C labels were assigned by a person who did not know the arms, and the raw triple-run outputs.
+  falsifiable_by_ru: Журнал запуска, показывающий, что метки A/B/C назначил человек, не знавший групп, и сырые выходы тройного прогона.
+  alternatives_en:
+  - Sample images carry arm information in filenames, labels or layout (captions such as 'Left 21, right 19, bottom 0' in donor 02), which defeats blinding.
+  alternatives_ru:
+  - Изображения несут информацию о группе в именах файлов, этикетках или расположении (подписи вроде «Left 21, right 19, bottom 0» у донора 02), что разрушает ослепление.
+  assumptions_en:
+  - Blinding was applied before the LLM and CV analyses reported in the hub.
+  assumptions_ru:
+  - Ослепление применено до LLM- и CV-анализов, о которых сообщает хаб.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-i3-statistics-plan
+  claim_en: The protocol plans ANOVA for group comparisons and t-tests for pairwise comparisons, with p < 0.05 counted as significant, and states no correction for multiple comparisons.
+  claim_ru: Протокол планирует ANOVA для сравнения групп и t-тесты для попарных сравнений, p < 0,05 считается значимым; поправка на множественные сравнения не указана.
+  type: method
+  polarity: positive
+  scope_en: Protocol step 10
+  scope_ru: Шаг 10 протокола
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: issue-3-plasma-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:78
+    quote: '- ANOVA for group comparisons / ANOVA для сравнения групп'
+    relation: supports
+  - source: issue-3-plasma-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:79
+    quote: '- T-tests for pairwise comparisons / T-тесты для попарных сравнений'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: An analysis plan with correction for multiple testing and a mixed model with donor as random effect, filed before the data.
+  falsifiable_by_ru: План анализа с поправкой на множественное тестирование и смешанной моделью с донором как случайным эффектом, поданный до получения данных.
+  alternatives_en:
+  - Photographs of the same donor are not independent, so plain ANOVA and t-tests overstate significance.
+  alternatives_ru:
+  - Снимки одного донора не независимы, поэтому обычные ANOVA и t-тесты завышают значимость.
+  assumptions_en:
+  - The planned tests were the ones used in the hub's p-values.
+  assumptions_ru:
+  - Планируемые тесты - те, что использованы для p-значений в хабе.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-i3-planned-30-donors
+  claim_en: The protocol file lists as open the plan to expand the donor base to 30 participants, so the 7 donors recorded are a partial sample.
+  claim_ru: Файл протокола указывает как открытый план расширить базу доноров до 30 участников, так что записанные 7 доноров - лишь часть выборки.
+  type: observation
+  polarity: positive
+  scope_en: Issue 4 in the issue table
+  scope_ru: Задача 4 в таблице задач
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: issue-3-plasma-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:211
+    quote: '| **#4** |  EXPAND DONOR BASE TO 30 PARTICIPANTS'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102
+- id: f-donor-sessions-i3-sample-volume
+  claim_en: The protocol sets a sample volume of 1-1.5 ml per tube, and the donor logs that record volumes use 1.0 ml and 1.5 ml.
+  claim_ru: Протокол задаёт объём образца 1-1,5 мл на пробирку, а журналы доноров с указанием объёмов используют 1,0 мл и 1,5 мл.
+  type: method
+  polarity: positive
+  scope_en: Protocol step 4 and donors 02, 05, 06, 07
+  scope_ru: Шаг 4 протокола и доноры 02, 05, 06, 07
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: issue-3-plasma-protocol
+    locator: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md:49
+    quote: '- Volume: 1-1.5ml per sample / Объём: 1-1.5мл на образец'
+    relation: supports
+  - source: exp-donor-02-session
+    locator: original_research/data/patient-02/en/README.md:20
+    quote: '| 0.2.1 | Control | Control 1 | 1.5 ml | 20:06:05 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0102

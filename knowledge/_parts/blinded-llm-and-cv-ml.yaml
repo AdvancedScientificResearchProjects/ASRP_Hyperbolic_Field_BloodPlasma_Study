@@ -1,0 +1,2481 @@
+- id: f-blinded-llm-and-cv-ml-resize-bug-512px
+  claim_en: Report versions 1.0-3.0 of the comparative LLM analysis used images wrongly downscaled to 512x512 px (a preprocessing bug); the original photos are 3024x4032, and all experiments except Mistral were re-run at full resolution.
+  claim_ru: В версиях 1.0-3.0 отчёта о сравнительном анализе LLM изображения по ошибке уменьшались до 512x512 px (ошибка предобработки); исходные фото 3024x4032, и все эксперименты, кроме Mistral, перезапущены в полном разрешении.
+  type: observation
+  polarity: negative
+  scope_en: Comparative LLM report v1.0-3.0 vs v4.0+; 101 photographs
+  scope_ru: Отчёт о сравнительном LLM-анализе v1.0-3.0 и v4.0+; 101 фото
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:9
+    quote: Versions 1.0–3.0 used images **downscaled to 512×512 px** — a preprocessing bug.
+    relation: supports
+  - source: guide-methods
+    locator: guide/METHODS.md:36
+    quote: Earlier report versions (1.0-3.0) were computed on images wrongly downscaled to 512×512 pixels; Mistral stayed at that size.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Run logs, image-loading code or API payload sizes of v1.0-3.0 showing the images were sent at 3024x4032 would refute the claim.
+  falsifiable_by_ru: Логи запусков, код загрузки или размеры API-запросов v1.0-3.0, показывающие отправку изображений 3024x4032, опровергли бы утверждение.
+  alternatives_en:
+  - Downscaling was intentional pre-processing to fit provider limits and was relabelled a bug after results changed.
+  alternatives_ru:
+  - Уменьшение было намеренной предобработкой под лимиты провайдеров и названо ошибкой уже после смены результатов.
+  assumptions_en:
+  - The report author correctly identified the cause of the earlier results.
+  assumptions_ru:
+  - Автор отчёта верно определил причину прежних результатов.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-mistral-stays-512px
+  claim_en: The Mistral (pixtral-large-2411) results stayed at 512 px because the free-tier rate limit prevented a full-resolution re-run, so provider comparisons mix two resolutions.
+  claim_ru: Результаты Mistral (pixtral-large-2411) остались на 512 px, потому что лимит бесплатного тарифа не позволил перезапуск в полном разрешении; сравнение провайдеров смешивает два разрешения.
+  type: observation
+  polarity: negative
+  scope_en: Mistral blinded and unblinded runs
+  scope_ru: Слепые и неслепые прогоны Mistral
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:9
+    quote: Mistral data remains at 512px (free-tier rate limit).
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:365
+    quote: 'Mixed resolution**: Mistral data uses 512px (v3.0); others use full 3024×4032.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A Mistral run at 3024x4032 giving the same ch19 rate would show resolution is not a confounder for this comparison.
+  falsifiable_by_ru: Прогон Mistral в 3024x4032 с той же долей ch19 показал бы, что разрешение не искажает это сравнение.
+  alternatives_en:
+  - Mistral tier placement reflects its 512 px input rather than model ability.
+  alternatives_ru:
+  - Положение Mistral в рейтинге отражает вход 512 px, а не способность модели.
+  assumptions_en:
+  - The report states Mistral resolution correctly.
+  assumptions_ru:
+  - Отчёт верно указывает разрешение Mistral.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-resolution-changes-results
+  claim_en: 'Re-running at full resolution changed provider results substantially: ch19 identification rose for Gemini (47.4% to 57.9%) and Perplexity (14.3% to 35.7%) and fell for GPT-5 comparative (31.6% to 26.3%) and Groq multi-tube (50.0% to 38.1%).'
+  claim_ru: 'Перезапуск в полном разрешении заметно изменил результаты: доля ch19 выросла у Gemini (47,4% до 57,9%) и Perplexity (14,3% до 35,7%) и снизилась у GPT-5 в сравнительном режиме (31,6% до 26,3%) и Groq в multi-tube (50,0% до 38,1%).'
+  type: observation
+  polarity: positive
+  scope_en: Blinded runs, 19 comparative sets and 22 multi-tube sets, one run per cell at 512 px
+  scope_ru: Слепые прогоны, 19 сравнительных и 22 multi-tube наборов, по одному прогону на ячейку при 512 px
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:247
+    quote: '| Comp. blinded | **Perplexity** | 14.3% | **35.7%** | **+21.4 pp** |'
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:246
+    quote: '| Comp. blinded | **Gemini** | 47.4% | **57.9%** | **+10.5 pp** |'
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:251
+    quote: '| MT blinded | Groq | 50.0% | 38.1% | −11.9 pp |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Repeated runs at each resolution (>=3 per cell) showing run-to-run spread as large as the reported deltas would refute a resolution effect.
+  falsifiable_by_ru: Повторные прогоны при каждом разрешении (>=3 на ячейку) с разбросом, сопоставимым с дельтами, опровергли бы эффект разрешения.
+  alternatives_en:
+  - 'Stochastic LLM variation: the 512 px and full-res cells are single runs, and the report itself shows 3-run spread of 5-20 pp for the same provider (e.g. Perplexity 22.2-41.7%).'
+  - Provider model versions changed between runs.
+  alternatives_ru:
+  - 'Стохастичность LLM: ячейки по 512 px и полному разрешению - одиночные прогоны, а разброс трёх прогонов одного провайдера 5-20 п.п. (Perplexity 22,2-41,7%).'
+  - Версии моделей провайдеров менялись между прогонами.
+  assumptions_en:
+  - The 512 px and full-res runs used identical prompts, sets and model versions.
+  assumptions_ru:
+  - Прогоны 512 px и полного разрешения использовали одинаковые промпты, наборы и версии моделей.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-resolution-critical-variable
+  claim_en: 'The report concludes that image resolution is a critical variable: full resolution helps models sensitive to fine fibrin structure (Gemini, Perplexity) but adds noise for others (Groq multi-tube).'
+  claim_ru: 'Отчёт заключает, что разрешение изображения - критическая переменная: полное разрешение помогает моделям, чувствительным к тонкой структуре фибрина (Gemini, Perplexity), но добавляет шум для других (Groq multi-tube).'
+  type: mechanism
+  polarity: positive
+  scope_en: Mechanistic reading of the 512 px vs full-res table
+  scope_ru: Механистическое прочтение таблицы 512 px и полного разрешения
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:256
+    quote: '**Conclusion**: Image resolution is a critical variable.'
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:253
+    quote: '**Winners**: Gemini (+10.5 pp), Perplexity (+21.4 pp) — fine fibrin details become visible.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: If the same provider at fixed resolution varies by the same amount across repeated runs, the "fine fibrin details become visible" mechanism is not needed.
+  falsifiable_by_ru: Если тот же провайдер при фиксированном разрешении так же сильно меняется между прогонами, механизм "становятся видны детали фибрина" не нужен.
+  alternatives_en:
+  - Run-to-run noise; no image-level analysis shows fibrin detail was visible only at full resolution.
+  alternatives_ru:
+  - Шум между прогонами; анализа на уровне изображений, показывающего детали фибрина только при полном разрешении, нет.
+  assumptions_en:
+  - Fibrin detail is present in the photographs and is what providers use.
+  assumptions_ru:
+  - Детали фибрина есть на фото и именно их используют провайдеры.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-blind-mapping-fixed
+  claim_en: The blinded protocol maps control to Sample A, ch19 to Sample B and ch21 to Sample C in a fixed order, and labels are remapped to real channels after analysis; the label order is not randomised.
+  claim_ru: Слепой протокол жёстко сопоставляет control с Sample A, ch19 с Sample B, ch21 с Sample C, метки затем переводятся в реальные каналы; порядок меток не рандомизирован.
+  type: method
+  polarity: 'null'
+  scope_en: All blinded comparative, multi-tube and batch runs
+  scope_ru: Все слепые сравнительные, multi-tube и batch прогоны
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:57
+    quote: 'Blind mapping (fixed): **0 → A** (control), **19 → B** (ch19), **21 → C** (ch21).'
+    relation: supports
+  - source: guide-methods
+    locator: guide/METHODS.md:36
+    quote: '**The label order is fixed, not randomised:** A is always control, B always channel 19, C always channel 21'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Code in scripts/llm_analysis/data.py (BLIND_MAP) that shuffles the A/B/C assignment per set would refute the claim.
+  falsifiable_by_ru: Код scripts/llm_analysis/data.py (BLIND_MAP), перемешивающий A/B/C для каждого набора, опроверг бы утверждение.
+  alternatives_en:
+  - Randomisation exists elsewhere and the fixed map is only for the remapping key.
+  alternatives_ru:
+  - Рандомизация есть в другом месте, а фиксированная карта служит лишь ключом обратного перевода.
+  assumptions_en:
+  - The guide reads BLIND_MAP correctly.
+  assumptions_ru:
+  - Руководство верно читает BLIND_MAP.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-position-confounded-with-channel
+  claim_en: Because channel 19 is always letter B, a provider leaning toward the second position looks as if it recognises channel 19; Gemini's 11 B-picks cannot be told apart from a position preference.
+  claim_ru: Так как канал 19 всегда обозначен буквой B, провайдер, склонный выбирать вторую позицию, выглядит так, будто распознаёт канал 19; 11 выборов B у Gemini нельзя отличить от предпочтения позиции.
+  type: mechanism
+  polarity: negative
+  scope_en: Blinded comparative runs, Gemini 11 of 19
+  scope_ru: Слепые сравнительные прогоны, Gemini 11 из 19
+  record_status: stated
+  evidence_level: E1
+  design: theoretical
+  evidence:
+  - source: guide-results
+    locator: guide/RESULTS.md:94
+    quote: '**Position is confounded with channel.** Channel 19 is always letter B, so Gemini''s <!--n:gemini_ch19-->11<!--/n--> B-picks cannot be told apart from a preference for the second position.'
+    relation: supports
+  - source: guide-methods
+    locator: guide/METHODS.md:36
+    quote: A provider that leans toward the letter B therefore looks as if it recognises channel 19.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A rerun with randomised letter assignment in which Gemini still picks ch19 in about 58% of sets would refute the confound for Gemini.
+  falsifiable_by_ru: Перезапуск со случайным назначением букв, где Gemini по-прежнему выбирает ch19 в ~58% наборов, опроверг бы смешение для Gemini.
+  alternatives_en:
+  - Gemini has a genuine visual signal that coincides with B.
+  - Other providers show non-B preferences (GPT-5 prefers C), so a general B bias is not universal.
+  alternatives_ru:
+  - У Gemini реальный визуальный сигнал, совпадающий с B.
+  - У других провайдеров предпочтения не B (GPT-5 выбирает C), так что общий сдвиг к B не универсален.
+  assumptions_en:
+  - The confound is by design a possibility, not shown to occur.
+  assumptions_ru:
+  - Смешение возможно по построению, но его наличие не показано.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-gemini-comp-blinded-57-9
+  claim_en: In blinded comparative analysis at full resolution (one run, 19 sets), Gemini 2.5 chose ch19 as most coagulated in 11 of 19 sets (57.9%) against a 33.3% chance baseline; ch21 3 and control 5.
+  claim_ru: В слепом сравнительном анализе в полном разрешении (один прогон, 19 наборов) Gemini 2.5 назвал ch19 самым коагулированным в 11 из 19 наборов (57,9%) при случайном уровне 33,3%; ch21 - 3, контроль - 5.
+  type: observation
+  polarity: positive
+  scope_en: One run, 19 triplets from 5 donors; gemini-2.5-flash-lite
+  scope_ru: Один прогон, 19 триплетов от 5 доноров; gemini-2.5-flash-lite
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:114
+    quote: '| **Gemini 2.5** | 1 | 19 | 11 | 5 | 3 | **57.9%** | Full |'
+    relation: supports
+  - source: guide-results
+    locator: guide/RESULTS.md:86
+    quote: '| Gemini 2.5 flash-lite | <!--n:gemini_runs-->1<!--/n--> | <!--n:gemini_n-->19<!--/n--> | <!--n:gemini_ch19-->11<!--/n--> | <!--n:gemini_ctrl-->5<!--/n--> | <!--n:gemini_ch21-->3<!--/n--> | <!--n:gemini_pct-->57.9<!--/n-->% |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: 0.579
+    ci: null
+    n: 19
+    p: null
+  falsifiable_by_en: Repeated blinded Gemini runs on the same 19 sets (with randomised letters) giving a ch19 share near 33% would refute a stable preference for ch19.
+  falsifiable_by_ru: Повторные слепые прогоны Gemini на тех же 19 наборах (со случайными буквами) с долей ch19 около 33% опровергли бы устойчивое предпочтение ch19.
+  alternatives_en:
+  - Position-B preference (ch19 is always B).
+  - Single-run chance fluctuation at n=19.
+  - 'Model variant: blinded runs used flash-lite while unblinded used flash.'
+  alternatives_ru:
+  - Предпочтение позиции B (ch19 всегда B).
+  - Случайное колебание одного прогона при n=19.
+  - 'Вариант модели: слепые прогоны на flash-lite, неслепые на flash.'
+  assumptions_en:
+  - The 19 sets are independent units (they come from 5 donors).
+  - The parsed verdict maps correctly to channels.
+  assumptions_ru:
+  - 19 наборов считаются независимыми (они от 5 доноров).
+  - Разобранный вердикт верно сопоставлен каналам.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-gemini-p-0027-reported
+  claim_en: The reports state that Gemini's 11 of 19 (57.9%) gives p = 0.027 against chance and call it significant at 5%; the study guide recomputes the exact one-sided binomial p at 0.024, notes no script in the repository derives 0.027, and notes it is one uncorrected test among many.
+  claim_ru: Отчёты утверждают, что 11 из 19 (57,9%) у Gemini даёт p = 0,027 относительно случайного уровня и значимо на 5%; руководство пересчитывает точное одностороннее биномиальное p как 0,024, отмечает, что ни один скрипт не выводит 0,027, и что это один из многих тестов без поправки.
+  type: observation
+  polarity: positive
+  scope_en: One-sided binomial test, H0 = 1/3, n = 19
+  scope_ru: Односторонний биномиальный тест, H0 = 1/3, n = 19
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:233
+    quote: For comparison, Gemini's 11/19 (57.9%) gives p = 0.027 (significant at 5%).
+    relation: supports
+  - source: guide-results
+    locator: guide/RESULTS.md:93
+    quote: The exact one-sided binomial probability of <!--n:gemini_ch19-->11<!--/n--> or more of <!--n:gemini_n-->19<!--/n--> at 1/3 is <!--n:gemini_p_exact-->0.024<!--/n--> (computed here; the reports and the previous README quote 0.027, and no script in the repository derives it).
+    relation: qualifies
+  - source: guide-methods
+    locator: guide/METHODS.md:95
+    quote: No script computes the p-values quoted in the reports; they appear only in report text.
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: 19
+    p: 0.027
+  falsifiable_by_en: An independent exact binomial computation P(X>=11 | n=19, p=1/3) giving a value that differs from 0.024 and 0.027 would show an error in the recomputation.
+  falsifiable_by_ru: Независимый точный биномиальный расчёт P(X>=11 | n=19, p=1/3), отличный от 0,024 и 0,027, показал бы ошибку пересчёта.
+  alternatives_en:
+  - 0.027 may come from a normal approximation or continuity correction rather than the exact test.
+  - With 8 providers and several modes tested, a p near 0.03 is expected by chance in at least one.
+  alternatives_ru:
+  - 0,027 может быть результатом нормального приближения или поправки на непрерывность, а не точного теста.
+  - При 8 провайдерах и нескольких режимах p около 0,03 ожидаемо хотя бы в одном случайно.
+  assumptions_en:
+  - The 19 sets are independent Bernoulli trials with chance 1/3.
+  assumptions_ru:
+  - 19 наборов - независимые испытания Бернулли с вероятностью 1/3.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-perplexity-comp-blinded-36-4
+  claim_en: In blinded comparative analysis at full resolution (3 runs, 33 parsed verdicts) Perplexity sonar-pro chose ch19 in 12 verdicts (36.4%), control 8, ch21 13 - slightly above the 33.3% chance rate.
+  claim_ru: В слепом сравнительном анализе в полном разрешении (3 прогона, 33 разобранных вердикта) Perplexity sonar-pro выбрал ch19 в 12 вердиктах (36,4%), контроль 8, ch21 13 - чуть выше случайных 33,3%.
+  type: observation
+  polarity: 'null'
+  scope_en: 3 runs x 19 sets; only 33 verdicts parsed (~74% parse rate)
+  scope_ru: 3 прогона x 19 наборов; разобрано лишь 33 вердикта (~74%)
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:116
+    quote: '| **Perplexity** | 3 | 33 | 12 | 8 | 13 | **36.4%** | Full |'
+    relation: supports
+  - source: guide-results
+    locator: guide/RESULTS.md:87
+    quote: '| Perplexity sonar-pro | <!--n:perplexity_runs-->3<!--/n--> | <!--n:perplexity_n-->33<!--/n--> | <!--n:perplexity_ch19-->12<!--/n--> | <!--n:perplexity_ctrl-->8<!--/n--> | <!--n:perplexity_ch21-->13<!--/n--> | <!--n:perplexity_pct-->36.4<!--/n-->% |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: 0.364
+    ci: null
+    n: 33
+    p: null
+  falsifiable_by_en: A binomial test over the 33 verdicts showing p<0.05 against 1/3 would refute the "at chance" reading (12/33 gives p well above 0.05).
+  falsifiable_by_ru: Биномиальный тест по 33 вердиктам с p<0,05 против 1/3 опроверг бы прочтение "на уровне случая" (12/33 даёт p заметно выше 0,05).
+  alternatives_en:
+  - Parsing failures (26% disclaimers) are non-random and bias the 33 retained verdicts.
+  - Verdicts from repeated runs on the same 19 sets are not independent.
+  alternatives_ru:
+  - Сбои разбора (26% дисклеймеров) неслучайны и смещают 33 оставшихся вердикта.
+  - Вердикты повторных прогонов на тех же 19 наборах не независимы.
+  assumptions_en:
+  - Parsed verdicts represent all verdicts.
+  assumptions_ru:
+  - Разобранные вердикты репрезентативны для всех вердиктов.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-groq-comp-blinded-chance
+  claim_en: In blinded comparative analysis at full resolution (3 runs, 57 verdicts) Groq Llama 4 Scout chose ch19 in 19 verdicts (33.3%, exactly the chance rate), control 26 (45.6%), ch21 12 - a control bias, not a ch19 signal.
+  claim_ru: В слепом сравнительном анализе в полном разрешении (3 прогона, 57 вердиктов) Groq Llama 4 Scout выбрал ch19 в 19 вердиктах (33,3%, ровно случайный уровень), контроль в 26 (45,6%), ch21 в 12 - смещение к контролю, а не сигнал ch19.
+  type: null-result
+  polarity: 'null'
+  scope_en: 3 runs x 19 sets; llama-4-scout-17b-16e-instruct
+  scope_ru: 3 прогона x 19 наборов; llama-4-scout-17b-16e-instruct
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:117
+    quote: '| **Groq** | 3 | 57 | 19 | 26 | 12 | **33.3%** | Full |'
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:123
+    quote: '**Groq** is at exactly chance level (33.3%) but shows strong control bias (45.6% ctrl).'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: 0.333
+    ci: null
+    n: 57
+    p: null
+  falsifiable_by_en: A significant ch19 excess in a larger independent Groq sample would refute the null reading.
+  falsifiable_by_ru: Значимый избыток ch19 в более крупной независимой выборке Groq опроверг бы нулевое прочтение.
+  alternatives_en:
+  - The model cannot see the difference at all, so verdicts reflect position/stylistic priors.
+  alternatives_ru:
+  - Модель вообще не видит различий, и вердикты отражают позиционные и стилевые предпочтения.
+  assumptions_en:
+  - The 3 runs are treated as pooled verdicts although sets repeat.
+  assumptions_ru:
+  - Три прогона сведены в общий пул, хотя наборы повторяются.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-gpt5-comp-blinded-ch21-bias
+  claim_en: In blinded comparative analysis at full resolution (3 runs, 55 verdicts) GPT-5 chose ch19 in only 13 verdicts (23.6%, below chance) and ch21 in 29 (52.7%); the ch21 preference holds in all three runs (50-61%).
+  claim_ru: В слепом сравнительном анализе в полном разрешении (3 прогона, 55 вердиктов) GPT-5 выбрал ch19 лишь в 13 вердиктах (23,6%, ниже случая) и ch21 в 29 (52,7%); предпочтение ch21 сохраняется во всех трёх прогонах (50-61%).
+  type: null-result
+  polarity: negative
+  scope_en: 3 runs x 19 sets; gpt-5
+  scope_ru: 3 прогона x 19 наборов; gpt-5
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:118
+    quote: '| **GPT-5** | 3 | 55 | 13 | 13 | 29 | **23.6%** | Full |'
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:123
+    quote: '**GPT-5** has a consistent ch21 bias across all 3 runs (52.7% ch21)'
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:108
+    quote: GPT-5 consistently selects ch21 (50–61%).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: 0.236
+    ci: null
+    n: 55
+    p: null
+  falsifiable_by_en: If ch21 is not more coagulated than ch19 by an independent measure, then GPT-5 is failing; if it is, GPT-5 results undermine ch19 > ch21. A randomised-letter rerun would separate position bias (C) from a real signal.
+  falsifiable_by_ru: Если по независимой мере ch21 не более коагулирован, чем ch19, GPT-5 ошибается; если более - его результат противоречит ch19 > ch21. Прогон со случайными буквами отделит позиционное смещение (C) от реального сигнала.
+  alternatives_en:
+  - Position-C (last) preference of GPT-5.
+  - Real ch21 effect that contradicts the ch19 > ch21 ordering.
+  - Processing artefact specific to multi-image input (the report itself suggests this).
+  alternatives_ru:
+  - Предпочтение GPT-5 последней позиции C.
+  - Реальный эффект ch21, противоречащий порядку ch19 > ch21.
+  - Артефакт обработки многокартиночного ввода (так предполагает сам отчёт).
+  assumptions_en:
+  - The three runs are repeated measurements of one underlying behaviour.
+  assumptions_ru:
+  - Три прогона - повторные измерения одного и того же поведения.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-mistral-comp-blinded-44-4
+  claim_en: In blinded comparative analysis at 512 px (1 run, 18 verdicts) Mistral Pixtral chose ch19 in 8 verdicts (44.4%), ch21 4, control 2, above the 33.3% chance rate.
+  claim_ru: В слепом сравнительном анализе при 512 px (1 прогон, 18 вердиктов) Mistral Pixtral выбрал ch19 в 8 вердиктах (44,4%), ch21 в 4, контроль в 2, выше случайных 33,3%.
+  type: observation
+  polarity: positive
+  scope_en: One run, 18 verdicts, 512 px input, deprecated model
+  scope_ru: Один прогон, 18 вердиктов, вход 512 px, устаревшая модель
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:115
+    quote: '| **Mistral**⁰ | 1 | 18 | 8 | 2 | 4 | **44.4%** | 512px |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: 0.444
+    ci: null
+    n: 18
+    p: null
+  falsifiable_by_en: Repeating the Mistral run at full resolution with a current model giving a ch19 share near 33% would refute it as a stable result.
+  falsifiable_by_ru: Повтор прогона Mistral в полном разрешении на актуальной модели с долей ch19 около 33% опроверг бы устойчивость.
+  alternatives_en:
+  - Position-B preference; chance fluctuation at n=18 (8/18 is not significant at 5%).
+  alternatives_ru:
+  - Предпочтение позиции B; случайное колебание при n=18 (8/18 не значимо на 5%).
+  assumptions_en:
+  - Verdict parsing is correct.
+  assumptions_ru:
+  - Разбор вердиктов корректен.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-per-run-spread
+  claim_en: 'Across three blinded comparative runs the ch19 share varies by provider: GPT-5 21.1-27.8%, Groq 31.6-36.8% (most stable), Perplexity 22.2-41.7% (noisiest); the report concludes single-run results can mislead.'
+  claim_ru: 'В трёх слепых сравнительных прогонах доля ch19 меняется по провайдерам: GPT-5 21,1-27,8%, Groq 31,6-36,8% (самый стабильный), Perplexity 22,2-41,7% (самый шумный); отчёт заключает, что одиночные прогоны могут вводить в заблуждение.'
+  type: observation
+  polarity: 'null'
+  scope_en: 3 runs x 19 sets, GPT-5, Groq, Perplexity
+  scope_ru: 3 прогона x 19 наборов, GPT-5, Groq, Perplexity
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:105
+    quote: '| Run 2 | 4/18 (22.2%) | 7/19 (36.8%) | 2/9 (22.2%) |'
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:108
+    quote: Groq is the most stable (31.6–36.8% range). Perplexity is noisiest (~74% parse rate).
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:339
+    quote: Single-run results can be misleading — aggregate data is essential.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Per-run raw results.json files with counts different from the table would refute the stated ranges.
+  falsifiable_by_ru: Файлы results.json по прогонам с числами, отличными от таблицы, опровергли бы указанные диапазоны.
+  alternatives_en:
+  - Spread is sampling noise from n=9-19 per run, not provider-specific stability.
+  alternatives_ru:
+  - Разброс - выборочный шум при n=9-19 на прогон, а не свойство провайдера.
+  assumptions_en:
+  - Each run uses the same 19 sets.
+  assumptions_ru:
+  - Каждый прогон использует те же 19 наборов.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-perplexity-parse-rate
+  claim_en: Perplexity sonar-pro returned a structured parse in only about 74% of calls; 26% returned clinical disclaimers instead of a verdict.
+  claim_ru: Perplexity sonar-pro вернул разбираемый структурированный ответ лишь примерно в 74% вызовов; в 26% выдал клинические дисклеймеры вместо вердикта.
+  type: observation
+  polarity: negative
+  scope_en: Perplexity blinded and unblinded runs
+  scope_ru: Слепые и неслепые прогоны Perplexity
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:369
+    quote: 'Perplexity parse rate**: ~74% structured parse success; 26% returned clinical disclaimers.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Counting parsed vs total calls in the raw Perplexity result files giving a rate far from 74% would refute it.
+  falsifiable_by_ru: Подсчёт разобранных и всех вызовов в сырых файлах Perplexity, дающий долю далеко от 74%, опроверг бы утверждение.
+  alternatives_en:
+  - Parse failures cluster on photos that look more clinical, so the retained verdicts are a biased subset.
+  alternatives_ru:
+  - Сбои разбора сосредоточены на фото, более похожих на клинические, поэтому оставшиеся вердикты - смещённая подвыборка.
+  assumptions_en:
+  - The 74% figure covers all Perplexity runs.
+  assumptions_ru:
+  - Цифра 74% относится ко всем прогонам Perplexity.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-mistral-multitube-blinded-54-5
+  claim_en: In blinded multi-tube analysis (22 single-photo sets) Mistral at 512 px chose ch19 in 12 of 22 (54.5%), ch21 in 1 and control in 1 (the other 8 sets are not attributed to a channel).
+  claim_ru: В слепом multi-tube анализе (22 набора, одно фото) Mistral при 512 px выбрал ch19 в 12 из 22 (54,5%), ch21 в 1 и контроль в 1 (остальные 8 наборов не отнесены к каналу).
+  type: observation
+  polarity: positive
+  scope_en: 22 multi-tube sets, one run, 512 px
+  scope_ru: 22 multi-tube наборов, один прогон, 512 px
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:131
+    quote: '| **Mistral**⁰ | 12/22 | 1/22 | 1/22 | **54.5%** |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: 0.545
+    ci: null
+    n: 22
+    p: null
+  falsifiable_by_en: A blinded rerun with randomised caption letters giving clearly fewer ch19 picks than 12 of 22 would refute the stability of this result.
+  falsifiable_by_ru: Слепой прогон со случайными буквами в подписи, дающий заметно меньше 12 из 22 выборов ch19, опроверг бы устойчивость результата.
+  alternatives_en:
+  - The multi-tube photo shows several tubes with captions, so the model may infer channel from tube position or caption order rather than coagulation.
+  alternatives_ru:
+  - На multi-tube фото видно несколько пробирок с подписями, поэтому модель может определять канал по положению пробирки или порядку подписей, а не по коагуляции.
+  assumptions_en:
+  - Neutral captions ("B / A / C") fully blind the model.
+  assumptions_ru:
+  - Нейтральные подписи ("B / A / C") полностью ослепляют модель.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-multitube-others-near-chance
+  claim_en: In blinded multi-tube analysis at full resolution, Groq (8/21, 38.1%), GPT-5 (8/22, 36.4%) and Perplexity (4/16, 25.0%) chose ch19 near or below the chance rate of 33.3%; Gemini was excluded (3/22 due to quota).
+  claim_ru: В слепом multi-tube анализе в полном разрешении Groq (8/21, 38,1%), GPT-5 (8/22, 36,4%) и Perplexity (4/16, 25,0%) выбирали ch19 около или ниже случайных 33,3%; Gemini исключён (3/22 из-за квоты).
+  type: null-result
+  polarity: 'null'
+  scope_en: 22 sets; Groq, GPT-5, Perplexity, full resolution
+  scope_ru: 22 набора; Groq, GPT-5, Perplexity, полное разрешение
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:132
+    quote: '| **Groq** | 8/21 | 2/21 | 6/21 | **38.1%** |'
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:133
+    quote: '| **GPT-5** | 8/22 | 3/22 | 6/22 | **36.4%** |'
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:134
+    quote: '| **Perplexity** | 4/16 | 1/16 | 2/16 | **25.0%** |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Significantly above-chance ch19 shares for these providers in larger multi-tube samples would refute the near-chance reading.
+  falsifiable_by_ru: Значимо выше случайного доли ch19 у этих провайдеров на больших multi-tube выборках опровергли бы прочтение "около случая".
+  alternatives_en:
+  - Differences are visible only to Tier 1 providers; multi-tube photos are harder.
+  alternatives_ru:
+  - Различия видны лишь провайдерам 1-го уровня; multi-tube фото сложнее.
+  assumptions_en:
+  - Ties and nulls are excluded in the shares as published.
+  assumptions_ru:
+  - Ничьи и пустые вердикты в опубликованных долях исключены.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-gpt5-multitube-better-than-comp
+  claim_en: GPT-5 performs better in multi-tube blinded (36.4%) than in comparative blinded (26.3%); the report suggests single-photo context may be easier for this model.
+  claim_ru: GPT-5 показывает лучший результат в multi-tube слепом режиме (36,4%), чем в сравнительном слепом (26,3%); отчёт предполагает, что контекст одного фото проще для этой модели.
+  type: mechanism
+  polarity: positive
+  scope_en: GPT-5 only; 22 multi-tube vs 19 comparative sets
+  scope_ru: Только GPT-5; 22 multi-tube и 19 сравнительных наборов
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:138
+    quote: Notably, GPT-5 performs **better** in multi-tube blinded (36.4%) than comparative blinded (26.3%) — single-photo context may be easier for this model.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A 3-run multi-tube GPT-5 estimate overlapping the comparative runs (21.1-27.8%) would refute a mode effect.
+  falsifiable_by_ru: Оценка GPT-5 по 3 прогонам multi-tube, перекрывающаяся со сравнительными (21,1-27,8%), опровергла бы эффект режима.
+  alternatives_en:
+  - Difference of 10 pp is within noise (8/22 vs 5/19); the multi-tube figure is one run, the 26.3% is run 1 only (23.6% pooled).
+  alternatives_ru:
+  - Разница 10 п.п. в пределах шума (8/22 и 5/19); multi-tube - один прогон, 26,3% - только первый прогон (23,6% по пулу).
+  assumptions_en:
+  - Modes are comparable in difficulty apart from image count.
+  assumptions_ru:
+  - Режимы сопоставимы по сложности, кроме числа изображений.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-tier-1-gemini-mistral
+  claim_en: The report groups Gemini and Mistral as Tier 1 (ch19 above chance in all available modes) and Groq, Perplexity and GPT-5 as Tier 2 (near chance, inconsistent); the study guide reads the same data as meaning that only one provider (in one run) is above chance and "reproducible signal across models" holds only if the other runs are left out.
+  claim_ru: 'Отчёт относит Gemini и Mistral к 1-му уровню (ch19 выше случая во всех доступных режимах), а Groq, Perplexity и GPT-5 - ко 2-му (около случая, нестабильно); руководство читает те же данные так: выше случая лишь один провайдер в одном прогоне, а "воспроизводимый сигнал на разных моделях" верен только если отбросить остальные прогоны.'
+  type: review-statement
+  polarity: positive
+  scope_en: Cross-mode summary; Gemini has comparative only, Mistral at 512 px
+  scope_ru: Сводка по режимам; у Gemini только сравнительный режим, Mistral при 512 px
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:150
+    quote: '**Tier 1** (ch19 above chance in all available modes): Gemini, Mistral.'
+    relation: supports
+  - source: guide-results
+    locator: guide/RESULTS.md:95
+    quote: '**The other providers sit at or below chance** (Perplexity <!--n:perplexity_pct-->36.4<!--/n-->%, Groq <!--n:groq_pct-->33.3<!--/n-->%, GPT-5 <!--n:openai_pct-->23.6<!--/n-->%, against <!--n:chance_pct-->33.3<!--/n-->%).'
+    relation: qualifies
+  - source: guide-results
+    locator: guide/RESULTS.md:95
+    quote: '"Reproducible signal across models" holds only if these runs are left out.'
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Tiering chosen before seeing results (pre-registered) or a significant above-chance rate for both Tier 1 providers in repeated blinded runs would support the grouping.
+  falsifiable_by_ru: Заранее заданное (до данных) деление на уровни либо значимо выше случая результат обоих провайдеров 1-го уровня в повторных слепых прогонах поддержали бы такую группировку.
+  alternatives_en:
+  - Tiers are drawn post hoc after seeing results.
+  - '"Above chance in all available modes" means one or two cells (Gemini has one mode).'
+  alternatives_ru:
+  - Уровни проведены постфактум, по результатам.
+  - '"Выше случая во всех доступных режимах" означает одну-две ячейки (у Gemini один режим).'
+  assumptions_en:
+  - Tier 2 providers fail because of model limits, not because there is no signal.
+  assumptions_ru:
+  - Провайдеры 2-го уровня не справляются из-за ограничений модели, а не из-за отсутствия сигнала.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-mistral-clot-stage-ch19-highest
+  claim_en: In Mistral stage ratings (blinded datasets, 512 px) any coagulation was reported in 9.5% of control, 56.8% of ch19 and 29.7% of ch21 photos, and ch19 is the only channel reaching full_coagulation (2 photos).
+  claim_ru: В оценках стадий Mistral (слепые наборы, 512 px) любая коагуляция отмечена у 9,5% фото контроля, 56,8% ch19 и 29,7% ch21; ch19 - единственный канал, достигший full_coagulation (2 фото).
+  type: observation
+  polarity: positive
+  scope_en: Mistral only; per-photo stage ratings from blinded comparative and multi-tube sets
+  scope_ru: Только Mistral; пофотографические оценки стадий в слепых сравнительных и multi-tube наборах
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:161
+    quote: '| **Any coagulation** | **9.5%** | **56.8%** | **29.7%** |'
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:163
+    quote: CH19 is the only channel reaching `full_coagulation`.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Stage ratings by a blinded human expert (hematologist) showing no ch19 excess would refute that the model rating tracks real coagulation.
+  falsifiable_by_ru: Оценки стадий слепым экспертом (гематологом) без избытка ch19 опровергли бы, что оценка модели отражает реальную коагуляцию.
+  alternatives_en:
+  - Tubes of different channels differ in visible features (volume, lighting, tube position) that the model reads as coagulation.
+  - Multi-tube photos in the stage pool may reveal channel via tube position.
+  alternatives_ru:
+  - Пробирки разных каналов различаются видимыми признаками (объём, освещение, положение), которые модель читает как коагуляцию.
+  - Multi-tube фото в пуле могут выдавать канал положением пробирки.
+  assumptions_en:
+  - The model's stage label tracks coagulation rather than image artefacts.
+  - No human ground truth exists (stated limitation).
+  assumptions_ru:
+  - Метка стадии модели отражает коагуляцию, а не артефакты изображения.
+  - Эталонной оценки человека нет (ограничение, указанное в отчёте).
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-mistral-per-patient-ch19-6-of-7
+  claim_en: Mistral rated ch19 as the winner in most decided sets for 6 of 7 donors (P01 84%, P02 89%, P04 100%, P05 67%, P06 67%, P07 70%); P03 is the only tie (3 each).
+  claim_ru: Mistral называл ch19 победителем в большинстве решённых наборов у 6 из 7 доноров (P01 84%, P02 89%, P04 100%, P05 67%, P06 67%, P07 70%); P03 - единственная ничья (по 3).
+  type: observation
+  polarity: positive
+  scope_en: Mistral, all datasets, 512 px, ties/null excluded from win %
+  scope_ru: Mistral, все наборы, 512 px, ничьи и пустые исключены из доли
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:180
+    quote: CH19 leads in **6 of 7 patients**. P03 is the only tie (3 each).
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:173
+    quote: '| P02 | 21 | 8 | 0 | 1 | 12 | **89%** |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Recomputing per-donor win rates from the raw Mistral result files with null/tie sets counted as non-wins would show whether the donor-level majority survives (P02 would be 8/21).
+  falsifiable_by_ru: Пересчёт долей побед по донорам из сырых файлов Mistral с пустыми и ничьими как непобедами показал бы, держится ли большинство (для P02 было бы 8/21).
+  alternatives_en:
+  - Win % excludes 12 of 21 P02 sets, so the 89% rests on 9 decided sets.
+  - Sets within a donor are repeated measures, not independent.
+  alternatives_ru:
+  - Доля побед исключает 12 из 21 набора P02, так что 89% опирается на 9 решённых наборов.
+  - Наборы одного донора - повторные измерения, а не независимые.
+  assumptions_en:
+  - Ties and nulls carry no information about the channel.
+  assumptions_ru:
+  - Ничьи и пустые вердикты не несут информации о канале.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-batch-blinded-gpt5-perplexity
+  claim_en: In blinded batch mode (all 5 donors, 15 images per call, 3 runs each) GPT-5 chose ch19 in 7 of 15 patient-verdicts (46.7%) and Perplexity in 8 of 15 (53.3%); combined 15 of 30 (50.0%) against a 33% chance rate, and Perplexity never chose control (0 of 15).
+  claim_ru: В слепом batch-режиме (все 5 доноров, 15 изображений за вызов, по 3 прогона) GPT-5 выбрал ch19 в 7 из 15 вердиктов по пациентам (46,7%), Perplexity в 8 из 15 (53,3%); вместе 15 из 30 (50,0%) при случайных 33%; Perplexity ни разу не выбрал контроль (0 из 15).
+  type: observation
+  polarity: positive
+  scope_en: 15 patient-verdicts per provider (5 donors x 3 runs); only GPT-5 and Perplexity accept 15 images
+  scope_ru: 15 вердиктов по пациентам на провайдера (5 доноров x 3 прогона); 15 изображений принимают только GPT-5 и Perplexity
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:207
+    quote: '| **GPT-5** | 3 | 15 | **7** | 5 | 3 | **46.7%** |'
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:208
+    quote: '| **Perplexity** | 3 | 15 | **8** | 7 | 0 | **53.3%** |'
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:209
+    quote: '| **Combined** | 6 | 30 | **15** | 12 | 3 | **50.0%** |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: 0.5
+    ci: null
+    n: 30
+    p: null
+  falsifiable_by_en: The 3 runs repeat the same 5 donors; independent verdicts are at most 5 per provider. A binomial test over 5 donors (p>0.05 for 3/5 at 1/3) or a repeat with new donors giving about 33% would refute a ch19 signal.
+  falsifiable_by_ru: Три прогона повторяют одних и тех же 5 доноров; независимых вердиктов не более 5 на провайдера. Биномиальный тест по 5 донорам (p>0,05 для 3/5 при 1/3) или повтор на новых донорах с ~33% опроверг бы сигнал ch19.
+  alternatives_en:
+  - Position-B preference in a batch with fixed A/B/C order.
+  - 'Chance: 15 pseudo-replicated verdicts from 5 donors.'
+  - 'Within-prompt anchoring: the model fills the cross-patient summary consistently with its first answers.'
+  alternatives_ru:
+  - Предпочтение позиции B при фиксированном порядке A/B/C.
+  - 'Случайность: 15 псевдореплик от 5 доноров.'
+  - 'Якорение внутри промпта: сводка по пациентам подгоняется под первые ответы.'
+  assumptions_en:
+  - The 15 verdicts per provider are treated as independent.
+  - Letter-to-channel mapping is applied correctly.
+  assumptions_ru:
+  - 15 вердиктов на провайдера считаются независимыми.
+  - Соответствие букв и каналов применено верно.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-batch-amplifies-signal
+  claim_en: 'The report states that batch mode amplifies the signal: ch19 identification rises from 23.6% (comparative) to 46.7% for GPT-5 (+23.1 pp) and from 36.4% to 53.3% for Perplexity (+16.9 pp), which it attributes to cross-patient context helping detect the pattern.'
+  claim_ru: 'Отчёт утверждает, что batch-режим усиливает сигнал: доля ch19 растёт с 23,6% (сравнительный режим) до 46,7% у GPT-5 (+23,1 п.п.) и с 36,4% до 53,3% у Perplexity (+16,9 п.п.), что объясняется помощью межпациентного контекста.'
+  type: mechanism
+  polarity: positive
+  scope_en: GPT-5 and Perplexity; 5 donors; 15 verdicts per provider in batch
+  scope_ru: GPT-5 и Perplexity; 5 доноров; 15 вердиктов на провайдера в batch
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:217
+    quote: '| **GPT-5** | 23.6% (3 runs, 55 verdicts) | **46.7%** | **+23.1 pp** |'
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:220
+    quote: When seeing all patients simultaneously, models detect the **cross-patient pattern** that is harder to see when evaluating triplets one at a time.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A test of the difference in proportions (7/15 vs 13/55) that is not significant would show the "amplification" is within noise; a batch with shuffled channel labels per patient giving the same ch19 rate would refute the cross-patient mechanism.
+  falsifiable_by_ru: Тест разности долей (7/15 и 13/55) без значимости показал бы, что "усиление" в пределах шума; batch с перемешанными метками каналов у пациентов и той же долей ch19 опроверг бы межпациентный механизм.
+  alternatives_en:
+  - Sampling noise on 15 verdicts.
+  - Batch prompts lead models to equalise verdicts across patients (balanced output), mechanically raising the B share.
+  - Fixed letter order interacts with the batch format.
+  alternatives_ru:
+  - Выборочный шум на 15 вердиктах.
+  - Batch-промпт заставляет модель уравновешивать вердикты по пациентам, механически повышая долю B.
+  - Фиксированный порядок букв взаимодействует с batch-форматом.
+  assumptions_en:
+  - The comparative and batch runs measure the same construct.
+  assumptions_ru:
+  - Сравнительный и batch-режимы измеряют один и тот же конструкт.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-batch-qualitative-b-opaque
+  claim_en: Both GPT-5 and Perplexity batch responses (blinded) described Sample B (ch19) as showing opaque/dense clots and Sample A (control) as consistently clear; the report cites this as independent agreement.
+  claim_ru: Обе модели, GPT-5 и Perplexity, в слепом batch-режиме описывали Sample B (ch19) как плотные непрозрачные сгустки, а Sample A (контроль) как стабильно прозрачный; отчёт приводит это как независимое согласие.
+  type: observation
+  polarity: positive
+  scope_en: Two quoted model sentences each; selected qualitative notes
+  scope_ru: По две цитированные фразы от модели; выборочные качественные заметки
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:236
+    quote: 'Both models independently note: **B (ch19) shows opaque/dense clots, A (control) is consistently clear**.'
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:234
+    quote: '*"Sample A consistently least coagulated across all patients with clear liquid appearance"*'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Systematically sampled (not selected) model descriptions that do not differ between A and B would refute the pattern.
+  falsifiable_by_ru: Систематически (а не выборочно) взятые описания моделей без различий между A и B опровергли бы закономерность.
+  alternatives_en:
+  - Quotes are selected for fit; the two models are not independent of the same prompt and the same fixed letter order.
+  alternatives_ru:
+  - Цитаты подобраны под вывод; обе модели получают один промпт и один фиксированный порядок букв.
+  assumptions_en:
+  - The quoted sentences are representative.
+  assumptions_ru:
+  - Цитированные фразы репрезентативны.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-priming-comparative-direction
+  claim_en: 'In comparative runs the unblinded prompt shifted ch19 identification in a provider-dependent direction: Gemini 57.9% to 63.2%, Groq 33.3% to 68.4%, Perplexity 36.4% to 46.7%, but GPT-5 23.6% to 21.1% with ch21 rising to 42.1%.'
+  claim_ru: 'В сравнительных прогонах неслепой промпт сдвигал долю ch19 в зависимости от провайдера: Gemini 57,9% до 63,2%, Groq 33,3% до 68,4%, Perplexity 36,4% до 46,7%, но у GPT-5 23,6% до 21,1% при росте ch21 до 42,1%.'
+  type: observation
+  polarity: positive
+  scope_en: Comparative mode, 19 sets; blinded 1-3 runs vs unblinded 1 run
+  scope_ru: Сравнительный режим, 19 наборов; слепые 1-3 прогона и неслепой 1 прогон
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:277
+    quote: '| **Groq** | 33.3% (3 runs) | **68.4%** | 21.1% | Strong boost (+35 pp) |'
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:279
+    quote: '| **GPT-5** | 23.6% (3 runs) | 21.1% | **42.1%** | **Reversed to ch21** |'
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:281
+    quote: Three providers (Gemini, Groq, Perplexity) show **higher** ch19 in unblinded
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Repeated unblinded runs (>=3) giving the same ch19 rate as blinded runs would refute a label effect.
+  falsifiable_by_ru: Повторные неслепые прогоны (>=3) с той же долей ch19, что в слепых, опровергли бы влияние меток.
+  alternatives_en:
+  - Single unblinded runs differ from blinded runs by chance alone (spread 5-20 pp across repeats).
+  - 'Gemini blinded used flash-lite while unblinded used flash: the model differs, not only the prompt.'
+  alternatives_ru:
+  - Одиночные неслепые прогоны отличаются от слепых просто случайно (разброс 5-20 п.п. между повторами).
+  - 'Gemini: слепые на flash-lite, неслепые на flash - различается модель, а не только промпт.'
+  assumptions_en:
+  - Only the prompt text differs between blinded and unblinded runs.
+  assumptions_ru:
+  - Между слепыми и неслепыми прогонами различается только текст промпта.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-priming-batch-perplexity-0-vs-53
+  claim_en: On identical images in batch mode Perplexity chose ch19 in 53% of blinded verdicts but 0% of unblinded verdicts (ch21 60%); GPT-5 went from 47% to 40% ch19 with ch21 at 60% unblinded.
+  claim_ru: 'На одинаковых изображениях в batch-режиме Perplexity выбрал ch19 в 53% слепых вердиктов, но в 0% неслепых (ch21 60%); GPT-5: с 47% до 40% ch19, ch21 60% в неслепом режиме.'
+  type: observation
+  polarity: positive
+  scope_en: Batch mode, 5 donors, 3 blinded runs vs unblinded run(s)
+  scope_ru: Batch-режим, 5 доноров, 3 слепых прогона и неслепой прогон
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:290
+    quote: '| **Perplexity** | **53%** (3 runs) | 0% | **60%** |'
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:296
+    quote: 'Perplexity is the most extreme case: **0% ch19 unblinded vs 53% ch19 blinded** on identical images.'
+    relation: supports
+  - source: guide-results
+    locator: guide/RESULTS.md:97
+    quote: '**The prompt matters.** On identical images Perplexity picked channel 19 in <!--n:perplexity_unblinded-->0<!--/n-->% of unblinded and <!--n:perplexity_blinded-->53<!--/n-->% of blinded verdicts.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Repeated unblinded Perplexity batch runs giving a ch19 share in the blinded range (47-53%) would refute that the prompt text causes the shift.
+  falsifiable_by_ru: Повторные неслепые batch-прогоны Perplexity с долей ch19 в слепом диапазоне (47-53%) опровергли бы причинную роль текста промпта.
+  alternatives_en:
+  - Few verdicts (5 per run); large run-to-run variation.
+  - Unblinded prompts differ in more than labels (context text about hyperbolic field, caption IDs).
+  alternatives_ru:
+  - Мало вердиктов (5 на прогон); большой разброс между прогонами.
+  - Неслепой промпт отличается не только метками (контекст о гиперболическом поле, ID в подписях).
+  assumptions_en:
+  - Number of unblinded runs and parse rate are comparable to blinded runs (not stated).
+  assumptions_ru:
+  - Число неслепых прогонов и доля разбора сопоставимы со слепыми (в отчёте не указано).
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-priming-mechanism-deceleration
+  claim_en: 'The report explains the unblinded ch21 preference as reverse priming: models read the label "time deceleration" as "more time for coagulation to develop" and pick ch21, biasing against the hypothesis.'
+  claim_ru: 'Отчёт объясняет предпочтение ch21 в неслепом режиме обратным прайм-эффектом: модели читают метку "time deceleration" как "больше времени для развития коагуляции" и выбирают ch21, смещаясь против гипотезы.'
+  type: mechanism
+  polarity: positive
+  scope_en: Unblinded prompts with "time acceleration" / "time deceleration" labels
+  scope_ru: Неслепые промпты с метками "time acceleration" / "time deceleration"
+  record_status: stated
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:270
+    quote: Models interpret "deceleration" as "more time for coagulation to develop" → select ch21.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Replacing "deceleration" with a neutral label while keeping the other context, and seeing the ch21 preference persist, would refute this mechanism; no such ablation is reported.
+  falsifiable_by_ru: Замена "deceleration" на нейтральную метку при сохранении остального контекста с сохранением предпочтения ch21 опровергла бы механизм; такой абляции в отчёте нет.
+  alternatives_en:
+  - Other prompt elements (hyperbolic field mention) or position drive the shift.
+  - Models never explain their choice in the quoted data; the interpretation is inferred.
+  alternatives_ru:
+  - Сдвиг вызывают другие элементы промпта (упоминание гиперболического поля) или позиция.
+  - В приведённых данных модели не объясняют выбор; интерпретация домыслена.
+  assumptions_en:
+  - The model reasons about the label text in the way described.
+  assumptions_ru:
+  - Модель рассуждает о тексте метки именно так.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-priming-unpredictable-blinding-needed
+  claim_en: 'The report concludes unblinded LLM analysis is unreliable for subtle biomedical differences: the direction of label priming is unpredictable (toward ch19 for Groq and Gemini, toward ch21 for GPT-5), so blinding is non-negotiable and unblinded results should not be used as evidence.'
+  claim_ru: 'Отчёт заключает, что неслепой LLM-анализ ненадёжен для тонких биомедицинских различий: направление прайминга меток непредсказуемо (к ch19 у Groq и Gemini, к ch21 у GPT-5), поэтому слепота обязательна, а неслепые результаты нельзя считать доказательством.'
+  type: review-statement
+  polarity: positive
+  scope_en: LLM vision studies of this dataset
+  scope_ru: LLM-исследования этого набора данных
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:301
+    quote: '**The direction of priming is unpredictable**: "acceleration" can prime either toward ch19 (Groq, Gemini) or toward ch21 (GPT-5).'
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:302
+    quote: '**Blinding is non-negotiable** in LLM vision studies.'
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:343
+    quote: Unblinded LLM results should not be used as evidence.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Evidence that unblinded prompts and blinded prompts give indistinguishable verdict distributions across repeated runs would refute the unreliability claim.
+  falsifiable_by_ru: Данные о неразличимости распределений вердиктов неслепых и слепых промптов в повторных прогонах опровергли бы утверждение о ненадёжности.
+  alternatives_en:
+  - Differences are run-to-run noise rather than a priming effect.
+  alternatives_ru:
+  - Различия - шум между прогонами, а не эффект прайминга.
+  assumptions_en:
+  - Priming findings generalise beyond this dataset and the tested models.
+  assumptions_ru:
+  - Выводы о прайминге обобщаются за пределы этого набора данных и этих моделей.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-blinded-above-chance-claim
+  claim_en: 'The report states that all blinding-stable measurements exceed the 33% chance rate: Gemini 57.9%, Mistral 49.5%, GPT-5 batch 46.7%, Perplexity batch 53.3%; the guide notes that this holds only if the below-chance runs are left out.'
+  claim_ru: 'Отчёт утверждает, что все устойчивые к слепоте измерения выше случайных 33%: Gemini 57,9%, Mistral 49,5%, GPT-5 batch 46,7%, Perplexity batch 53,3%; руководство отмечает, что это верно лишь если отбросить прогоны ниже случая.'
+  type: review-statement
+  polarity: positive
+  scope_en: 'Selected cells: one Gemini run, Mistral at 512 px, two batch cells with 15 verdicts'
+  scope_ru: 'Отобранные ячейки: один прогон Gemini, Mistral при 512 px, две batch-ячейки по 15 вердиктов'
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:318
+    quote: All blinding-stable measurements exceed the 33% chance rate.
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:313
+    quote: '| Mistral combined blinded (512px) | **49.5%** |'
+    relation: supports
+  - source: guide-results
+    locator: guide/RESULTS.md:95
+    quote: '"Reproducible signal across models" holds only if these runs are left out.'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Including all blinded cells (Groq 33.3%, GPT-5 23.6%, Perplexity comparative 36.4%) in a pooled test and finding no excess over 1/3 would refute the selective claim.
+  falsifiable_by_ru: Включение всех слепых ячеек (Groq 33,3%, GPT-5 23,6%, Perplexity в сравнительном 36,4%) в общий тест без превышения 1/3 опровергло бы избирательное утверждение.
+  alternatives_en:
+  - Selection of favourable cells after the fact (garden of forking paths).
+  - Mistral 49.5% is a simple mean of 44.4% and 54.5%, not a pooled rate.
+  alternatives_ru:
+  - Постфактум отбор выгодных ячеек.
+  - Mistral 49,5% - среднее 44,4% и 54,5%, а не объединённая доля.
+  assumptions_en:
+  - '"Blinding-stable" is defined independently of the outcome.'
+  assumptions_ru:
+  - '"Устойчивость к слепоте" определена независимо от исхода.'
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-ordering-ch19-ch21-control
+  claim_en: The report concludes the coagulation ordering is CH19 > CH21 > Control, confirmed by blinded analysis across providers; but its own Gemini row has control (26.3%) above ch21 (15.8%), so the ordering rests on Mistral and the Mistral stage ratings only.
+  claim_ru: Отчёт заключает, что порядок коагуляции CH19 > CH21 > Control подтверждён слепым анализом у разных провайдеров; но в его же строке Gemini контроль (26,3%) выше ch21 (15,8%), так что порядок опирается лишь на Mistral и оценки стадий Mistral.
+  type: causal
+  polarity: positive
+  scope_en: Tier 1 blinded providers (Gemini, Mistral at 512 px)
+  scope_ru: Слепые провайдеры 1-го уровня (Gemini, Mistral при 512 px)
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:379
+    quote: '**CH19 (time acceleration) is consistently identified as the most coagulated sample**'
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:387
+    quote: '**Coagulation ordering**: CH19 > CH21 > Control — confirmed by blinded analysis across multiple providers'
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:326
+    quote: '| Gemini blinded comp. (full-res) | **57.9%** | 15.8% | 26.3% |'
+    relation: undermines
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:327
+    quote: '| Mistral blinded comp. (512px) | **44.4%** | 22.2% | 11.1% |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Blinded expert grading of clot stage in the same photos giving control >= ch21 or ch21 >= ch19 would refute the ordering; the Gemini row already contradicts the ch21 > control step.
+  falsifiable_by_ru: Слепая экспертная оценка стадии сгустка на тех же фото, где control >= ch21 или ch21 >= ch19, опровергла бы порядок; строка Gemini уже противоречит шагу ch21 > control.
+  alternatives_en:
+  - Only ch19 differs from the rest; ch21 and control are not distinguishable.
+  - The prior Claude Opus analysis found ch19 > control > ch21 (a different order).
+  - Differences are due to photo conditions, position, or timing rather than the field.
+  alternatives_ru:
+  - Отличается только ch19, а ch21 и контроль неразличимы.
+  - Прежний анализ Claude Opus дал ch19 > control > ch21 (другой порядок).
+  - Различия обусловлены условиями съёмки, позицией или временем, а не полем.
+  assumptions_en:
+  - LLM coagulation verdicts measure real coagulation.
+  - Channels are comparable in handling, timing and lighting.
+  assumptions_ru:
+  - Вердикты LLM о коагуляции измеряют реальную коагуляцию.
+  - Каналы сопоставимы по обращению, времени и освещению.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-prior-claude-ordering-unblinded
+  claim_en: The prior Claude Opus 4.6 single-photo analysis (unblinded, 2026-02-26) found a ch19 > control > ch21 coagulation ordering; the comparative report lists it as ~100 verdicts with a 78% clot rate and notes the model knew sample identities.
+  claim_ru: Прежний анализ Claude Opus 4.6 по одиночным фото (неслепой, 2026-02-26) дал порядок коагуляции ch19 > control > ch21; сравнительный отчёт приводит ~100 вердиктов, долю сгустков 78% и отмечает, что модель знала идентичность образцов.
+  type: observation
+  polarity: positive
+  scope_en: Claude Opus 4.6, single photos, unblinded, ~100 verdicts
+  scope_ru: Claude Opus 4.6, одиночные фото, неслепой, ~100 вердиктов
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:19
+    quote: The prior Claude Opus 4.6 analysis (single-photo, unblinded) found ch19 > control > ch21 coagulation ordering.
+    relation: supports
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:351
+    quote: '| **Claude single-photo** (Feb 2026) | 78% clot rate (unblinded) | ~100 | Full |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Blinded re-run of the Claude analysis on the same photos showing no ch19 excess would refute the effect of this unblinded result.
+  falsifiable_by_ru: Слепой повторный прогон анализа Claude на тех же фото без избытка ch19 опроверг бы значимость неслепого результата.
+  alternatives_en:
+  - Label priming (the report's own section 6) can explain the unblinded ordering; the report itself says unblinded results should not be evidence.
+  alternatives_ru:
+  - Прайминг метками (раздел 6 того же отчёта) объясняет неслепой порядок; сам отчёт говорит, что неслепые результаты не доказательство.
+  assumptions_en:
+  - The description of the earlier analysis is accurate.
+  assumptions_ru:
+  - Описание прежнего анализа точно.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-llm-no-human-ground-truth
+  claim_en: 'Neither the LLM report nor the CV/ML report has a human ground truth: no hematologist reviewed the photographs, and CV labels come from the experimental protocol rather than independent clinical assessment.'
+  claim_ru: 'Ни в LLM-отчёте, ни в CV/ML-отчёте нет эталонной оценки человека: гематолог фото не оценивал, а метки CV взяты из протокола эксперимента, а не из независимой клинической оценки.'
+  type: observation
+  polarity: negative
+  scope_en: Reports of 2026-03-12 and 2026-03-14
+  scope_ru: Отчёты от 2026-03-12 и 2026-03-14
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:370
+    quote: 'No human ground truth**: No hematologist review for validation.'
+    relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:298
+    quote: 'No human ground truth**: No hematologist review — coagulation labels derived from experimental protocol, not independent clinical assessment.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A documented hematologist review of the photographs in the repository would refute the claim.
+  falsifiable_by_ru: Документированная оценка фото гематологом в репозитории опровергла бы утверждение.
+  alternatives_en:
+  - Review exists in a document outside these reports.
+  alternatives_ru:
+  - Оценка существует в документе вне этих отчётов.
+  assumptions_en:
+  - The limitations list is complete and current.
+  assumptions_ru:
+  - Список ограничений полон и актуален.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-llm-small-sample-no-test
+  claim_en: 'The comparative LLM report states that 7 donors and 41 unique sets are not sufficient for formal significance testing; the guide adds that the unit is the donor: 19 triplets come from 5 donors and repeated runs add no donors.'
+  claim_ru: 'Отчёт по LLM указывает, что 7 доноров и 41 набор недостаточны для формального теста значимости; руководство добавляет, что единица анализа - донор: 19 триплетов от 5 доноров, повторные прогоны доноров не добавляют.'
+  type: observation
+  polarity: negative
+  scope_en: 'LLM report: 7 donors, 41 sets; comparative subset: 19 sets, 5 donors'
+  scope_ru: 'LLM-отчёт: 7 доноров, 41 набор; сравнительная часть: 19 наборов, 5 доноров'
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:364
+    quote: 'Small sample size**: 7 donors, 41 unique comparison sets. Not sufficient for formal statistical significance testing.'
+    relation: supports
+  - source: guide-results
+    locator: guide/RESULTS.md:98
+    quote: '**The unit is the donor.** <!--n:triplets-->19<!--/n--> triplets come from <!--n:triplet_donors-->5<!--/n--> donors; repeated runs of the same triplets add no donors.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A mixed-effects analysis showing donor-level variance is negligible would reduce the pseudo-replication concern.
+  falsifiable_by_ru: Смешанная модель, показывающая пренебрежимую дисперсию между донорами, уменьшила бы проблему псевдорепликации.
+  alternatives_en:
+  - Sets within a donor are independent enough (different time points) to count separately.
+  alternatives_ru:
+  - Наборы одного донора достаточно независимы (разные моменты времени), чтобы считать их отдельно.
+  assumptions_en:
+  - Donors are the relevant independent units.
+  assumptions_ru:
+  - Доноры - значимые независимые единицы.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-gemini-model-split
+  claim_en: 'The Gemini results mix two model variants: unblinded runs used gemini-2.5-flash and blinded runs used gemini-2.5-flash-lite; the CV/ML report labels the 57.9% figure "Gemini 2.5 Flash", while the guide labels it flash-lite.'
+  claim_ru: 'Результаты Gemini смешивают два варианта модели: неслепые прогоны на gemini-2.5-flash, слепые на gemini-2.5-flash-lite; CV/ML-отчёт называет цифру 57,9% "Gemini 2.5 Flash", а руководство - flash-lite.'
+  type: observation
+  polarity: negative
+  scope_en: Gemini blinded vs unblinded runs; naming of the 57.9% result
+  scope_ru: Слепые и неслепые прогоны Gemini; название результата 57,9%
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: report-2026-03-12-comparative-llm
+    locator: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:367
+    quote: 'Gemini model split**: Unblinded uses gemini-2.5-flash, blinded uses gemini-2.5-flash-lite.'
+    relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:169
+    quote: '| **Gemini 2.5 Flash** (LLM) | 11/19 | **57.9%** | +24.6 pp |'
+    relation: qualifies
+  - source: guide-results
+    locator: guide/RESULTS.md:86
+    quote: '| Gemini 2.5 flash-lite |'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: API logs of the blinded Gemini run showing gemini-2.5-flash would refute the flash-lite attribution.
+  falsifiable_by_ru: Логи API слепого прогона Gemini с gemini-2.5-flash опровергли бы указание flash-lite.
+  alternatives_en:
+  - The label in the CV/ML report is a shorthand for the model family.
+  alternatives_ru:
+  - Название в CV/ML-отчёте - краткое имя семейства моделей.
+  assumptions_en:
+  - The 57.9% result came from the flash-lite variant as the report table says.
+  assumptions_ru:
+  - Результат 57,9% получен на варианте flash-lite, как сказано в таблице отчёта.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-providers-count-overstated
+  claim_en: The previous README counted "8 LLM + CV models" as AI providers; the blinded comparison actually used 4 provider families in 10 runs, and the status column records that a run finished, not that its result is a finding.
+  claim_ru: Прежний README считал "8 моделей LLM + CV" провайдерами ИИ; слепое сравнение фактически использовало 4 семейства провайдеров в 10 прогонах, а колонка статуса фиксирует завершение прогона, а не то, что результат - находка.
+  type: observation
+  polarity: negative
+  scope_en: Previous README claim vs blinded comparison
+  scope_ru: Утверждение прежнего README и слепое сравнение
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: guide-results
+    locator: guide/RESULTS.md:24
+    quote: '| AI providers | 8 LLM + CV models | Complete |'
+    relation: supports
+  - source: guide-methods
+    locator: guide/METHODS.md:32
+    quote: The previous README counted "8 LLM + CV models" as providers. The blinded comparison actually used <!--n:blinded_providers-->4<!--/n--> provider families in <!--n:blinded_runs-->10<!--/n--> runs
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Raw blinded result directories covering 8 distinct providers would refute the count of 4 families.
+  falsifiable_by_ru: Сырые каталоги слепых результатов по 8 разным провайдерам опровергли бы число 4 семейств.
+  alternatives_en:
+  - Counting model variants and CV models separately makes 8 a valid count of analysis tools.
+  alternatives_ru:
+  - Если считать варианты моделей и CV-модели отдельно, 8 - допустимое число инструментов анализа.
+  assumptions_en:
+  - The guide counts blinded runs correctly (tools/facts.py).
+  assumptions_ru:
+  - Руководство верно считает слепые прогоны (tools/facts.py).
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-previous-readme-reproducible-signal
+  claim_en: The previous README claimed that if no effect existed all models would show about 33%, that multiple architectures show 46-58% accuracy, and that this is a reproducible signal across different models; the guide checks this against the raw files and finds it holds only if the below-chance runs are left out.
+  claim_ru: 'Прежний README утверждал: если бы эффекта не было, все модели показывали бы около 33%, а разные архитектуры показывают 46-58% точности, то есть воспроизводимый сигнал на разных моделях; руководство сверяет это с сырыми файлами и находит, что это верно лишь без прогонов ниже случая.'
+  type: review-statement
+  polarity: positive
+  scope_en: Previous README conclusion
+  scope_ru: Вывод прежнего README
+  record_status: open
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: guide-results
+    locator: guide/RESULTS.md:74
+    quote: 'The previous README concluded: if no effect existed, all models would show about 33% (chance level); instead, multiple architectures show 46-58% accuracy;'
+    relation: supports
+  - source: guide-results
+    locator: guide/RESULTS.md:95
+    quote: '"Reproducible signal across models" holds only if these runs are left out.'
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Pooling all blinded runs (including Groq, GPT-5 and Perplexity comparative) and obtaining a significant excess over 1/3 would support the README conclusion.
+  falsifiable_by_ru: Объединение всех слепых прогонов (включая Groq, GPT-5 и Perplexity в сравнительном режиме) со значимым превышением 1/3 поддержало бы вывод README.
+  alternatives_en:
+  - The 46-58% figures come from different modes (batch, comparative) with 15-19 verdicts each; they are not a reproduction of one result.
+  alternatives_ru:
+  - Цифры 46-58% относятся к разным режимам (batch, сравнительный) по 15-19 вердиктов; это не воспроизведение одного результата.
+  assumptions_en:
+  - The model set selected for the 46-58% claim was chosen without regard to outcome.
+  assumptions_ru:
+  - Набор моделей для "46-58%" выбран независимо от исхода.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-cv-dataset-67-labeled
+  claim_en: The CV/ML analysis uses 67 labelled single-channel photos (control 24, ch19 23, ch21 20) from 101 photographs and 7 donors; the 34 multi-tube photos are excluded, and channel assignment is derived from the samples_shown field in all_patients.json.
+  claim_ru: В CV/ML-анализе используются 67 размеченных одноканальных фото (контроль 24, ch19 23, ch21 20) из 101 фото от 7 доноров; 34 multi-tube фото исключены, канал определён по полю samples_shown в all_patients.json.
+  type: definition
+  polarity: 'null'
+  scope_en: CV/ML report dataset
+  scope_ru: Набор данных CV/ML-отчёта
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:29
+    quote: '| **Total labeled** | | **67** |'
+    relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:31
+    quote: 34 additional multi-tube photos (multiple channels visible) excluded from analysis.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Counting labelled photos per channel in processed/en/all_patients.json giving numbers other than 24/23/20 would refute the table.
+  falsifiable_by_ru: Подсчёт размеченных фото по каналам в processed/en/all_patients.json с числами, отличными от 24/23/20, опроверг бы таблицу.
+  alternatives_en:
+  - The dataset text says 98 photos in other places (HSV coverage 98/98).
+  alternatives_ru:
+  - В других местах отчёта говорится о 98 фото (охват HSV 98/98).
+  assumptions_en:
+  - samples_shown labels are correct.
+  assumptions_ru:
+  - Метки samples_shown верны.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-dino-probe-9-of-19
+  claim_en: A frozen DINOv2-large linear probe (leave-one-set-out CV, 19 sets) picked ch19 as the winner in 9 of 19 sets (47.4%), ch21 in 4 and control in 6; 10 random seeds gave the identical result.
+  claim_ru: Линейный пробинг замороженного DINOv2-large (leave-one-set-out CV, 19 наборов) выбрал ch19 победителем в 9 из 19 наборов (47,4%), ch21 в 4, контроль в 6; 10 случайных seed дали тот же результат.
+  type: observation
+  polarity: positive
+  scope_en: 19 sets from 5 donors; probe trained on 64 photos per fold; 1024-dim embeddings
+  scope_ru: 19 наборов от 5 доноров; зонд обучался на 64 фото на фолд; эмбеддинги 1024
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:129
+    quote: '**Result: ch19 = 9/19 (47.4%)**, ch21 = 4/19 (21.1%), control = 6/19 (31.6%).'
+    relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:131
+    quote: 'Stability: 10 random seeds all produce identical 9/19 result (logistic regression is deterministic given the same data split).'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: 0.474
+    ci: null
+    n: 19
+    p: 0.1462
+  falsifiable_by_en: Leave-one-donor-out or permutation tests (shuffled channel labels) giving a comparable 9/19 would refute that the probe has channel signal beyond chance.
+  falsifiable_by_ru: Leave-one-donor-out или перестановочный тест (перемешанные метки каналов) с похожим 9/19 опроверг бы наличие сигнала канала сверх случая.
+  alternatives_en:
+  - Embeddings encode lighting, tube position and background; the probe separates photo sessions rather than coagulation.
+  - Stability across seeds is trivial because logistic regression is deterministic on a fixed split; it is not evidence of a real signal.
+  - Leave-one-set-out still lets photos of the same donor and session appear in training.
+  alternatives_ru:
+  - Эмбеддинги кодируют освещение, положение пробирки и фон; зонд различает съёмочные сессии, а не коагуляцию.
+  - Стабильность по seed тривиальна, т.к. логистическая регрессия детерминирована на фиксированном разбиении; это не доказательство сигнала.
+  - Leave-one-set-out оставляет в обучении фото того же донора и сессии.
+  assumptions_en:
+  - Held-out sets are independent of training photos.
+  - The probe predicts the channel, which is interpreted as a coagulation score.
+  assumptions_ru:
+  - Отложенные наборы независимы от обучающих фото.
+  - Зонд предсказывает канал, что трактуется как оценка коагуляции.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-dino-probe-not-significant
+  claim_en: 'The DINOv2 probe result (9/19, 47.4%) is not statistically significant: one-sided binomial p = 0.1462 against 33.3%; no CV model reaches p < 0.05, and the authors call the signal suggestive but inconclusive.'
+  claim_ru: 'Результат зонда DINOv2 (9/19, 47,4%) статистически не значим: односторонний биномиальный p = 0,1462 против 33,3%; ни одна CV-модель не достигает p < 0,05, авторы называют сигнал наводящим, но не окончательным.'
+  type: null-result
+  polarity: 'null'
+  scope_en: Binomial test, 19 sets
+  scope_ru: Биномиальный тест, 19 наборов
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:226
+    quote: '| **DINOv2-large probe** | 9/19 (47.4%) | 0.1462 | not significant |'
+    relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:231
+    quote: '**No CV model reaches statistical significance** at p < 0.05.'
+    relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:253
+    quote: '**Verdict**: The DINOv2 probe detects a **suggestive but inconclusive** signal.'
+    relation: supports
+  - source: guide-results
+    locator: guide/RESULTS.md:96
+    quote: '**No CV model reaches p below 0.05.** The best, the DINOv2 probe, scores <!--n:dino_probe-->47.4<!--/n-->% (9 of <!--n:triplets-->19<!--/n-->, exact p <!--n:dino_probe_p-->0.1462<!--/n-->)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: 0.474
+    ci: null
+    n: 19
+    p: 0.1462
+  falsifiable_by_en: A larger set (more donors) in which the probe reaches p<0.05, or an independent binomial computation different from 0.1462, would change the verdict.
+  falsifiable_by_ru: Больший набор (больше доноров), на котором зонд достигает p<0,05, или независимый биномиальный расчёт, отличный от 0,1462, изменили бы вердикт.
+  alternatives_en:
+  - 'The study underpowered: even a genuine 47% effect cannot reach significance at n=19 (report''s own argument).'
+  - The effect is absent and 9/19 is chance (probability about 15% under H0).
+  alternatives_ru:
+  - 'Недостаточная мощность: даже реальный эффект 47% не достигнет значимости при n=19 (аргумент отчёта).'
+  - Эффекта нет, 9/19 - случайность (вероятность около 15% при H0).
+  assumptions_en:
+  - The 19 sets are independent Bernoulli trials with chance 1/3.
+  assumptions_ru:
+  - 19 наборов - независимые испытания Бернулли с вероятностью 1/3.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-zero-shot-models-at-chance
+  claim_en: 'Zero-shot CV models cannot distinguish the experimental channels: ch19 win rates are SigLIP2-base 6/19 (31.6%), SigLIP2-SO400M 5/19 (26.3%) and BiomedCLIP 7/19 (36.8%) against 33.3% chance; scaling model size 5x or using biomedical pre-training did not help.'
+  claim_ru: 'Zero-shot CV-модели не различают экспериментальные каналы: доля побед ch19: SigLIP2-base 6/19 (31,6%), SigLIP2-SO400M 5/19 (26,3%), BiomedCLIP 7/19 (36,8%) при случайных 33,3%; увеличение модели в 5 раз и биомедицинское предобучение не помогли.'
+  type: null-result
+  polarity: negative
+  scope_en: 19 sets; 11-label prompt "A photo of {label}"; coagulation score = sum of clot/fibrin label probabilities
+  scope_ru: 19 наборов; промпт из 11 меток "A photo of {label}"; оценка коагуляции = сумма вероятностей меток сгустка/фибрина
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:159
+    quote: '| **SigLIP2-base** | 6/19 | 5/19 | 8/19 | 31.6% |'
+    relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:160
+    quote: '| **SigLIP2-SO400M** | 5/19 | 9/19 | 5/19 | 26.3% |'
+    relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:161
+    quote: '| **BiomedCLIP** | 7/19 | 5/19 | 7/19 | 36.8% |'
+    relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:307
+    quote: Scaling model size 5x or using biomedical pre-training does not help.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A different, systematically chosen label set under which a zero-shot model reaches significant ch19 identification would refute the null for that model.
+  falsifiable_by_ru: Другой систематически подобранный набор меток, при котором zero-shot модель значимо выделяет ch19, опроверг бы нулевой результат для этой модели.
+  alternatives_en:
+  - The 11-label prompt set is poorly matched to laboratory tube photos; the report states label sensitivity was not tested.
+  - There is no difference in coagulation visible in the photos, so no model can find it (consistent with the null).
+  alternatives_ru:
+  - Набор из 11 меток плохо подходит к фото пробирок; в отчёте сказано, что чувствительность к меткам не проверялась.
+  - На фото нет видимой разницы коагуляции, и никакая модель её не найдёт (согласуется с нулём).
+  assumptions_en:
+  - A coagulation score from label probabilities approximates coagulation.
+  assumptions_ru:
+  - Оценка по вероятностям меток аппроксимирует коагуляцию.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-siglip2-so400m-ch21-bias
+  claim_en: SigLIP2-SO400M shows a ch21 bias (ch21 wins in 9 of 19 sets, 47.4%) rather than detecting ch19.
+  claim_ru: SigLIP2-SO400M демонстрирует смещение к ch21 (ch21 побеждает в 9 из 19 наборов, 47,4%), а не обнаруживает ch19.
+  type: observation
+  polarity: negative
+  scope_en: SigLIP2-SO400M zero-shot, 19 sets
+  scope_ru: SigLIP2-SO400M zero-shot, 19 наборов
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:163
+    quote: SigLIP2-SO400M shows a **ch21 bias** (47.4%) rather than detecting ch19.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: 9/19 ch21 wins can be compared with the 1/3 baseline; p>0.05 would show the "bias" is within chance.
+  falsifiable_by_ru: 9/19 побед ch21 сопоставимы с базой 1/3; p>0,05 показало бы, что "смещение" в пределах случая.
+  alternatives_en:
+  - 'Chance: 9/19 vs 6.3 expected is not significant.'
+  alternatives_ru:
+  - 'Случайность: 9/19 при ожидаемых 6,3 не значимо.'
+  assumptions_en:
+  - None beyond the stated counts.
+  assumptions_ru:
+  - Кроме указанных чисел, допущений нет.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-cv-p05-anomaly
+  claim_en: All CV models score 0% ch19 for P05 (3 sets), and DINOv2 is the only CV model where ch19 wins the majority of sets for any patient (P02 and P04); the report suggests P05 has weaker visual differences or confounding factors (lighting, timing).
+  claim_ru: Все CV-модели дают 0% ch19 для P05 (3 набора), а DINOv2 - единственная CV-модель, где ch19 выигрывает большинство наборов хотя бы у одного пациента (P02 и P04); отчёт предполагает у P05 более слабые различия или искажающие факторы (освещение, время).
+  type: observation
+  polarity: negative
+  scope_en: Leave-patient-out DINOv2 and zero-shot models, 5 donors
+  scope_ru: Leave-patient-out DINOv2 и zero-shot модели, 5 доноров
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:196
+    quote: '| P05 | 3 | 0/3 (0%) | 0/3 (0%) | 0/3 (0%) | 1/3 (33%) |'
+    relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:210
+    quote: DINOv2 is the only CV model where ch19 wins the majority of sets in any patient.
+    relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:216
+    quote: All models score 0% ch19 for P05 (3 sets).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Per-set photo metadata showing equal lighting and timing for P05 would remove the confounding explanation; BiomedCLIP is not at 0% for P05 (1/3), so "all models score 0%" is itself off.
+  falsifiable_by_ru: Метаданные фото с одинаковыми освещением и временем для P05 сняли бы объяснение через искажающие факторы; BiomedCLIP для P05 не 0% (1/3), так что "все модели 0%" неточно.
+  alternatives_en:
+  - P05 shows no field effect; the "anomaly" is a normal null donor.
+  - Confounders such as lighting and timing drive the results across donors, not only P05.
+  alternatives_ru:
+  - У P05 нет эффекта поля; "аномалия" - обычный нулевой донор.
+  - Освещение и время искажают результаты у всех доноров, не только у P05.
+  assumptions_en:
+  - The per-patient table is computed correctly.
+  assumptions_ru:
+  - Пофотографическая таблица по пациентам рассчитана верно.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-dino-signal-maybe-confound
+  claim_en: The report notes that DINOv2 embeddings encode all visual features (lighting, tube position, background), so the probe signal may not be coagulation-specific, and that with p = 0.15 and 19 sets there is no consistent per-patient pattern (P05 0%, P02 60%).
+  claim_ru: Отчёт отмечает, что эмбеддинги DINOv2 кодируют все визуальные признаки (освещение, положение пробирки, фон), поэтому сигнал зонда может быть не специфичен для коагуляции, а при p = 0,15 и 19 наборах устойчивой картины по пациентам нет (P05 0%, P02 60%).
+  type: mechanism
+  polarity: negative
+  scope_en: DINOv2 probe interpretation
+  scope_ru: Интерпретация зонда DINOv2
+  record_status: stated
+  evidence_level: E1
+  design: theoretical
+  evidence:
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:251
+    quote: DINOv2 embeddings encode all visual features (lighting, tube position, background) — the signal may not be coagulation-specific
+    relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:250
+    quote: No consistent per-patient pattern (P05 = 0%, P02 = 60%)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A probe run on randomly paired photos with the same lighting and background but different channels (a negative control) separating the channels would support the confound.
+  falsifiable_by_ru: Зонд на случайно сопоставленных фото с тем же освещением и фоном, но разными каналами (отрицательный контроль), различающий каналы, поддержал бы смешение.
+  alternatives_en:
+  - The signal is real but weak.
+  alternatives_ru:
+  - Сигнал реален, но слаб.
+  assumptions_en:
+  - The report's own list of "arguments against" is not exhaustive.
+  assumptions_ru:
+  - Список "аргументов против" в отчёте не исчерпывающий.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-multichain-sam2-degrades
+  claim_en: 'Cropping to the plasma before DINOv2 degraded the probe: 5-fold CV accuracy was 47.8% on the full photo, 34.3% on the SAM-2 crop and 32.8% on the HSV crop (chance 33.3%); SigLIP2-SO400M on cropped plasma showed no channel discrimination (coag scores control 0.31, ch19 0.28, ch21 0.34).'
+  claim_ru: 'Обрезка до плазмы перед DINOv2 ухудшила зонд: точность 5-fold CV 47,8% на полном фото, 34,3% на SAM-2 кропе и 32,8% на HSV кропе (случай 33,3%); SigLIP2-SO400M на кропе плазмы не различал каналы (оценки: контроль 0,31, ch19 0,28, ch21 0,34).'
+  type: null-result
+  polarity: negative
+  scope_en: 98 photos; SAM-2 hiera-tiny segmentation (~70% coverage, HSV fallback)
+  scope_ru: 98 фото; сегментация SAM-2 hiera-tiny (~70% охват, остальное HSV)
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:276
+    quote: '| DINOv2-large **full photo** | **47.8%** | **+14.5 pp** |'
+    relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:277
+    quote: '| DINOv2-large **SAM-2 crop** | 34.3% | +1.0 pp |'
+    relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:278
+    quote: '| DINOv2-large **HSV crop** | 32.8% | −0.5 pp |'
+    relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:281
+    quote: 'SigLIP2-SO400M on cropped plasma: no channel discrimination (coag scores: control 0.31, ch19 0.28, ch21 0.34).'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: 0.343
+    ci: null
+    n: 98
+    p: null
+  falsifiable_by_en: A crop pipeline giving at least 47% on the plasma-only region would refute the degradation.
+  falsifiable_by_ru: Конвейер с кропом, дающий не менее 47% только на области плазмы, опроверг бы ухудшение.
+  alternatives_en:
+  - Cropping removes the real signal (tube context) or the full-photo signal is lighting/session artefacts that cropping removes.
+  - 'Segmentation failures: SAM-2 covers only ~70%, the rest HSV fallback with glass-wall errors.'
+  alternatives_ru:
+  - Кроп убирает реальный сигнал (контекст пробирки) либо сигнал полного фото - артефакты освещения и сессии, которые кроп удаляет.
+  - 'Сбои сегментации: SAM-2 покрывает лишь ~70%, остальное HSV с ошибками по стенкам стекла.'
+  assumptions_en:
+  - The crops contain the plasma region correctly.
+  - The 5-fold CV splits do not separate donors.
+  assumptions_ru:
+  - Кропы корректно содержат область плазмы.
+  - 5-fold CV не разделяет доноров.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-multichain-tube-context-mechanism
+  claim_en: 'The report explains the multi-chain failure by three mechanisms: tube context (meniscus shape, liquid level, reflections) carries the signal; plasma in isolation looks identical across channels; and domain mismatch with clinical imaging where pathology is visually distinct.'
+  claim_ru: 'Отчёт объясняет неудачу multi-chain тремя механизмами: сигнал несёт контекст пробирки (форма мениска, уровень жидкости, блики); плазма в отрыве выглядит одинаково у всех каналов; несоответствие домену клинических изображений, где патология видна.'
+  type: mechanism
+  polarity: positive
+  scope_en: Interpretation of the full-photo vs crop gap (47.8% vs 34.3%)
+  scope_ru: Интерпретация разрыва полное фото и кроп (47,8% и 34,3%)
+  record_status: stated
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:289
+    quote: '**Tube context carries signal.** The full-photo probe (47.8%) uses information from meniscus shape, liquid level, reflections.'
+    relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:290
+    quote: '**Plasma in isolation looks identical.** The subtle differences between channels disappear when only the liquid region is visible.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A probe on tube-context-only crops (liquid removed) that does not exceed chance would refute that tube context carries channel signal; the same probe on crops with lighting normalised would test the artefact alternative.
+  falsifiable_by_ru: Зонд на кропах только контекста пробирки (без жидкости), не превышающий случай, опроверг бы несение сигнала контекстом; тот же зонд с нормализацией освещения проверил бы альтернативу артефактов.
+  alternatives_en:
+  - Tube context differs between channels for non-biological reasons (tube volume, photo position, lighting per session) and the probe learns that.
+  - The effect is chance (p = 0.15) and the interpretation explains noise.
+  alternatives_ru:
+  - Контекст пробирки различается по каналам по небиологическим причинам (объём, положение, освещение сессии), и зонд учит это.
+  - Эффект - случайность (p = 0,15), и интерпретация объясняет шум.
+  assumptions_en:
+  - The DINOv2 full-photo signal is real.
+  - Not tested by the report (no ablation).
+  assumptions_ru:
+  - Сигнал DINOv2 на полном фото реален.
+  - Отчётом не проверено (абляции нет).
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-medsiglip-excluded-ood
+  claim_en: MedSigLIP (800M) was excluded because it was out-of-distribution for laboratory tube photographs, which reduces the number of comparable CV models to four; no MedSigLIP results are reported.
+  claim_ru: MedSigLIP (800M) исключён как находящийся вне распределения для фото лабораторных пробирок, поэтому сопоставимых CV-моделей четыре; результатов MedSigLIP не приводится.
+  type: observation
+  polarity: negative
+  scope_en: CV/ML report model list; MedSigLIP excluded from comparison
+  scope_ru: Список моделей CV/ML-отчёта; MedSigLIP исключён из сравнения
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:301
+    quote: 'MedSigLIP excluded**: The largest model (800M) was out-of-distribution for laboratory tube photos, reducing the number of comparable models to 4.'
+    relation: supports
+  - source: guide-methods
+    locator: guide/METHODS.md:16
+    quote: excluded as out of distribution, MedSigLIP (report of 2026-03-14).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A reported MedSigLIP result on the same 19 sets would show the model was run, not only excluded.
+  falsifiable_by_ru: Приведённый результат MedSigLIP на тех же 19 наборах показал бы, что модель запускали, а не просто исключили.
+  alternatives_en:
+  - The "out-of-distribution" reason was not tested; exclusion may follow from weak or unfavourable results.
+  alternatives_ru:
+  - Причина "вне распределения" не проверялась; исключение могло быть следствием слабых или неудобных результатов.
+  assumptions_en:
+  - The OOD judgment is based on the model's training domain (CT, MRI, X-ray, pathology).
+  assumptions_ru:
+  - Вывод о выходе за распределение основан на домене обучения модели (КТ, МРТ, рентген, патология).
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-zero-shot-label-sensitivity
+  claim_en: Zero-shot CV results depend on the specific 11-label set chosen, and alternative label formulations were not systematically tested; the models also ran on a single 6 GB GPU, which excluded larger variants such as SigLIP2-SO400M-896.
+  claim_ru: Результаты zero-shot CV зависят от конкретного набора из 11 меток, а альтернативные формулировки систематически не проверялись; модели запускались на одном GPU 6 ГБ, что исключило более крупные варианты (например SigLIP2-SO400M-896).
+  type: observation
+  polarity: negative
+  scope_en: CV/ML zero-shot models
+  scope_ru: Zero-shot CV-модели
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:299
+    quote: 'Zero-shot label sensitivity**: Results depend on the specific 11-label set chosen.'
+    relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:300
+    quote: 'Single GPU constraint**: All models run on RTX 3060 Laptop (6 GB VRAM)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A report of label-set ablations would refute that they were not tested.
+  falsifiable_by_ru: Отчёт об абляциях наборов меток опроверг бы утверждение, что они не проверялись.
+  alternatives_en:
+  - Ablations exist in scripts but are not described in the report.
+  alternatives_ru:
+  - Абляции есть в скриптах, но не описаны в отчёте.
+  assumptions_en:
+  - The limitations list is complete.
+  assumptions_ru:
+  - Список ограничений полон.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-llm-outperforms-cv
+  claim_en: 'The CV/ML report concludes that LLM vision outperforms CV models: Gemini (57.9%, p = 0.027) is the only method reaching statistical significance on 19 sets, while the DINOv2 probe (47.4%) is comparable to Mistral (44.4%) and GPT-5 batch (46.7%), none significant individually.'
+  claim_ru: 'Отчёт CV/ML заключает, что LLM-зрение превосходит CV-модели: Gemini (57,9%, p = 0,027) - единственный метод, достигший значимости на 19 наборах, а зонд DINOv2 (47,4%) сопоставим с Mistral (44,4%) и GPT-5 batch (46,7%), ни один по отдельности не значим.'
+  type: review-statement
+  polarity: positive
+  scope_en: 19 comparative sets; one Gemini run; 5 donors
+  scope_ru: 19 сравнительных наборов; один прогон Gemini; 5 доноров
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:313
+    quote: '**LLM vision outperforms CV models.** Gemini (57.9%, p = 0.027) is the only method reaching statistical significance on 19 sets.'
+    relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:169
+    quote: '| **Gemini 2.5 Flash** (LLM) | 11/19 | **57.9%** | +24.6 pp |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: If Gemini's 57.9% is position preference and not signal, or exact p is above 0.05 under multiplicity correction, the superiority claim loses its basis; the other LLMs are not above the CV models in the same table.
+  falsifiable_by_ru: Если 57,9% Gemini - предпочтение позиции, а не сигнал, или точное p выше 0,05 после поправки на множественность, основание превосходства теряется; другие LLM в той же таблице не выше CV-моделей.
+  alternatives_en:
+  - The "LLM > CV" ranking comes from one run of one LLM against pooled alternatives; Groq (33.3%) and GPT-5 (23.6%) are below the DINOv2 probe.
+  alternatives_ru:
+  - Ранжирование "LLM > CV" основано на одном прогоне одной LLM; Groq (33,3%) и GPT-5 (23,6%) ниже зонда DINOv2.
+  assumptions_en:
+  - The fixed letter order does not inflate LLM scores.
+  - Rates are comparable across CV and LLM methods.
+  assumptions_ru:
+  - Фиксированный порядок букв не завышает оценки LLM.
+  - Доли сопоставимы между CV- и LLM-методами.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-cv-consistent-with-llm-claim
+  claim_en: The CV/ML report states that the DINOv2 probe result is consistent with the LLM findings (ch19 shows elevated coagulation signal), but that CV models alone cannot confirm or quantify the effect on the current 67 photos.
+  claim_ru: Отчёт CV/ML указывает, что результат зонда DINOv2 согласуется с выводами LLM (у ch19 повышен сигнал коагуляции), но CV-модели сами по себе не могут подтвердить или оценить эффект на текущих 67 фото.
+  type: review-statement
+  polarity: positive
+  scope_en: Combined-evidence statement; 67 photos
+  scope_ru: Сводное утверждение; 67 фото
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:315
+    quote: '**Combined evidence**: The DINOv2 probe result is consistent with LLM findings — ch19 shows elevated coagulation signal — but CV models alone cannot confirm or quantify this effect on the current dataset of 67 photos.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The DINOv2 probe and the LLM results being separately explainable by lighting or position confounds (no independence) would remove the "combined evidence".
+  falsifiable_by_ru: Если результаты зонда DINOv2 и LLM объясняются по отдельности освещением или позицией (нет независимости), "сводное свидетельство" исчезает.
+  alternatives_en:
+  - Both methods read the same photos, so agreement is not independent confirmation.
+  alternatives_ru:
+  - Оба метода читают одни и те же фото, и согласие не является независимым подтверждением.
+  assumptions_en:
+  - Both methods measure coagulation.
+  assumptions_ru:
+  - Оба метода измеряют коагуляцию.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-cv-two-protocols-47-4-vs-47-8
+  claim_en: DINOv2 full-photo accuracy is 47.4% under leave-one-set-out CV and 47.8% under 5-fold CV; the report attributes the difference to fold boundaries and states both evaluate on held-out data with no leakage.
+  claim_ru: Точность DINOv2 на полном фото 47,4% при leave-one-set-out и 47,8% при 5-fold CV; отчёт объясняет разницу границами фолдов и заявляет, что обе оценки на отложенных данных без утечки.
+  type: method
+  polarity: 'null'
+  scope_en: DINOv2-large probe, two cross-validation schemes
+  scope_ru: Зонд DINOv2-large, две схемы кросс-валидации
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:283
+    quote: '*Note: DINOv2 full-photo shows 47.8% here (5-fold CV) vs 47.4% in Section 4.1 (leave-one-set-out CV) due to different fold boundaries. Both evaluate on held-out data with no leakage.*'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: If 5-fold folds put photos of the same set in both train and test, the "no leakage" claim fails; the metrics also differ in kind (accuracy over 98 photos vs winner picks over 19 sets).
+  falsifiable_by_ru: Если фолды 5-fold помещают фото одного набора и в обучение, и в тест, утверждение "без утечки" неверно; метрики также различаются по типу (точность по 98 фото и выбор победителя по 19 наборам).
+  alternatives_en:
+  - The two numbers measure different things and only coincide numerically.
+  alternatives_ru:
+  - Две цифры измеряют разное и совпадают лишь численно.
+  assumptions_en:
+  - The 5-fold splits are grouped by set or donor.
+  assumptions_ru:
+  - Фолды 5-fold сгруппированы по набору или донору.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-dino-leave-patient-out-9-of-19
+  claim_en: Under leave-patient-out CV (probe trained on the other 4 donors) the DINOv2 probe also wins ch19 in 9 of 19 sets (47.4%), with ch19 majority in 2 of 5 patients (P02, P04); BiomedCLIP 7/19 and SigLIP2 models never reach a ch19 majority for any patient.
+  claim_ru: При leave-patient-out CV (зонд обучен на 4 других донорах) зонд DINOv2 тоже выигрывает ch19 в 9 из 19 наборов (47,4%), большинство ch19 у 2 из 5 пациентов (P02, P04); BiomedCLIP 7/19, а модели SigLIP2 ни у одного пациента не дают большинства ch19.
+  type: observation
+  polarity: positive
+  scope_en: Per-patient batch analysis; 5 donors
+  scope_ru: Пофотографический анализ по пациентам; 5 доноров
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:205
+    quote: '| **DINOv2-large** (leave-patient-out) | 9/19 | **47.4%** | **2/5** (P02, P04) |'
+    relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:210
+    quote: Zero-shot models never achieve ch19 majority for any patient.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: 0.474
+    ci: null
+    n: 19
+    p: null
+  falsifiable_by_en: Per-fold prediction files showing set-level overlap between train and test donors would refute the leave-patient-out claim.
+  falsifiable_by_ru: Файлы предсказаний по фолдам с пересечением доноров между обучением и тестом опровергли бы схему leave-patient-out.
+  alternatives_en:
+  - Identical 9/19 under two schemes could mean predictions are driven by something other than learned donor-specific cues, or the schemes are not what they say.
+  - Only 2 of 5 donors show ch19 majority, consistent with chance.
+  alternatives_ru:
+  - Одинаковые 9/19 при двух схемах могут означать, что предсказания определяются иным, либо схемы не те, что заявлены.
+  - Лишь у 2 из 5 доноров большинство ch19, что согласуется со случаем.
+  assumptions_en:
+  - The same 19 sets and the same win rule are used.
+  assumptions_ru:
+  - Используются те же 19 наборов и то же правило победы.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
+- id: f-blinded-llm-and-cv-ml-hsv-sam2-coverage
+  claim_en: Plasma segmentation by HSV thresholds covers 98 of 98 photos, while SAM-2 (sam2.1-hiera-tiny with HSV scoring) covers about 70% with HSV as fallback for the rest.
+  claim_ru: Сегментация плазмы по порогам HSV охватывает 98 из 98 фото, а SAM-2 (sam2.1-hiera-tiny с HSV-оценкой) - около 70% с HSV для остальных.
+  type: method
+  polarity: 'null'
+  scope_en: Multi-chain pipeline, 98 photos
+  scope_ru: Multi-chain конвейер, 98 фото
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:267
+    quote: '| **HSV thresholding** | Plasma detected by color range (H:12–50, S:35–255, V:60–230), morphological cleanup, largest component | 98/98 (100%) |'
+    relation: supports
+  - source: report-2026-03-14-cv-ml
+    locator: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:268
+    quote: ~70% (HSV fallback for rest)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Per-photo segmentation masks in ml_results_v3_multichain showing different SAM-2 coverage would refute the ~70% figure.
+  falsifiable_by_ru: Маски сегментации по фото в ml_results_v3_multichain с другим охватом SAM-2 опровергли бы значение ~70%.
+  alternatives_en:
+  - The mask check is by HSV score only, so "coverage" is not verified against ground truth.
+  alternatives_ru:
+  - Проверка маски идёт только по HSV-оценке, поэтому "охват" не сверен с эталоном.
+  assumptions_en:
+  - HSV 100% coverage means a mask was produced, not that it is correct.
+  assumptions_ru:
+  - HSV 100% означает, что маска получена, а не что она верна.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-blood-plasma-0104
