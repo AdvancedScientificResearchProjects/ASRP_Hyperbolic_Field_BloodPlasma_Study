@@ -16,16 +16,22 @@ The hypothesis of the protocol issue is that hyperbolic-field exposure affects p
 
 **What it is not.** There is no clotting-time, fibrinogen, D-dimer, PT or APTT measurement anywhere in the repository. Everything below the photographs is computed from pictures. The authors' own computer-vision report calls its best result "suggestive but inconclusive". Read the study as hypothesis-generating, not as evidence that the field affects coagulation (see [Evidence](EVIDENCE.md)).
 
-| Repository | Status |
-|---|---|
-| `Hyperbolic_Field_BloodPlasma_Study` | Active Research (self-declared; content last updated 26 March 2026) |
+*Repository · Status*
+
+- `Hyperbolic_Field_BloodPlasma_Study`<br>Active Research (self-declared; content last updated 26 March 2026)
 
 **Organization:** Advanced Scientific Research Projects (ASRP), part of the ASRP ecosystem. The repository is public.
 
 ## Design and protocol
 
 <div align="center">
-<a href="assets/diagrams/study-design.en.svg"><img src="assets/diagrams/study-design.en.svg" width="100%" alt="Flow from left to right: donors, three conditions (control, channel 19, channel 21), photographs, three kinds of reader (classical CV rejected by the repository, CV and zero-shot models weak, LLM vision providers partly); a box lists what is not in the repository: clotting time, biochemistry, emitter specification"></a>
+<a href="assets/diagrams/study-design.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/study-design-mobile.en.svg"><img src="assets/diagrams/study-design.en.svg" width="100%" alt="Flow from left to right: donors, three conditions (control, channel 19, channel 21), photographs, three kinds of reader (classical CV rejected by the repository, CV and zero-shot models weak, LLM vision providers partly); a box lists what is not in the repository: clotting time, biochemistry, emitter specification"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Flow from left to right. 7 donors give plasma. Each donor's plasma is split into three conditions: untreated control, channel 19 (labelled time acceleration) and channel 21 (labelled time deceleration), exposed for roughly an hour. The tubes are photographed with a phone on an LED panel, giving 101 photographs. Three kinds of reader score the photographs: classical computer vision, computer-vision and zero-shot models, and LLM vision providers, run unblinded and blinded (10 blinded runs by 4 providers). No clotting-time or biochemical measurement exists in the repository.
+
+</details>
 </div>
 
 The protocol summary (`original_research/reports/experiment_protocol_en.md`) states:
@@ -38,7 +44,13 @@ The protocol summary (`original_research/reports/experiment_protocol_en.md`) sta
 
 **The protocol documents disagree** on several points (exposure time, tube type, centrifugation settings, anticoagulant); the differences are listed on [Open questions](OPEN.md) and none is resolved here. The preregistered design (OSF) is a mixed between- and within-donor design with 5-10 donors and 30-60 aliquots, primary outcomes clot-formation time and clot degradation rate, ANOVA with two-sided p below .05 and Tukey-Kramer comparisons. The clot-time outcomes were never measured; the photographs stand in for them.
 
-<a href="assets/diagrams/redraw-overview.en.svg"><img src="assets/diagrams/redraw-overview.en.svg" width="100%" alt="Research overview: donors, plasma separation, exposure to channel 19, channel 21 and control, photography, AI/ML and statistics, reports"></a>
+<a href="assets/diagrams/redraw-overview.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/redraw-overview-mobile.en.svg"><img src="assets/diagrams/redraw-overview.en.svg" width="100%" alt="Research overview: donors, plasma separation, exposure to channel 19, channel 21 and control, photography, AI/ML and statistics, reports"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Flow chart. Blood donors, 7 patients, then plasma separation, then hyperbolic field exposure, which branches into four: time-lapse photography, channel 19 (time acceleration, claimed only), channel 21 (time deceleration, claimed only) and control (no exposure). Photography continues to AI/ML analysis, statistical analysis and scientific reports.
+
+</details>
 
 Original figure: <a href="../original_research/charts/mermaid/root_1.png"><code>original_research/charts/mermaid/root_1.png</code></a>
 

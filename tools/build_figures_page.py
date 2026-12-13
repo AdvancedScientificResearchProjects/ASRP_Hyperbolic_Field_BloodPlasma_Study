@@ -3,7 +3,9 @@
     python3 tools/build_figures_page.py
 Every PNG/JPG/SVG of the pre-showcase tree is either embedded on a page, listed here, or (raw photographs and the
 per-donor photo folders) deliberately left out as data. tests/test_no_loss.py checks the list against git."""
-import os, subprocess
+import os, subprocess, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from phone_tables import narrow  # tables too wide for a phone become two-column tables or lists (no text dropped)
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 M = "original_research/charts/mermaid/"
 RP = "original_research/reports/"
@@ -171,7 +173,10 @@ def build(lang):
     a("The banner, the study diagrams (`study-design`, `units`, `claimed-vs-shown`, `blinded-results`, `timeline`), the navigation icons and the redraws above live in `guide/assets/`, are built by `tools/build_visuals.py` and `tools/build_redraws.py`, and carry no donor-level data."
       if en else "Баннер, диаграммы исследования (`study-design`, `units`, `claimed-vs-shown`, `blinded-results`, `timeline`), навигационные иконки и шесть перерисовок выше лежат в `guide/assets/`, собираются `tools/build_visuals.py` и `tools/build_redraws.py` и не содержат данных по донорам.")
     a("")
-    return "\n".join(L)
+    a("Each of these figures except the icons also has a phone twin, `NAME-mobile.%s.svg` next to `NAME.%s.svg`: the same labels and numbers laid out for a narrow screen, built by the same tools. Pages show it on screens up to 600 px wide." % (lang, lang)
+      if en else "У каждого из этих рисунков, кроме иконок, есть вариант для телефона, `NAME-mobile.%s.svg` рядом с `NAME.%s.svg`: те же подписи и числа, разложенные для узкого экрана, собираются теми же инструментами. Страницы показывают его на экранах шириной до 600 px." % (lang, lang))
+    a("")
+    return "\n".join(narrow("\n".join(L).split("\n")))
 
 
 for lang, name in (("en", "FIGURES.md"), ("ru", "FIGURES.ru.md")):
