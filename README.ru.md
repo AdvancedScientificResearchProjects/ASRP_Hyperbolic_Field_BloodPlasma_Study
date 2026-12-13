@@ -2,7 +2,13 @@
 
 <div align="center">
 
-<img src="guide/assets/banner/hero-banner.ru.svg" width="100%" alt="Blood Plasma Study: три пробирки с подписями контроль, канал 19 и канал 21, заголовок и три посчитанных числа: доноры и фотографии, триплеты для слепой оценки, слепые прогоны (сгенерированная иллюстрация)">
+<picture><source media="(max-width: 600px)" srcset="guide/assets/banner/hero-banner-mobile.ru.svg"><img src="guide/assets/banner/hero-banner.ru.svg" width="100%" alt="Blood Plasma Study: три пробирки с подписями контроль, канал 19 и канал 21, заголовок и три посчитанных числа: доноры и фотографии, триплеты для слепой оценки, слепые прогоны (сгенерированная иллюстрация)"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Сгенерированная иллюстрация, не скриншот. Слева три пробирки: контроль, канал 19 и канал 21; заголовок; три числа, посчитанные по репозиторию: 7 доноров и 101 фотографий, 19 триплетов для слепой оценки, 10 слепых прогонов провайдеров. Подвал: данных о времени свёртывания и биохимии в репозитории нет.
+
+</details>
 
 # ИССЛЕДОВАНИЕ ПЛАЗМЫ КРОВИ ПОД ГИПЕРБОЛИЧЕСКИМИ ПОЛЯМИ
 
@@ -75,9 +81,9 @@
 
 **Чем оно не является.** Во всём репозитории нет ни одного измерения времени свёртывания, фибриногена, D-димера, PT или APTT. Всё ниже фотографий вычислено по картинкам. Собственный отчёт авторов по компьютерному зрению называет лучший результат «наводящим, но неубедительным» (suggestive but inconclusive). Исследование нужно читать как порождающее гипотезы, а не как доказательство влияния поля на свёртывание (см. [Свидетельства](guide/EVIDENCE.ru.md)).
 
-| Репозиторий | Статус |
-|---|---|
-| `Hyperbolic_Field_BloodPlasma_Study` | Active Research (заявлено самим репозиторием; содержание обновлено 26 марта 2026) |
+*Репозиторий · Статус*
+
+- `Hyperbolic_Field_BloodPlasma_Study`<br>Active Research (заявлено самим репозиторием; содержание обновлено 26 марта 2026)
 
 **Организация:** Advanced Scientific Research Projects (ASRP), часть экосистемы ASRP. Репозиторий публичный.
 <!-- /excerpt -->
@@ -90,7 +96,13 @@
 
 <!-- excerpt STUDY 1 -->
 <div align="center">
-<a href="guide/assets/diagrams/study-design.ru.svg"><img src="guide/assets/diagrams/study-design.ru.svg" width="100%" alt="Поток слева направо: доноры, три условия (контроль, канал 19, канал 21), фотографии, три вида читателей (классический CV отвергнут самим репозиторием, CV и zero-shot модели слабо, LLM-провайдеры частично); блок перечисляет, чего нет в репозитории: времени свёртывания, биохимии, спецификации излучателей"></a>
+<a href="guide/assets/diagrams/study-design.ru.svg"><picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/study-design-mobile.ru.svg"><img src="guide/assets/diagrams/study-design.ru.svg" width="100%" alt="Поток слева направо: доноры, три условия (контроль, канал 19, канал 21), фотографии, три вида читателей (классический CV отвергнут самим репозиторием, CV и zero-shot модели слабо, LLM-провайдеры частично); блок перечисляет, чего нет в репозитории: времени свёртывания, биохимии, спецификации излучателей"></picture></a>
+
+<details><summary>Описание рисунка</summary>
+
+Поток слева направо. 7 доноров дают плазму. Плазма каждого донора делится на три условия: контроль без воздействия, канал 19 (метка: ускорение времени) и канал 21 (метка: замедление времени); экспозиция около часа. Пробирки фотографируют телефоном на светодиодной панели: 101 фотографий. Фотографии оценивают три вида читателей: классическое компьютерное зрение, модели зрения и zero-shot, и LLM-провайдеры с видением, вслепую и без слепоты (10 слепых прогонов, 4 провайдера). Измерений времени свёртывания и биохимии в репозитории нет.
+
+</details>
 </div>
 
 Резюме протокола (`original_research/reports/experiment_protocol_ru.md`) сообщает:
@@ -103,7 +115,13 @@
 
 **Документы протокола расходятся** по нескольким пунктам (время экспозиции, тип пробирок, режим центрифугирования, антикоагулянт); различия перечислены на странице [Открытые вопросы](guide/OPEN.ru.md), здесь ни одно не разрешено. Предрегистрированный дизайн (OSF): смешанный дизайн между донорами и внутри доноров, 5-10 доноров и 30-60 аликвот, первичные исходы время образования сгустка и скорость его деградации, ANOVA с двусторонним p ниже .05 и сравнениями Tukey-Kramer. Времена свёртывания никогда не измерялись; их заменяют фотографии.
 
-<a href="guide/assets/diagrams/redraw-overview.ru.svg"><img src="guide/assets/diagrams/redraw-overview.ru.svg" width="100%" alt="Обзор исследования: доноры, центрифугирование, воздействие на канал 19, канал 21 и контроль, съёмка, ИИ/МЛ и статистика, отчёты"></a>
+<a href="guide/assets/diagrams/redraw-overview.ru.svg"><picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/redraw-overview-mobile.ru.svg"><img src="guide/assets/diagrams/redraw-overview.ru.svg" width="100%" alt="Обзор исследования: доноры, центрифугирование, воздействие на канал 19, канал 21 и контроль, съёмка, ИИ/МЛ и статистика, отчёты"></picture></a>
+
+<details><summary>Описание рисунка</summary>
+
+Блок-схема. Доноры крови, 7 пациентов, затем центрифугирование, затем воздействие гиперболического поля, которое делится на четыре: покадровая съёмка, канал 19 (ускорение времени, только заявлено), канал 21 (замедление времени, только заявлено) и контроль (без воздействия). Съёмка продолжается анализом ИИ/МЛ, статистическим анализом и научными отчётами.
+
+</details>
 
 Исходная схема: <a href="original_research/charts/mermaid/root_1.png"><code>original_research/charts/mermaid/root_1.png</code></a>
 <!-- /excerpt -->
@@ -118,7 +136,13 @@
 Набор данных: фотографии пробирок с плазмой (<!--n:photos-->101<!--/n-->) от <!--n:donors_ru-->7 доноров<!--/n-->, отсканированные протоколы в PDF (<!--n:pdfs-->11<!--/n-->) и журналы по донорам. Числа заново выведены из файлов `analysis.json` по донорам и из дерева файлов (`tools/facts.py`) и сходятся с цифрами README папки исследования. Сырой материал чувствителен (см. [Этика](guide/ETHICS.ru.md)): журналы доноров содержат группу крови и поминутные времена, поэтому здесь только агрегаты.
 
 <div align="center">
-<a href="guide/assets/diagrams/units.ru.svg"><img src="guide/assets/diagrams/units.ru.svg" width="100%" alt="Четыре блока слева направо: доноры, независимая единица, меньше десяти; фотографии, много на донора и не независимы; триплеты для слепой оценки от пяти доноров; слепые прогоны, повторы тех же триплетов у четырёх провайдеров"></a>
+<a href="guide/assets/diagrams/units.ru.svg"><picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/units-mobile.ru.svg"><img src="guide/assets/diagrams/units.ru.svg" width="100%" alt="Четыре блока слева направо: доноры, независимая единица, меньше десяти; фотографии, много на донора и не независимы; триплеты для слепой оценки от пяти доноров; слепые прогоны, повторы тех же триплетов у четырёх провайдеров"></picture></a>
+
+<details><summary>Описание рисунка</summary>
+
+Четыре блока со стрелками. 7 доноров. 101 фотографий, они не независимы: один донор даёт много снимков. 19 триплетов для слепой оценки (по одному снимку на условие) от 5 доноров. Вердикты провайдеров: Gemini 19, Perplexity 33, GPT-5 55 и Groq 57 по повторным прогонам тех же триплетов: это повторы, а не новые данные.
+
+</details>
 </div>
 
 ### Спецификации визуализации
@@ -139,12 +163,12 @@
 
 Прежний README перечислял такие категории <!--n:photos-->101<!--/n--> фотографий:
 
-| Категория | Количество | Описание |
-|---|---|---|
-| Размеченные одноканальные | 40 фото | 13 контроль, 14 канал 19, 13 канал 21 |
-| Одноканальные, выведенные из EXIF | 15 фото | Один донор, канал выведен по меткам времени камеры |
-| Многоканальные сравнения | 34 фото | 2-6 пробирок на фото, всего 75 пробирок |
-| Неклассифицированные | 12 фото | Метки протокола нет |
+| Категория | Количество · Описание |
+|---|---|
+| Размеченные одноканальные | 40 фото<br>13 контроль, 14 канал 19, 13 канал 21 |
+| Одноканальные, выведенные из EXIF | 15 фото<br>Один донор, канал выведен по меткам времени камеры |
+| Многоканальные сравнения | 34 фото<br>2-6 пробирок на фото, всего 75 пробирок |
+| Неклассифицированные | 12 фото<br>Метки протокола нет |
 
 Категории дают в сумме 101 фотографию. Отчёт по CV считает те же снимки как 67 одноканальных и 34 многопробирочных, поэтому число одноканальных зависит от того, включены ли снимки, выведенные из EXIF.
 <!-- /excerpt -->
@@ -164,16 +188,16 @@
 
 ### Провайдеры анализа (как в прежнем README)
 
-| Провайдер | Модель | Тип анализа | Статус |
-|---|---|---|---|
-| ASRP Science-LLM | SAM-2 + SigLIP2 + DINOv2 | Computer Vision + ML | Завершено |
-| Claude Opus 4.6 | Multimodal | LLM Vision | Завершено |
-| Gemini 2.5 Flash | Google | LLM Vision | Завершено (p=0.027) |
-| GPT-5 | OpenAI | LLM Vision | Завершено |
-| Perplexity | Perplexity | LLM Vision | Завершено |
-| DINOv2 Linear Probe | Meta | Computer Vision | Завершено (p=0.15) |
-| BiomedCLIP | Specialized Medical | Medical CV | Уровень случайности (36.8%) |
-| MedSigLIP | Specialized Medical | Medical CV | Вне распределения |
+| Провайдер | Модель · Тип анализа · Статус |
+|---|---|
+| ASRP Science-LLM | SAM-2 + SigLIP2 + DINOv2<br>Computer Vision + ML<br>*Статус:* Завершено |
+| Claude Opus 4.6 | Multimodal<br>LLM Vision<br>*Статус:* Завершено |
+| Gemini 2.5 Flash | Google<br>LLM Vision<br>*Статус:* Завершено (p=0.027) |
+| GPT-5 | OpenAI<br>LLM Vision<br>*Статус:* Завершено |
+| Perplexity | Perplexity<br>LLM Vision<br>*Статус:* Завершено |
+| DINOv2 Linear Probe | Meta<br>Computer Vision<br>*Статус:* Завершено (p=0.15) |
+| BiomedCLIP | Specialized Medical<br>Medical CV<br>*Статус:* Уровень случайности (36.8%) |
+| MedSigLIP | Specialized Medical<br>Medical CV<br>*Статус:* Вне распределения |
 
 Прежний README называл провайдерами «8 моделей LLM + CV». В слепом сравнении фактически участвовали <!--n:blinded_providers-->4<!--/n--> семейства провайдеров в <!--n:blinded_runs-->10<!--/n--> прогонах (см. [Результаты](guide/RESULTS.ru.md)); колонка статуса фиксирует, что прогон завершён, а не что его результат есть находка.
 
@@ -187,14 +211,14 @@
 <!-- excerpt METHODS 1 stop=^###.Конвейер -->
 ### Все отчёты
 
-| # | Отчёт | Дата | Статус | Прямая ссылка |
-|---|---|---|---|---|
-| 1 | Протокол эксперимента | 2026-02 | Завершено | [EN](original_research/reports/experiment_protocol_en.md) \| [RU](original_research/reports/experiment_protocol_ru.md) |
-| 2 | Мультипровайдерный AI-анализ изображений | 2026-02-25 | Завершено | [EN](original_research/reports/2026-02-25_ai-analysis/report_en.md) \| [RU](original_research/reports/2026-02-25_ai-analysis/report_ru.md) |
-| 3 | LLM Vision анализ сгустков | 2026-02-26 | Завершено | [EN](original_research/reports/2026-02-26_llm-vision-analysis/report_en.md) \| [RU](original_research/reports/2026-02-26_llm-vision-analysis/report_ru.md) |
-| 4 | Сравнительный анализ LLM | 2026-03-12 | Завершено | [EN](original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md) \| [RU](original_research/reports/2026-03-12_comparative-llm-analysis/report_ru.md) |
-| 5 | Computer Vision + ML анализ | 2026-03-14 | Завершено | [EN](original_research/reports/2026-03-14_cv-ml-analysis/report_en.md) \| [RU](original_research/reports/2026-03-14_cv-ml-analysis/report_ru.md) |
-| 6 | Интеграция биохимического анализа | In Progress | In Production | [Issue #5](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/5) |
+| # | Отчёт · Дата · Статус · Прямая ссылка |
+|---|---|
+| 1 | Протокол эксперимента<br>2026-02<br>*Статус:* Завершено<br>*Прямая ссылка:* [EN](original_research/reports/experiment_protocol_en.md) \| [RU](original_research/reports/experiment_protocol_ru.md) |
+| 2 | Мультипровайдерный AI-анализ изображений<br>2026-02-25<br>*Статус:* Завершено<br>*Прямая ссылка:* [EN](original_research/reports/2026-02-25_ai-analysis/report_en.md) \| [RU](original_research/reports/2026-02-25_ai-analysis/report_ru.md) |
+| 3 | LLM Vision анализ сгустков<br>2026-02-26<br>*Статус:* Завершено<br>*Прямая ссылка:* [EN](original_research/reports/2026-02-26_llm-vision-analysis/report_en.md) \| [RU](original_research/reports/2026-02-26_llm-vision-analysis/report_ru.md) |
+| 4 | Сравнительный анализ LLM<br>2026-03-12<br>*Статус:* Завершено<br>*Прямая ссылка:* [EN](original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md) \| [RU](original_research/reports/2026-03-12_comparative-llm-analysis/report_ru.md) |
+| 5 | Computer Vision + ML анализ<br>2026-03-14<br>*Статус:* Завершено<br>*Прямая ссылка:* [EN](original_research/reports/2026-03-14_cv-ml-analysis/report_en.md) \| [RU](original_research/reports/2026-03-14_cv-ml-analysis/report_ru.md) |
+| 6 | Интеграция биохимического анализа<br>In Progress<br>*Статус:* In Production<br>*Прямая ссылка:* [Issue #5](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/5) |
 
 У отчёта 6 нет файла отчёта: биохимических данных в репозитории нет (см. [Свидетельства](guide/EVIDENCE.ru.md)).
 <!-- /excerpt -->
@@ -207,17 +231,23 @@
 
 <!-- excerpt RESULTS 1 -->
 <div align="center">
-<a href="guide/assets/diagrams/blinded-results.ru.svg"><img src="guide/assets/diagrams/blinded-results.ru.svg" width="100%" alt="Горизонтальные столбцы доли слепых вердиктов с каналом 19: Gemini 57.9 процента в одном прогоне, Perplexity 36.4, Groq 33.3, GPT-5 23.6, линия случайности на 33.3 процента"></a>
+<a href="guide/assets/diagrams/blinded-results.ru.svg"><picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/blinded-results-mobile.ru.svg"><img src="guide/assets/diagrams/blinded-results.ru.svg" width="100%" alt="Горизонтальные столбцы доли слепых вердиктов с каналом 19: Gemini 57.9 процента в одном прогоне, Perplexity 36.4, Groq 33.3, GPT-5 23.6, линия случайности на 33.3 процента"></picture></a>
+
+<details><summary>Описание рисунка</summary>
+
+Горизонтальные столбцы: доля слепых вердиктов, назвавших канал 19 самым свёрнутым образцом, и линия случайности 33.3 процента. Gemini 57.9 процента из 19 вердиктов, один прогон (выше случайности, один прогон). Perplexity 36.4 из 33, Groq 33.3 из 57, GPT-5 23.6 из 55 (на уровне случайности или ниже). Числа пересчитаны по сырым файлам результатов.
+
+</details>
 </div>
 
 Слепые вердикты пересчитаны по сырым файлам `results.json` скриптом `tools/facts.py`; итоги равны сводной таблице отчёта.
 
-| Провайдер | Прогонов | Вердиктов | Канал 19 | Контроль | Канал 21 | Доля канала 19 |
-|---|---:|---:|---:|---:|---:|---:|
-| Gemini 2.5 flash-lite | <!--n:gemini_runs-->1<!--/n--> | <!--n:gemini_n-->19<!--/n--> | <!--n:gemini_ch19-->11<!--/n--> | <!--n:gemini_ctrl-->5<!--/n--> | <!--n:gemini_ch21-->3<!--/n--> | <!--n:gemini_pct-->57.9<!--/n-->% |
-| Perplexity sonar-pro | <!--n:perplexity_runs-->3<!--/n--> | <!--n:perplexity_n-->33<!--/n--> | <!--n:perplexity_ch19-->12<!--/n--> | <!--n:perplexity_ctrl-->8<!--/n--> | <!--n:perplexity_ch21-->13<!--/n--> | <!--n:perplexity_pct-->36.4<!--/n-->% |
-| Groq Llama 4 Scout | <!--n:groq_runs-->3<!--/n--> | <!--n:groq_n-->57<!--/n--> | <!--n:groq_ch19-->19<!--/n--> | <!--n:groq_ctrl-->26<!--/n--> | <!--n:groq_ch21-->12<!--/n--> | <!--n:groq_pct-->33.3<!--/n-->% |
-| GPT-5 | <!--n:openai_runs-->3<!--/n--> | <!--n:openai_n-->55<!--/n--> | <!--n:openai_ch19-->13<!--/n--> | <!--n:openai_ctrl-->13<!--/n--> | <!--n:openai_ch21-->29<!--/n--> | <!--n:openai_pct-->23.6<!--/n-->% |
+| Провайдер | Прогонов · Вердиктов · Канал 19 · Контроль · Канал 21 · Доля канала 19 |
+|---|---|
+| Gemini 2.5 flash-lite | <!--n:gemini_runs-->1<!--/n--><br><!--n:gemini_n-->19<!--/n--><br>*Канал 19:* <!--n:gemini_ch19-->11<!--/n--><br>*Контроль:* <!--n:gemini_ctrl-->5<!--/n--><br>*Канал 21:* <!--n:gemini_ch21-->3<!--/n--><br>*Доля канала 19:* <!--n:gemini_pct-->57.9<!--/n-->% |
+| Perplexity sonar-pro | <!--n:perplexity_runs-->3<!--/n--><br><!--n:perplexity_n-->33<!--/n--><br>*Канал 19:* <!--n:perplexity_ch19-->12<!--/n--><br>*Контроль:* <!--n:perplexity_ctrl-->8<!--/n--><br>*Канал 21:* <!--n:perplexity_ch21-->13<!--/n--><br>*Доля канала 19:* <!--n:perplexity_pct-->36.4<!--/n-->% |
+| Groq Llama 4 Scout | <!--n:groq_runs-->3<!--/n--><br><!--n:groq_n-->57<!--/n--><br>*Канал 19:* <!--n:groq_ch19-->19<!--/n--><br>*Контроль:* <!--n:groq_ctrl-->26<!--/n--><br>*Канал 21:* <!--n:groq_ch21-->12<!--/n--><br>*Доля канала 19:* <!--n:groq_pct-->33.3<!--/n-->% |
+| GPT-5 | <!--n:openai_runs-->3<!--/n--><br><!--n:openai_n-->55<!--/n--><br>*Канал 19:* <!--n:openai_ch19-->13<!--/n--><br>*Контроль:* <!--n:openai_ctrl-->13<!--/n--><br>*Канал 21:* <!--n:openai_ch21-->29<!--/n--><br>*Доля канала 19:* <!--n:openai_pct-->23.6<!--/n-->% |
 
 Что из этого следует:
 
@@ -237,7 +267,13 @@
 
 <!-- excerpt EVIDENCE 0 -->
 <div align="center">
-<a href="guide/assets/diagrams/claimed-vs-shown.ru.svg"><img src="guide/assets/diagrams/claimed-vs-shown.ru.svg" width="100%" alt="Шесть строк: эффект (заявлено подтверждение гипотезы, показано наводящее, но неубедительное, частично), значимость (заявлено p 0.027 значимо, показан один прогон, буква B всегда канал 19, слабо), сгустки (заявлено минус 37 и 42 процента, детектор отвергнут собственным отчётом репозитория), биохимия (заявлен фибриноген, данных нет, нет в репо), патент (заявлена защищённая технология, показана заявка, только заявлено), статья (планировалась на апрель-май 2026, рукописи нет, в планах)"></a>
+<a href="guide/assets/diagrams/claimed-vs-shown.ru.svg"><picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/claimed-vs-shown-mobile.ru.svg"><img src="guide/assets/diagrams/claimed-vs-shown.ru.svg" width="100%" alt="Шесть строк: эффект (заявлено подтверждение гипотезы, показано наводящее, но неубедительное, частично), значимость (заявлено p 0.027 значимо, показан один прогон, буква B всегда канал 19, слабо), сгустки (заявлено минус 37 и 42 процента, детектор отвергнут собственным отчётом репозитория), биохимия (заявлен фибриноген, данных нет, нет в репо), патент (заявлена защищённая технология, показана заявка, только заявлено), статья (планировалась на апрель-май 2026, рукописи нет, в планах)"></picture></a>
+
+<details><summary>Описание рисунка</summary>
+
+Шесть строк слева направо: тема, что говорят тексты, что показывают данные и код, слово-состояние. Эффект на свёртывание: README пишет, что гипотеза подтверждена; отчёты называют лучший результат CV наводящим, но неубедительным, p 0.1462 (частично). Значимость: README называет p = 0.027 значимым; один прогон из 19 вердиктов, точное одностороннее p 0.024, позиция смешана с каналом (слабо). Число сгустков: -37 и -42 процента в README; у CV-детектора за ними более 95 процентов ложных срабатываний по собственному отчёту репозитория (отвергнуто). Биохимия: фибриноген r = 0.72 заявлен, данных нет (нет в репо). Патент: README пишет, что технология защищена; это заявка (только заявлено). Статья: планировалась на апрель-май 2026, рукописи нет (в планах).
+
+</details>
 </div>
 
 Вывод в одном абзаце: это **пилот с настоящим набором данных** (<!--n:photos-->101<!--/n--> фотографий от <!--n:donors_ru-->7 доноров<!--/n-->, сохранены, посчитаны и согласованы) и **слабый, в основном отрицательный анализ этих данных**. Самое сильное число — один слепой прогон Gemini (<!--n:gemini_ch19-->11<!--/n--> из <!--n:triplets_ru-->19 триплетов<!--/n-->), который не отличить от предпочтения позиции; результаты компьютерного зрения на уровне случайности или ниже; а README и документы задач формулируют эффект сильнее, чем отчёты под ними. Ничто здесь не показывает, что поле влияет на свёртывание, и ничто не показывает, что не влияет: эксперимент свёртывание не измерял. У каждой строки ниже есть файл (и строка), который её поддерживает.
@@ -253,7 +289,13 @@
 Исследование названо первым биологическим испытанием излучателей гиперболического поля, описанных в патентной **заявке**: KZ 2025/1095.1, «Фрактальная биомедицинская система» (FBHFS). Заявка — это притязание в области интеллектуальной собственности. Она не является выданным патентом и не подтверждает ни метод, ни результаты этого исследования. Прежний README писал, что исследование «использует технологию, защищённую патентом»; репозиторий патента и таблица программы в том же README указывают статус «Подан». Репозиторий не называет заявителей; заявка не является выданным патентом.
 
 <div align="center">
-<a href="guide/assets/diagrams/redraw-patent.ru.svg"><img src="guide/assets/diagrams/redraw-patent.ru.svg" width="100%" alt="Патентная заявка KZ 2025/1095.1 (не выданный патент) и три исследования, использующие излучатели"></a>
+<a href="guide/assets/diagrams/redraw-patent.ru.svg"><picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/redraw-patent-mobile.ru.svg"><img src="guide/assets/diagrams/redraw-patent.ru.svg" width="100%" alt="Патентная заявка KZ 2025/1095.1 (не выданный патент) и три исследования, использующие излучатели"></picture></a>
+
+<details><summary>Описание рисунка</summary>
+
+Блок-схема. KZ 2025/1095.1, Фрактальная БСГП, 14 марта 2025 (заявка, не выданный патент), защищает (заявлено) излучатели гиперболических полей, которые используются в трёх исследованиях: исследование кровяной плазмы, исследование кристаллов DAAT и сельскохозяйственное исследование.
+
+</details>
 
 Исходная схема: <a href="original_research/charts/mermaid/root_2.png"><code>original_research/charts/mermaid/root_2.png</code></a>
 </div>
@@ -270,15 +312,15 @@
 <!-- excerpt PUBLICATIONS 1 -->
 README сообщает, что исследование было предварительно зарегистрировано на OSF до сбора данных (текст регистрации в [`OSF_PREREGISTRATION.md`](OSF_PREREGISTRATION.md)).
 
-| Параметр | Значение |
-|---|---|
-| Проект OSF | [osf.io/8q42f](https://osf.io/8q42f) |
-| DOI | [10.17605/OSF.IO/GWA9E](https://doi.org/10.17605/OSF.IO/GWA9E) |
-| Дата | 25 января 2026 |
-| Тип | Предварительная регистрация OSF |
-| Название | Хроно-регуляторная и биохрональная терапия: структура темпоральной регуляции в физиологии человека |
-| Авторы (README) | Овсянникова, Банченко, Капустин, Савельев, внешний специалист по плазме и др. |
-| Предрегистрированный дизайн | Смешанный дизайн, 5-10 доноров, 30-60 аликвот; первичные исходы время образования сгустка и скорость деградации; аналитики ослеплены |
+*Параметр · Значение*
+
+- Проект OSF<br>[osf.io/8q42f](https://osf.io/8q42f)
+- DOI<br>[10.17605/OSF.IO/GWA9E](https://doi.org/10.17605/OSF.IO/GWA9E)
+- Дата<br>25 января 2026
+- Тип<br>Предварительная регистрация OSF
+- Название<br>Хроно-регуляторная и биохрональная терапия: структура темпоральной регуляции в физиологии человека
+- Авторы (README)<br>Овсянникова, Банченко, Капустин, Савельев, внешний специалист по плазме и др.
+- Предрегистрированный дизайн<br>Смешанный дизайн, 5-10 доноров, 30-60 аликвот; первичные исходы время образования сгустка и скорость деградации; аналитики ослеплены
 
 Две оговорки. Регистрация датирована 25 января 2026, а как минимум один журнал донора в репозитории датирован раньше, поэтому «до сбора данных» для этого донора не выполняется. И предрегистрированные первичные исходы (время образования сгустка, скорость деградации) не измерялись; их заменяют фотографии (см. [Свидетельства](guide/EVIDENCE.ru.md)). Название регистрации — общая тема, а не «плазма»; репозиторий нигде не цитирует опубликованную статью под таким названием.
 
@@ -294,19 +336,19 @@ README сообщает, что исследование было предвар
 <!-- excerpt ECOSYSTEM 0 -->
 ### Руководство
 
-| # | Имя | Роль | Обязанности | Email |
-|---|---|---|---|---|
-| 1 | ОВСЯННИКОВА ВАЛЕРИЯ АЛЕКСАНДРОВНА | CBE (главный биомедицинский инженер) / руководитель департамента биомедицинских исследований; главный исследователь и руководитель экспериментальных работ; соавтор технологии | Автор экспериментальной программы и методологии; разработчик исследовательской инфраструктуры и аппаратных установок; исследования полного цикла; физика гиперболических полей | [valeriaovseannicova@asrp.tech](mailto:valeriaovseannicova@asrp.tech) |
-| 2 | БАНЧЕНКО ДЕНИС ЮРЬЕВИЧ | CEO ASRP / директор программы; соавтор технологии | Физика гиперболических полей; системы возбуждения; линзирование и фокусировка; ПО управления | [info@asrp.tech](mailto:info@asrp.tech) |
-| 3 | КАПУСТИН МИХАЙЛО МИХАЙЛОВИЧ | CTO / директор департамента информационных технологий и ИИ; соавтор технологии | ИТ/ИИ инфраструктура; системы данных; техническая платформа; системы управления | [mykhailokapustin@asrp.tech](mailto:mykhailokapustin@asrp.tech) |
-| 4 | ЗМИЕНКО КИРИЛЛ | Главный ИИ-инженер | Анализ нейронными сетями; координация мульти-LLM; специализированные модели зрения | [kyrylzmiienko@asrp.tech](mailto:kyrylzmiienko@asrp.tech) |
-| 5 | ОВСЯННИКОВ АЛЕКСАНДР | Главный инженер по аппаратному обеспечению; инженер технологии | Электрические и силовые системы; системы возбуждения гиперболических излучателей; проектирование силовых компонентов | [alexandrovsyannikov@asrp.tech](mailto:alexandrovsyannikov@asrp.tech) |
+| # | Имя · Роль · Обязанности · Email |
+|---|---|
+| 1 | ОВСЯННИКОВА ВАЛЕРИЯ АЛЕКСАНДРОВНА<br>CBE (главный биомедицинский инженер) / руководитель департамента биомедицинских исследований; главный исследователь и руководитель экспериментальных работ; соавтор технологии<br>*Обязанности:* Автор экспериментальной программы и методологии; разработчик исследовательской инфраструктуры и аппаратных установок; исследования полного цикла; физика гиперболических полей<br>*Email:* [valeriaovseannicova@asrp.tech](mailto:valeriaovseannicova@asrp.tech) |
+| 2 | БАНЧЕНКО ДЕНИС ЮРЬЕВИЧ<br>CEO ASRP / директор программы; соавтор технологии<br>*Обязанности:* Физика гиперболических полей; системы возбуждения; линзирование и фокусировка; ПО управления<br>*Email:* [info@asrp.tech](mailto:info@asrp.tech) |
+| 3 | КАПУСТИН МИХАЙЛО МИХАЙЛОВИЧ<br>CTO / директор департамента информационных технологий и ИИ; соавтор технологии<br>*Обязанности:* ИТ/ИИ инфраструктура; системы данных; техническая платформа; системы управления<br>*Email:* [mykhailokapustin@asrp.tech](mailto:mykhailokapustin@asrp.tech) |
+| 4 | ЗМИЕНКО КИРИЛЛ<br>Главный ИИ-инженер<br>*Обязанности:* Анализ нейронными сетями; координация мульти-LLM; специализированные модели зрения<br>*Email:* [kyrylzmiienko@asrp.tech](mailto:kyrylzmiienko@asrp.tech) |
+| 5 | ОВСЯННИКОВ АЛЕКСАНДР<br>Главный инженер по аппаратному обеспечению; инженер технологии<br>*Обязанности:* Электрические и силовые системы; системы возбуждения гиперболических излучателей; проектирование силовых компонентов<br>*Email:* [alexandrovsyannikov@asrp.tech](mailto:alexandrovsyannikov@asrp.tech) |
 
 ### Коллабораторы
 
-| Имя | Организация | Роль | Email |
-|---|---|---|---|
-| САВЕЛЬЕВ ИВАН | ASRP.science | Директор по науке / главный редактор | не приводится (конфиденциальность) |
+| Имя | Организация · Роль · Email |
+|---|---|
+| САВЕЛЬЕВ ИВАН | ASRP.science<br>Директор по науке / главный редактор<br>*Email:* не приводится (конфиденциальность) |
 
 Второй коллаборатор, независимый специалист по плазме крови из внешней лаборатории, указан в прежнем README за забор крови и центрифугирование. Имя и личный контакт здесь намеренно не повторяются (см. [Этика и контакты](guide/ETHICS.ru.md)); с этим человеком связываются через ASRP.
 
@@ -318,17 +360,17 @@ README сообщает, что исследование было предвар
 ## Текущие задачи
 
 <!-- excerpt ECOSYSTEM 1 -->
-| Задача # | Название | Статус | Приоритет | Исполнители |
-|---|---|---|---|---|
-| [#9](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/9) | ПАТЕНТНАЯ ЗАЯВКА: ФРАКТАЛЬНАЯ БИОМЕДИЦИНСКАЯ СИСТЕМА (KZ 2025/1095.1) | Открыто | Критический | Valeria Ovseannicova, Denis Banchenko, Mykhailo Kapustin |
-| [#8](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/8) | ПОДГОТОВКА НАУЧНОЙ СТАТЬИ | Открыто | Высокий | Ivan Savelyev |
-| [#7](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/7) | ПРОТОКОЛ ОСЛЕПЛЕНИЯ | Открыто | Средний | Kyryl Zmiienko |
-| [#6](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/6) | СИСТЕМА ПОКАДРОВОЙ СЪЁМКИ | Открыто | Средний | Valeria Ovseannicova, Kyryl Zmiienko |
-| [#5](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/5) | ИНТЕГРАЦИЯ БИОХИМИЧЕСКОГО АНАЛИЗА | Открыто | Средний | Valeria Ovseannicova |
-| [#4](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/4) | РАСШИРЕНИЕ БАЗЫ ДОНОРОВ ДО 30 УЧАСТНИКОВ | Открыто | Низкий | Valeria Ovseannicova |
-| [#3](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/3) | ПРОТОКОЛ КРОВЯНОЙ ПЛАЗМЫ | Открыто | Низкий | Valeria Ovseannicova |
-| [#2](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/2) | ПРОГРАММА ИССЛЕДОВАНИЙ ГИПЕРБОЛИЧЕСКИХ ПОЛЕЙ ASRP 2026-2027: ГЛАВНЫЙ ХАБ | Открыто | Низкий | Denis Banchenko |
-| [#1](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/1) | ПРОТОКОЛ ИССЛЕДОВАНИЯ СВЁРТЫВАНИЯ ПЛАЗМЫ КРОВИ ПОД ГИПЕРБОЛИЧЕСКИМИ ПОЛЯМИ | Открыто | Низкий | Valeria Ovseannicova |
+| Задача # | Название · Статус · Приоритет · Исполнители |
+|---|---|
+| [#9](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/9) | ПАТЕНТНАЯ ЗАЯВКА: ФРАКТАЛЬНАЯ БИОМЕДИЦИНСКАЯ СИСТЕМА (KZ 2025/1095.1)<br>Открыто<br>*Приоритет:* Критический<br>*Исполнители:* Valeria Ovseannicova, Denis Banchenko, Mykhailo Kapustin |
+| [#8](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/8) | ПОДГОТОВКА НАУЧНОЙ СТАТЬИ<br>Открыто<br>*Приоритет:* Высокий<br>*Исполнители:* Ivan Savelyev |
+| [#7](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/7) | ПРОТОКОЛ ОСЛЕПЛЕНИЯ<br>Открыто<br>*Приоритет:* Средний<br>*Исполнители:* Kyryl Zmiienko |
+| [#6](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/6) | СИСТЕМА ПОКАДРОВОЙ СЪЁМКИ<br>Открыто<br>*Приоритет:* Средний<br>*Исполнители:* Valeria Ovseannicova, Kyryl Zmiienko |
+| [#5](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/5) | ИНТЕГРАЦИЯ БИОХИМИЧЕСКОГО АНАЛИЗА<br>Открыто<br>*Приоритет:* Средний<br>*Исполнители:* Valeria Ovseannicova |
+| [#4](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/4) | РАСШИРЕНИЕ БАЗЫ ДОНОРОВ ДО 30 УЧАСТНИКОВ<br>Открыто<br>*Приоритет:* Низкий<br>*Исполнители:* Valeria Ovseannicova |
+| [#3](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/3) | ПРОТОКОЛ КРОВЯНОЙ ПЛАЗМЫ<br>Открыто<br>*Приоритет:* Низкий<br>*Исполнители:* Valeria Ovseannicova |
+| [#2](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/2) | ПРОГРАММА ИССЛЕДОВАНИЙ ГИПЕРБОЛИЧЕСКИХ ПОЛЕЙ ASRP 2026-2027: ГЛАВНЫЙ ХАБ<br>Открыто<br>*Приоритет:* Низкий<br>*Исполнители:* Denis Banchenko |
+| [#1](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/1) | ПРОТОКОЛ ИССЛЕДОВАНИЯ СВЁРТЫВАНИЯ ПЛАЗМЫ КРОВИ ПОД ГИПЕРБОЛИЧЕСКИМИ ПОЛЯМИ<br>Открыто<br>*Приоритет:* Низкий<br>*Исполнители:* Valeria Ovseannicova |
 
 В таблице <!--n:issues_listed-->9<!--/n--> задач. Документы задач в репозитории есть только для 1, 2, 3, 5, 6 и 8 (<!--n:issue_docs_ru-->6 документов<!--/n--> в `ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/`); задачи 4, 7 и 9 существуют лишь как строки таблицы, поэтому список нельзя сверить с GitHub отсюда.
 <!-- /excerpt -->
@@ -342,21 +384,21 @@ README сообщает, что исследование было предвар
 
 Прежний README утверждает, что все репозитории ниже используют излучатели гиперболического поля, на которые подана патентная заявка KZ 2025/1095.1 (заявка, а не выданный патент; см. [Патент, регистрация, публикация](guide/PUBLICATIONS.ru.md)).
 
-| # | Репозиторий | Прямая ссылка | Направление исследования | Статус |
-|---|---|---|---|---|
-| 1 | Blood Plasma Study | [Открыть](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study) | Свёртываемость крови | Активно |
-| 2 | DAAT Crystal Study | [Открыть](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study) | Взаимодействие человек-кристалл | Активно |
-| 3 | Agricultural Study | [Открыть](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study) | Рост растений и грибов | Расширяется |
-| 4 | Emitter Programs | [Открыть](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Emitter_Programs) | ПО управления излучателями | Разработка |
-| 5 | Saccharomyces cerevisiae Study | [Открыть](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_SaccharomycesCerevisiae_Study) | Динамика деления дрожжей: сопутствующее исследование, общие каналы CH17/19/21 | Активно |
+| # | Репозиторий · Прямая ссылка · Направление исследования · Статус |
+|---|---|
+| 1 | Blood Plasma Study<br>[Открыть](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study)<br>*Направление исследования:* Свёртываемость крови<br>*Статус:* Активно |
+| 2 | DAAT Crystal Study<br>[Открыть](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study)<br>*Направление исследования:* Взаимодействие человек-кристалл<br>*Статус:* Активно |
+| 3 | Agricultural Study<br>[Открыть](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study)<br>*Направление исследования:* Рост растений и грибов<br>*Статус:* Расширяется |
+| 4 | Emitter Programs<br>[Открыть](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Emitter_Programs)<br>*Направление исследования:* ПО управления излучателями<br>*Статус:* Разработка |
+| 5 | Saccharomyces cerevisiae Study<br>[Открыть](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_SaccharomycesCerevisiae_Study)<br>*Направление исследования:* Динамика деления дрожжей: сопутствующее исследование, общие каналы CH17/19/21<br>*Статус:* Активно |
 
 Исследования — соседи; код и данные одного не импортируются в другое. ПО управления излучателями из репозитория 4 в этот репозиторий не входит.
 
 ### Патентные репозитории
 
-| # | Репозиторий | Прямая ссылка | Патент | Статус |
-|---|---|---|---|---|
-| 1 | Fractal FBHFS Patent | [Открыть](https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent) | KZ 2025/1095.1 | Подан |
+| # | Репозиторий · Прямая ссылка · Патент · Статус |
+|---|---|
+| 1 | Fractal FBHFS Patent<br>[Открыть](https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent)<br>*Патент:* KZ 2025/1095.1<br>*Статус:* Подан |
 
 Данные и код этого исследования импортированы из более раннего рабочего репозитория (`HyperbolicField-BloodPlasma-Study`).
 <!-- /excerpt -->
@@ -370,16 +412,16 @@ README сообщает, что исследование было предвар
 <!-- excerpt NAVIGATION 0 stop=^###.Быстрые -->
 С чего начинать, зависит от вопроса:
 
-| Если нужно | Читать |
-|---|---|
-| Что за исследование и как оно проводилось | [Исследование](guide/STUDY.ru.md), затем `original_research/reports/experiment_protocol_ru.md` |
-| Выдерживают ли утверждения проверку | [Свидетельства](guide/EVIDENCE.ru.md), у каждой строки путь к источнику |
-| Числа как заявлены и как их читать | [Результаты](guide/RESULTS.ru.md) |
-| Все диаграммы и схемы с их папкой | [Галерея рисунков](guide/FIGURES.ru.md) |
-| Фотографии и подсчёты | [Данные и фотографии](guide/DATA.ru.md), затем `original_research/data/` |
-| Код анализа и четыре датированных отчёта | [Методы анализа](guide/METHODS.ru.md), затем `original_research/scripts/` и `original_research/reports/` |
-| Патент, регистрация, статья | [Патент, регистрация, публикация](guide/PUBLICATIONS.ru.md) |
-| Что не решено | [Открытые вопросы](guide/OPEN.ru.md) |
+*Если нужно · Читать*
+
+- Что за исследование и как оно проводилось<br>[Исследование](guide/STUDY.ru.md), затем `original_research/reports/experiment_protocol_ru.md`
+- Выдерживают ли утверждения проверку<br>[Свидетельства](guide/EVIDENCE.ru.md), у каждой строки путь к источнику
+- Числа как заявлены и как их читать<br>[Результаты](guide/RESULTS.ru.md)
+- Все диаграммы и схемы с их папкой<br>[Галерея рисунков](guide/FIGURES.ru.md)
+- Фотографии и подсчёты<br>[Данные и фотографии](guide/DATA.ru.md), затем `original_research/data/`
+- Код анализа и четыре датированных отчёта<br>[Методы анализа](guide/METHODS.ru.md), затем `original_research/scripts/` и `original_research/reports/`
+- Патент, регистрация, статья<br>[Патент, регистрация, публикация](guide/PUBLICATIONS.ru.md)
+- Что не решено<br>[Открытые вопросы](guide/OPEN.ru.md)
 
 В репозитории три части. `original_research/` содержит всё, что дал эксперимент (данные, код, результаты, отчёты, графики). `ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/` — зеркало хаба программы: README программы и документы задач. Оно не идентично корневому README по байтам (расходящаяся копия, <!--n:mirror_files-->47<!--/n--> файла), поэтому корень и зеркало могут противоречить друг другу. `OSF_PREREGISTRATION.md` хранит текст регистрации. Главная страница и `guide/` добавлены 2026-11-19; ни один существующий файл не перемещён, не изменён и не удалён, а прежний README сохранён байт в байт в [`archive/`](archive/README_2026-11-19_pre-showcase.md).
 
@@ -438,12 +480,12 @@ Hyperbolic_Field_BloodPlasma_Study/
 
 ### Классификация данных
 
-| Уровень | Доступ | Маркировка | Описание |
-|---|---|---|---|
-| ПУБЛИЧНЫЙ | Открытый | ЗЕЛЁНЫЙ | Общая информация |
-| ИССЛЕДОВАТЕЛЬСКИЙ | Только команда | ЖЁЛТЫЙ | Исследовательские данные |
-| ОГРАНИЧЕННЫЙ | Основная команда | КРАСНЫЙ | Конфиденциальный анализ |
-| ВНУТРЕННИЙ | Только директор | ЧЁРНЫЙ | Только обзор уровня директора |
+*Уровень · Доступ · Маркировка · Описание*
+
+- ПУБЛИЧНЫЙ<br>Открытый<br>ЗЕЛЁНЫЙ<br>*Описание:* Общая информация
+- ИССЛЕДОВАТЕЛЬСКИЙ<br>Только команда<br>ЖЁЛТЫЙ<br>*Описание:* Исследовательские данные
+- ОГРАНИЧЕННЫЙ<br>Основная команда<br>КРАСНЫЙ<br>*Описание:* Конфиденциальный анализ
+- ВНУТРЕННИЙ<br>Только директор<br>ЧЁРНЫЙ<br>*Описание:* Только обзор уровня директора
 
 Материалы по донорам (`original_research/data/`) следует считать ОГРАНИЧЕННЫМИ. Репозиторий публичный, поэтому всё, что в нём лежит, видно любому читателю. Нужен просмотр журналов доноров, PDF и данных по фото, а также проверка истории git; эта реструктуризация не меняла и не удаляла ни одного файла данных.
 <!-- /excerpt -->
@@ -457,23 +499,23 @@ Hyperbolic_Field_BloodPlasma_Study/
 <!-- excerpt ETHICS 1 -->
 ### Корпоративный контакт
 
-| Поле | Значение |
-|---|---|
-| Организация | ТОО "Перспективные Научно-Исследовательские Разработки" / Advanced Scientific Research Projects LLP |
-| Страна | Республика Казахстан |
-| Веб-сайт | [asrp.tech](https://asrp.tech) |
-| Email | info@asrp.tech |
+*Поле · Значение*
+
+- Организация<br>ТОО "Перспективные Научно-Исследовательские Разработки" / Advanced Scientific Research Projects LLP
+- Страна<br>Республика Казахстан
+- Веб-сайт<br>[asrp.tech](https://asrp.tech)
+- Email<br>info@asrp.tech
 
 ### Контакты команды
 
-| Имя | Email | Роль |
-|---|---|---|
-| Валерия Овсянникова | [valeriaovseannicova@asrp.tech](mailto:valeriaovseannicova@asrp.tech) | CBE / руководитель департамента биомедицинских исследований, главный исследователь и руководитель экспериментальных работ |
-| Денис Банченко | [info@asrp.tech](mailto:info@asrp.tech) | CEO / программный директор |
-| Михайло Капустин | [mykhailokapustin@asrp.tech](mailto:mykhailokapustin@asrp.tech) | CTO / ИТ и ИИ |
-| Кирилл Змиенко | [kyrylzmiienko@asrp.tech](mailto:kyrylzmiienko@asrp.tech) | Главный ИИ-инженер |
-| Иван Савельев | не приводится (конфиденциальность) | Директор по науке / ASRP.science |
-| Александр Овсянников | [alexandrovsyannikov@asrp.tech](mailto:alexandrovsyannikov@asrp.tech) | Главный инженер оборудования |
+*Имя · Email · Роль*
+
+- Валерия Овсянникова<br>[valeriaovseannicova@asrp.tech](mailto:valeriaovseannicova@asrp.tech)<br>CBE / руководитель департамента биомедицинских исследований, главный исследователь и руководитель экспериментальных работ
+- Денис Банченко<br>[info@asrp.tech](mailto:info@asrp.tech)<br>CEO / программный директор
+- Михайло Капустин<br>[mykhailokapustin@asrp.tech](mailto:mykhailokapustin@asrp.tech)<br>CTO / ИТ и ИИ
+- Кирилл Змиенко<br>[kyrylzmiienko@asrp.tech](mailto:kyrylzmiienko@asrp.tech)<br>Главный ИИ-инженер
+- Иван Савельев<br>не приводится (конфиденциальность)<br>Директор по науке / ASRP.science
+- Александр Овсянников<br>[alexandrovsyannikov@asrp.tech](mailto:alexandrovsyannikov@asrp.tech)<br>Главный инженер оборудования
 
 Все адреса выше — адреса корпоративного домена. С внешним коллаборатором связываются через ASRP.
 <!-- /excerpt -->

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 1100" width="400" height="1100" role="img" aria-labelledby="t d">
+<title id="t">Метрики по условиям, как приведены</title>
+<desc id="d">Три колонки. Контроль, базовый: сгустков 8.92, площадь 0.90%, текстура 4.12, край 0.0016, LLM 65%. Канал 19, ускорение времени: кол-во 5.64 (-37%), площадь 0.52% (-42%), текстура 5.26 (+28%), край 0.0012 (-25%), LLM 78% (+13%), один случай лизиса. Канал 21, замедление времени: кол-во 8.69 (-3%), площадь 0.58% (-35%), текстура 4.16 (+1%), край 0.0034 (+113%), LLM 41% (-24%). Значения как в прежнем README; только заявлено.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='400' height='1100' rx='18' fill='url(#bg)'/>
+
+<text x='20' y='32' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1.5'>ПЕРЕРИСОВАННАЯ СХЕМА</text>
+<text x='20' y='67' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Метрики по условиям, как</text>
+<text x='20' y='96' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>приведены</text>
+<text x='20' y='120' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Прежний README, схема данных 2</text>
+<rect x='20' y='144.0' width='360' height='256.0' rx='14' fill='#0b1430' stroke='#4ecdc4'/>
+<text x='200.0' y='174' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' fill='#e6ecff' text-anchor='middle' font-weight='800'>Контроль</text>
+<text x='200.0' y='196' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='middle' font-weight='800'>БАЗОВЫЙ</text>
+<rect x='32.0' y='210' width='163.0' height='66' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='113.5' y='240.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Кол-во</text>
+<text x='113.5' y='261.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>сгустков: 8.92</text>
+<rect x='205.0' y='210' width='163.0' height='66' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='286.5' y='250.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Площадь: 0.90%</text>
+<rect x='32.0' y='286' width='163.0' height='45' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='113.5' y='316.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Текстура: 4.12</text>
+<rect x='205.0' y='286' width='163.0' height='45' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='286.5' y='316.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Край: 0.0016</text>
+<rect x='32.0' y='341' width='336.0' height='45' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='200.0' y='371.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>LLM: 65%</text>
+<rect x='20' y='418.0' width='360' height='277.0' rx='14' fill='#0b1430' stroke='#a78bfa'/>
+<text x='200.0' y='448' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' fill='#e6ecff' text-anchor='middle' font-weight='800'>Канал 19</text>
+<text x='200.0' y='470' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='middle' font-weight='800'>УСКОРЕНИЕ ВРЕМЕНИ</text>
+<rect x='32.0' y='484' width='163.0' height='66' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='113.5' y='514.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Кол-во: 5.64</text>
+<text x='113.5' y='535.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>−37%</text>
+<rect x='205.0' y='484' width='163.0' height='66' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='286.5' y='514.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Площадь: 0.52%</text>
+<text x='286.5' y='535.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>−42%</text>
+<rect x='32.0' y='560' width='163.0' height='66' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='113.5' y='590.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Текстура: 5.26</text>
+<text x='113.5' y='611.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>+28%</text>
+<rect x='205.0' y='560' width='163.0' height='66' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='286.5' y='590.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Край: 0.0012</text>
+<text x='286.5' y='611.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>−25%</text>
+<rect x='32.0' y='636' width='163.0' height='45' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='113.5' y='666.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>LLM: 78% +13%</text>
+<rect x='205.0' y='636' width='163.0' height='45' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='286.5' y='666.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Случай лизиса</text>
+<rect x='20' y='713.0' width='360' height='277.0' rx='14' fill='#0b1430' stroke='#6f9bff'/>
+<text x='200.0' y='743' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' fill='#e6ecff' text-anchor='middle' font-weight='800'>Канал 21</text>
+<text x='200.0' y='765' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='middle' font-weight='800'>ЗАМЕДЛЕНИЕ ВРЕМЕНИ</text>
+<rect x='32.0' y='779' width='163.0' height='66' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='113.5' y='819.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Кол-во: 8.69 −3%</text>
+<rect x='205.0' y='779' width='163.0' height='66' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='286.5' y='809.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Площадь: 0.58%</text>
+<text x='286.5' y='830.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>−35%</text>
+<rect x='32.0' y='855' width='163.0' height='66' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='113.5' y='885.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Текстура: 4.16</text>
+<text x='113.5' y='906.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>+1%</text>
+<rect x='205.0' y='855' width='163.0' height='66' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='286.5' y='885.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Край: 0.0034</text>
+<text x='286.5' y='906.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>+113%</text>
+<rect x='32.0' y='931' width='336.0' height='45' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='200.0' y='961.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>LLM: 41% −24%</text>
+<text x='20' y='1023' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Все значения приведены из прежнего README и</text>
+<text x='20' y='1042' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>только заявлены; детектор сгустков за ними</text>
+<text x='20' y='1061' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>отвергнут собственным отчётом репозитория</text>
+<text x='20' y='1080' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>(guide/EVIDENCE.ru.md).</text>
+</svg>

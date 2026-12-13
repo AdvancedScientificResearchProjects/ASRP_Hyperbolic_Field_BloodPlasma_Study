@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 681" width="400" height="681" role="img" aria-labelledby="t d">
+<title id="t">Датированные вехи в репозитории</title>
+<desc id="d">Семь датированных строк: предварительная регистрация OSF 2026-01-25; четыре отчёта 2026-02-25, 2026-02-26, 2026-03-12 и 2026-03-14; последнее обновление содержания README 2026-03-26; и только как план рецензируемая статья на апрель-май 2026, для которой в репозитории нет рукописи.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='400' height='681' rx='18' fill='url(#bg)'/>
+
+<text x='20' y='32' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1.5'>ХРОНОЛОГИЯ</text>
+<text x='20' y='67' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Датированные вехи в</text>
+<text x='20' y='96' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>репозитории</text>
+<text x='20' y='120' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Каждая дата прочитана из файла, который её</text>
+<text x='20' y='140' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>содержит</text>
+<text x='46' y='184' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2026-01-25</text>
+<rect x='296.8' y='173.9' width='10.1' height='10.1' fill='#34d399'/><text x='313.8' y='184.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='start' font-weight='800'>СДЕЛАНО</text>
+<text x='46' y='203' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>Дата предварительной регистрации OSF; в</text>
+<text x='46' y='222' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>тексте: до сбора данных</text>
+<text x='46' y='258' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2026-02-25</text>
+<rect x='296.8' y='247.9' width='10.1' height='10.1' fill='#34d399'/><text x='313.8' y='258.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='start' font-weight='800'>СДЕЛАНО</text>
+<text x='46' y='277' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>Отчёт 1: CV и ML анализ (ASRP Science-LLM)</text>
+<text x='46' y='313' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2026-02-26</text>
+<rect x='296.8' y='302.9' width='10.1' height='10.1' fill='#34d399'/><text x='313.8' y='313.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='start' font-weight='800'>СДЕЛАНО</text>
+<text x='46' y='332' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>Отчёт 2: проход LLM без слепоты; CV-детектор</text>
+<text x='46' y='351' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>отвергнут</text>
+<text x='46' y='387' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2026-03-12</text>
+<rect x='296.8' y='376.9' width='10.1' height='10.1' fill='#34d399'/><text x='313.8' y='387.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='start' font-weight='800'>СДЕЛАНО</text>
+<text x='46' y='406' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>Отчёт 3: слепое сравнение провайдеров (v5.1)</text>
+<text x='46' y='442' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2026-03-14</text>
+<rect x='296.8' y='431.9' width='10.1' height='10.1' fill='#34d399'/><text x='313.8' y='442.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='start' font-weight='800'>СДЕЛАНО</text>
+<text x='46' y='461' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>Отчёт 4: CV и ML модели, leave-one-set-out</text>
+<text x='46' y='497' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2026-03-26</text>
+<rect x='296.8' y='486.9' width='10.1' height='10.1' fill='#34d399'/><text x='313.8' y='497.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='start' font-weight='800'>СДЕЛАНО</text>
+<text x='46' y='516' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>Последнее обновление содержания по README</text>
+<text x='46' y='552' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Apr-May 2026</text>
+<path d='M297.7,540.9 L303.8,546.9 L297.7,553.0 L291.6,546.9 Z' fill='none' stroke='#a78bfa' stroke-width='1.6'/><text x='309.6' y='552.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='800'>В ПЛАНАХ</text>
+<text x='46' y='571' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>Планировалась статья (задача 8); рукописи</text>
+<text x='46' y='590' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>здесь нет</text>
+<line x1='28' y1='187.0' x2='28' y2='245.0' stroke='#2a3b78' stroke-width='2'/>
+<circle cx='28' cy='179.0' r='7' fill='#070b18' stroke='#34d399' stroke-width='2.4'/>
+<line x1='28' y1='261.0' x2='28' y2='300.0' stroke='#2a3b78' stroke-width='2'/>
+<circle cx='28' cy='253.0' r='7' fill='#070b18' stroke='#34d399' stroke-width='2.4'/>
+<line x1='28' y1='316.0' x2='28' y2='374.0' stroke='#2a3b78' stroke-width='2'/>
+<circle cx='28' cy='308.0' r='7' fill='#070b18' stroke='#34d399' stroke-width='2.4'/>
+<line x1='28' y1='390.0' x2='28' y2='429.0' stroke='#2a3b78' stroke-width='2'/>
+<circle cx='28' cy='382.0' r='7' fill='#070b18' stroke='#34d399' stroke-width='2.4'/>
+<line x1='28' y1='445.0' x2='28' y2='484.0' stroke='#2a3b78' stroke-width='2'/>
+<circle cx='28' cy='437.0' r='7' fill='#070b18' stroke='#34d399' stroke-width='2.4'/>
+<line x1='28' y1='500.0' x2='28' y2='539.0' stroke='#2a3b78' stroke-width='2' stroke-dasharray='5 6'/>
+<circle cx='28' cy='492.0' r='7' fill='#070b18' stroke='#34d399' stroke-width='2.4'/>
+<circle cx='28' cy='547.0' r='7' fill='#070b18' stroke='#a78bfa' stroke-width='2.4'/>
+<text x='20' y='623' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Последний датированный файл: 26 марта 2026;</text>
+<text x='20' y='642' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>более поздние коммиты это шаблон и приватность,</text>
+<text x='20' y='661' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>а не содержание.</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 531" width="400" height="531" role="img" aria-labelledby="t d">
+<title id="t">Blood Plasma Study</title>
+<desc id="d">Generated illustration, not a screenshot. Three test tubes labelled control, channel 19 and channel 21 on the left; the title; three figures computed from the repository: 7 donors and 101 photographs, 19 blinded triplets, 10 blinded provider runs. Footer: no clotting-time or biochemical data in the repository.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='400' height='531' rx='18' fill='url(#bg)'/>
+
+<text x='20' y='38' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700'>HYPERBOLIC FIELD · EXPLORATORY PILOT</text>
+<text x='20' y='60' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='700' letter-spacing='1.5'>HYPOTHESIS-GENERATING</text>
+<text x='20' y='104' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' fill='#e6ecff' text-anchor='start' font-weight='800'>Blood Plasma Study</text>
+<text x='20' y='129' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Plasma photographed after two field settings</text>
+<text x='20' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>and an untreated control; read by CV and AI</text>
+<rect x='70' y='190' width='40' height='120' rx='17' fill='#0b1430' fill-opacity='0.35' stroke='#8ea0d6' stroke-width='2.2'/>
+<rect x='73' y='240' width='34' height='67' rx='13' fill='#8ea0d6' fill-opacity='0.45'/>
+<rect x='67' y='184' width='46' height='9' rx='4' fill='#8ea0d6'/>
+<text x='90' y='334' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>control</text>
+<rect x='180' y='190' width='40' height='120' rx='17' fill='#0b1430' fill-opacity='0.35' stroke='#4ecdc4' stroke-width='2.2'/>
+<rect x='183' y='233' width='34' height='74' rx='13' fill='#4ecdc4' fill-opacity='0.45'/>
+<rect x='177' y='184' width='46' height='9' rx='4' fill='#4ecdc4'/>
+<text x='200' y='334' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>ch 19</text>
+<rect x='290' y='190' width='40' height='120' rx='17' fill='#0b1430' fill-opacity='0.35' stroke='#a78bfa' stroke-width='2.2'/>
+<rect x='293' y='255' width='34' height='52' rx='13' fill='#a78bfa' fill-opacity='0.45'/>
+<rect x='287' y='184' width='46' height='9' rx='4' fill='#a78bfa'/>
+<text x='310' y='334' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>ch 21</text>
+<rect x='20' y='360' width='191.9' height='34' rx='17' fill='#0b1430' stroke='#ffcf5c'/>
+<text x='115.9' y='382' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>7 donors · 101 photos</text>
+<rect x='20' y='404' width='167.6' height='34' rx='17' fill='#0b1430' stroke='#4ecdc4'/>
+<text x='103.8' y='426' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>19 blinded triplets</text>
+<rect x='20' y='448' width='141.8' height='34' rx='17' fill='#0b1430' stroke='#34d399'/>
+<text x='90.9' y='470' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>10 blinded runs</text>
+<text x='20' y='511' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>no clotting-time or biochemical data in the repository</text>
+</svg>

@@ -15,7 +15,7 @@ PAGE is a guide page stem (ARCHITECTURE), H2INDEX the zero-based index of the `#
 page. README.md reads guide/PAGE.md, README.ru.md reads guide/PAGE.ru.md; both pages have the same
 structure. The section is copied verbatim except that the `##` heading line is dropped (the README
 supplies its own), relative links are re-based from guide/ to the repository root, and a trailing
-rule is removed.
+rule is removed. A table too wide for a phone is reshaped (tools/phone_tables.py). `srcset` (the phone twin of a figure, see tools/mobile_pictures.py) is re-based like `src`.
 
     stop=REGEX     cut the section before the first line matching REGEX
     mode=headings  emit only a bullet list of the section's `###` headings, linked to the page
@@ -27,6 +27,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from inventory import github_slug  # noqa: E402
+from phone_tables import narrow  # noqa: E402  (tables too wide for a phone: two columns or a list, no text dropped)
 
 SLOT = re.compile(r"<!-- excerpt (\w+) (\d+)((?: \w+=\S+)*) -->\n.*?<!-- /excerpt -->", re.S)
 IMG = re.compile(r"!\[([^\]]*)\]\(([^)]+)\)")
@@ -64,7 +65,7 @@ def rebase(line, page_file):
         return "guide/" + target
 
     line = re.sub(r"\]\(([^)\s]+)\)", lambda m: "](" + fix(m.group(1)) + ")", line)
-    return re.sub(r"(src|href)=\"([^\"]+)\"", lambda m: '%s="%s"' % (m.group(1), fix(m.group(2))), line)
+    return re.sub(r"(src|href|srcset)=\"([^\"]+)\"", lambda m: '%s="%s"' % (m.group(1), fix(m.group(2))), line)
 
 
 def render(page, index, opts, ru):
@@ -99,6 +100,7 @@ def render(page, index, opts, ru):
             if ln.startswith("```"):
                 in_code = not in_code
             out.append(ln if in_code else rebase(ln, page_file))
+        out = narrow(out)
         while out and out[-1].strip() in ("", "---"):
             out.pop()
         while out and not out[0].strip():

@@ -14,20 +14,26 @@ This section keeps the results tables of the previous README. They are **what th
 
 ### Key metrics
 
-| Metric | Value | Status in the previous README |
-|---|---|---|
-| Donors | 7 patients | Complete |
-| Total photographs | 101 images | Complete |
-| Samples | 40+ single-channel | Complete |
-| Irradiation duration | ~1h 12min per patient | Complete |
-| Temperature | 17°C constant | Monitored |
-| AI providers | 8 LLM + CV models | Complete |
-| Statistical significance | p = 0.027 (Gemini) | Significant |
+| Metric | Value · Status in the previous README |
+|---|---|
+| Donors | 7 patients<br>Complete |
+| Total photographs | 101 images<br>Complete |
+| Samples | 40+ single-channel<br>Complete |
+| Irradiation duration | ~1h 12min per patient<br>Complete |
+| Temperature | 17°C constant<br>Monitored |
+| AI providers | 8 LLM + CV models<br>Complete |
+| Statistical significance | p = 0.027 (Gemini)<br>Significant |
 
 ### Hypothesis validation
 
 <div align="center">
-<a href="assets/diagrams/redraw-dates.en.svg"><img src="assets/diagrams/redraw-dates.en.svg" width="100%" alt="Seven donor collection dates, 2026-01-24 to 2026-02-07, and four dated reports, 2026-02-25 to 2026-03-14"></a>
+<a href="assets/diagrams/redraw-dates.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/redraw-dates-mobile.en.svg"><img src="assets/diagrams/redraw-dates.en.svg" width="100%" alt="Seven donor collection dates, 2026-01-24 to 2026-02-07, and four dated reports, 2026-02-25 to 2026-03-14"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Two rows of dated boxes joined by arrows. Donor collections: Patient 01 on 2026-01-24, 02 on 01-28, 03 on 01-29, 04 on 01-30, 05 on 01-31, 06 on 02-01, 07 on 02-07. Then four reports: AI analysis 2026-02-25, LLM vision 2026-02-26, comparative 2026-03-12, CV/ML analysis 2026-03-14.
+
+</details>
 
 Original figure: <a href="../original_research/charts/mermaid/root_3.png"><code>original_research/charts/mermaid/root_3.png</code></a>
 </div>
@@ -43,50 +49,56 @@ Photographs per donor code (101 photographs; anonymous codes and shares only, no
 <a href="../original_research/charts/channel_effects.png"><img src="../original_research/charts/channel_effects.png" width="100%" alt="Channel effects chart of the previous README"></a>
 </div>
 
-| Parameter | Control | Channel 19 (acceleration) | Channel 21 (deceleration) |
-|---|---|---|---|
-| Photos with clots | 62-65% | 71-78% | 41-54% |
-| Clot count (mean) | 8.92 | 5.64 **(−37%)** | 8.69 (−3%) |
-| Total clot area | 0.90% | 0.52% **(−42%)** | 0.58% (−35%) |
-| Lysis cases | 0 | **1 (only channel)** | 0 |
-| GLCM contrast | 4.12 | 5.26 **(+28%)** | 4.16 (+1%) |
-| Edge density | 0.0016 | 0.0012 (−25%) | 0.0034 **(+113%)** |
+| Parameter | Control · Channel 19 (acceleration) · Channel 21 (deceleration) |
+|---|---|
+| Photos with clots | 62-65%<br>71-78%<br>*Channel 21 (deceleration):* 41-54% |
+| Clot count (mean) | 8.92<br>5.64 **(−37%)**<br>*Channel 21 (deceleration):* 8.69 (−3%) |
+| Total clot area | 0.90%<br>0.52% **(−42%)**<br>*Channel 21 (deceleration):* 0.58% (−35%) |
+| Lysis cases | 0<br>**1 (only channel)**<br>*Channel 21 (deceleration):* 0 |
+| GLCM contrast | 4.12<br>5.26 **(+28%)**<br>*Channel 21 (deceleration):* 4.16 (+1%) |
+| Edge density | 0.0016<br>0.0012 (−25%)<br>*Channel 21 (deceleration):* 0.0034 **(+113%)** |
 
 These numbers come from the first (CV and ML) report. Its clot detector is the one the repository itself later rejects (<!--n:cv_false_pos-->95<!--/n-->%+ false positives, glass walls counted as plasma). The single lysis case is one photograph of <!--n:photos-->101<!--/n-->.
 
 ### Key findings (previous README)
 
-| Channel | Effect | Interpretation |
-|---|---|---|
-| Channel 19 | 37% fewer clots, 42% smaller area, ONLY channel with lysis | Samples appear "OLDER": accelerated coagulation lifecycle |
-| Channel 21 | 41% clot rate vs 65% control, dense formation | Samples appear "YOUNGER": delayed coagulation onset |
-| Control | Baseline coagulation progression | Normal coagulation without exposure |
+| Channel | Effect · Interpretation |
+|---|---|
+| Channel 19 | 37% fewer clots, 42% smaller area, ONLY channel with lysis<br>Samples appear "OLDER": accelerated coagulation lifecycle |
+| Channel 21 | 41% clot rate vs 65% control, dense formation<br>Samples appear "YOUNGER": delayed coagulation onset |
+| Control | Baseline coagulation progression<br>Normal coagulation without exposure |
 
 ### Statistical significance (previous README)
 
-| Model | Accuracy | P-value | Status |
-|---|---|---|---|
-| Gemini 2.5 Flash | 57.9% | p = 0.027 | Statistically significant |
-| DINOv2 Linear Probe | 47.4% | p = 0.15 | Suggestive |
-| GPT-5 Batch | 46.7% | - | Consistent |
-| Perplexity Batch | 53.3% | - | Consistent |
+| Model | Accuracy · P-value · Status |
+|---|---|
+| Gemini 2.5 Flash | 57.9%<br>p = 0.027<br>*Status:* Statistically significant |
+| DINOv2 Linear Probe | 47.4%<br>p = 0.15<br>*Status:* Suggestive |
+| GPT-5 Batch | 46.7%<br>-<br>*Status:* Consistent |
+| Perplexity Batch | 53.3%<br>-<br>*Status:* Consistent |
 
 The previous README concluded: if no effect existed, all models would show about 33% (chance level); instead, multiple architectures show 46-58% accuracy; "this is not proof of effect, but reproducible signal across different models". The next section checks that sentence against the raw result files.
 
 ## Reading the numbers
 
 <div align="center">
-<a href="assets/diagrams/blinded-results.en.svg"><img src="assets/diagrams/blinded-results.en.svg" width="100%" alt="Horizontal bars of the share of blinded verdicts naming channel 19: Gemini 57.9 percent in one run, Perplexity 36.4, Groq 33.3, GPT-5 23.6, with a chance line at 33.3 percent"></a>
+<a href="assets/diagrams/blinded-results.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/blinded-results-mobile.en.svg"><img src="assets/diagrams/blinded-results.en.svg" width="100%" alt="Horizontal bars of the share of blinded verdicts naming channel 19: Gemini 57.9 percent in one run, Perplexity 36.4, Groq 33.3, GPT-5 23.6, with a chance line at 33.3 percent"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Horizontal bars, share of blinded verdicts that named channel 19 as the most coagulated sample, with a chance line at 33.3 percent. Gemini 57.9 percent over 19 verdicts, one run (above chance, one run). Perplexity 36.4 percent over 33, Groq 33.3 over 57, GPT-5 23.6 over 55 (at or below chance). Counts are recomputed from the raw results files.
+
+</details>
 </div>
 
 The blinded verdicts were recounted from the raw `results.json` files by `tools/facts.py`; the totals equal the report's aggregate table.
 
-| Provider | Runs | Verdicts | Channel 19 | Control | Channel 21 | Channel 19 share |
-|---|---:|---:|---:|---:|---:|---:|
-| Gemini 2.5 flash-lite | <!--n:gemini_runs-->1<!--/n--> | <!--n:gemini_n-->19<!--/n--> | <!--n:gemini_ch19-->11<!--/n--> | <!--n:gemini_ctrl-->5<!--/n--> | <!--n:gemini_ch21-->3<!--/n--> | <!--n:gemini_pct-->57.9<!--/n-->% |
-| Perplexity sonar-pro | <!--n:perplexity_runs-->3<!--/n--> | <!--n:perplexity_n-->33<!--/n--> | <!--n:perplexity_ch19-->12<!--/n--> | <!--n:perplexity_ctrl-->8<!--/n--> | <!--n:perplexity_ch21-->13<!--/n--> | <!--n:perplexity_pct-->36.4<!--/n-->% |
-| Groq Llama 4 Scout | <!--n:groq_runs-->3<!--/n--> | <!--n:groq_n-->57<!--/n--> | <!--n:groq_ch19-->19<!--/n--> | <!--n:groq_ctrl-->26<!--/n--> | <!--n:groq_ch21-->12<!--/n--> | <!--n:groq_pct-->33.3<!--/n-->% |
-| GPT-5 | <!--n:openai_runs-->3<!--/n--> | <!--n:openai_n-->55<!--/n--> | <!--n:openai_ch19-->13<!--/n--> | <!--n:openai_ctrl-->13<!--/n--> | <!--n:openai_ch21-->29<!--/n--> | <!--n:openai_pct-->23.6<!--/n-->% |
+| Provider | Runs · Verdicts · Channel 19 · Control · Channel 21 · Channel 19 share |
+|---|---|
+| Gemini 2.5 flash-lite | <!--n:gemini_runs-->1<!--/n--><br><!--n:gemini_n-->19<!--/n--><br>*Channel 19:* <!--n:gemini_ch19-->11<!--/n--><br>*Control:* <!--n:gemini_ctrl-->5<!--/n--><br>*Channel 21:* <!--n:gemini_ch21-->3<!--/n--><br>*Channel 19 share:* <!--n:gemini_pct-->57.9<!--/n-->% |
+| Perplexity sonar-pro | <!--n:perplexity_runs-->3<!--/n--><br><!--n:perplexity_n-->33<!--/n--><br>*Channel 19:* <!--n:perplexity_ch19-->12<!--/n--><br>*Control:* <!--n:perplexity_ctrl-->8<!--/n--><br>*Channel 21:* <!--n:perplexity_ch21-->13<!--/n--><br>*Channel 19 share:* <!--n:perplexity_pct-->36.4<!--/n-->% |
+| Groq Llama 4 Scout | <!--n:groq_runs-->3<!--/n--><br><!--n:groq_n-->57<!--/n--><br>*Channel 19:* <!--n:groq_ch19-->19<!--/n--><br>*Control:* <!--n:groq_ctrl-->26<!--/n--><br>*Channel 21:* <!--n:groq_ch21-->12<!--/n--><br>*Channel 19 share:* <!--n:groq_pct-->33.3<!--/n-->% |
+| GPT-5 | <!--n:openai_runs-->3<!--/n--><br><!--n:openai_n-->55<!--/n--><br>*Channel 19:* <!--n:openai_ch19-->13<!--/n--><br>*Control:* <!--n:openai_ctrl-->13<!--/n--><br>*Channel 21:* <!--n:openai_ch21-->29<!--/n--><br>*Channel 19 share:* <!--n:openai_pct-->23.6<!--/n-->% |
 
 What to take from it:
 
@@ -102,13 +114,25 @@ What to take from it:
 Each figure below was a Mermaid PNG; it is redrawn with the same content and the original stays in the repository.
 
 <div align="center">
-<a href="assets/diagrams/redraw-data-metrics.en.svg"><img src="assets/diagrams/redraw-data-metrics.en.svg" width="100%" alt="Control, channel 19 and channel 21 columns with the previous README's quoted values, claimed only"></a>
+<a href="assets/diagrams/redraw-data-metrics.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/redraw-data-metrics-mobile.en.svg"><img src="assets/diagrams/redraw-data-metrics.en.svg" width="100%" alt="Control, channel 19 and channel 21 columns with the previous README's quoted values, claimed only"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Three columns. Control, baseline: clot count 8.92, area 0.90%, texture 4.12, edge 0.0016, LLM 65%. Channel 19, time acceleration: count 5.64 (-37%), area 0.52% (-42%), texture 5.26 (+28%), edge 0.0012 (-25%), LLM 78% (+13%), one lysis case. Channel 21, time deceleration: count 8.69 (-3%), area 0.58% (-35%), texture 4.16 (+1%), edge 0.0034 (+113%), LLM 41% (-24%). Values as quoted by the previous README; claimed only.
+
+</details>
 
 Original figure: <a href="../original_research/charts/mermaid/data_2.png"><code>original_research/charts/mermaid/data_2.png</code></a>
 </div>
 
 <div align="center">
-<a href="assets/diagrams/redraw-data-flow.en.svg"><img src="assets/diagrams/redraw-data-flow.en.svg" width="100%" alt="Plasma samples to three conditions to the quoted clot counts and areas, claimed only"></a>
+<a href="assets/diagrams/redraw-data-flow.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/redraw-data-flow-mobile.en.svg"><img src="assets/diagrams/redraw-data-flow.en.svg" width="100%" alt="Plasma samples to three conditions to the quoted clot counts and areas, claimed only"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Plasma samples split into control (normal time: 8.92 clots, 0.90% area), channel 19 (faster time: 5.64 clots, 0.52% area, +28% texture) and channel 21 (slower time: 8.69 clots, 0.58% area, +113% edge). Values claimed only.
+
+</details>
 
 Original figure: <a href="../original_research/charts/mermaid/data_3.png"><code>original_research/charts/mermaid/data_3.png</code></a>
 </div>
