@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 923" width="400" height="923" role="img" aria-labelledby="t d">
+<title id="t">Blood plasma protocol flow</title>
+<desc id="d">Eleven steps in order: donor recruitment, blood collection, plasma separation, triplet preparation, hyperbolic-field exposure, time-lapse (planned), coagulation analysis, biochemical markers (not in repo), LLM/CV analysis, statistics, final report.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='400' height='923' rx='18' fill='url(#bg)'/>
+
+<text x='20' y='32' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1.5'>REDRAWN FIGURE</text>
+<text x='20' y='67' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Blood plasma protocol flow</text>
+<text x='20' y='91' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Programme issue 3 (mirror folder)</text>
+<rect x='20' y='115' width='360' height='46' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='200.0' y='146.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>1. Donor recruitment</text>
+<rect x='20' y='185' width='360' height='46' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='200.0' y='216.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>2. Blood collection</text>
+<defs><marker id='m8ea0d6' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#8ea0d6'/></marker></defs>
+<path d='M200.0,161.0 L200.0,182.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20' y='255' width='360' height='46' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='200.0' y='286.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>3. Plasma separation</text>
+<path d='M200.0,231.0 L200.0,252.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20' y='325' width='360' height='46' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='200.0' y='356.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>4. Triplet prep</text>
+<path d='M200.0,301.0 L200.0,322.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20' y='395' width='360' height='46' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='200.0' y='426.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>5. HF exposure</text>
+<path d='M200.0,371.0 L200.0,392.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20' y='465' width='360' height='67' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='200.0' y='496.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>6. Time-lapse</text>
+<path d='M163.5,505.9 L169.5,511.9 L163.5,518.0 L157.4,511.9 Z' fill='none' stroke='#a78bfa' stroke-width='1.6'/><text x='175.4' y='517.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='800'>PLANNED</text>
+<path d='M200.0,441.0 L200.0,462.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20' y='556' width='360' height='46' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='200.0' y='587.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>7. Coagulation analysis</text>
+<path d='M200.0,532.0 L200.0,553.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20' y='626' width='360' height='67' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='200.0' y='657.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>8. Biochemical markers</text>
+<path d='M145.8,668.9 L153.9,677.0 M153.9,668.9 L145.8,677.0' stroke='#ffa657' stroke-width='2' stroke-linecap='round'/><text x='161.8' y='678.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='800'>NOT IN REPO</text>
+<path d='M200.0,602.0 L200.0,623.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20' y='717' width='360' height='46' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='200.0' y='748.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>9. LLM/CV analysis</text>
+<path d='M200.0,693.0 L200.0,714.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20' y='787' width='360' height='46' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='200.0' y='818.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>10. Statistics</text>
+<path d='M200.0,763.0 L200.0,784.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20' y='857' width='360' height='46' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='200.0' y='888.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>11. Final report</text>
+<path d='M200.0,833.0 L200.0,854.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+</svg>

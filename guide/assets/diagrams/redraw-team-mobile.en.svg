@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 1009" width="400" height="1009" role="img" aria-labelledby="t d">
+<title id="t">Team and projects</title>
+<desc id="d">Two columns. Team: Denis Banchenko CEO / physics; Valeria Ovseannicova CBE / biomedical; Mykhailo Kapustin CTO / IT and AI; Kyryl Zmiienko chief AI engineer; Alexandr Ovsyannikov head hardware engineer. Projects: Blood Plasma (Valeria and Denis), DAAT Crystal (Denis), Agricultural (Mykhailo), Emitter Programs (Mykhailo and Alexandr). Edges: Denis to Blood Plasma and DAAT Crystal; Valeria to Blood Plasma; Mykhailo to Agricultural and Emitter Programs; Kyryl to Blood Plasma; Alexandr to Emitter Programs.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='400' height='1009' rx='18' fill='url(#bg)'/>
+
+<text x='20' y='32' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1.5'>REDRAWN FIGURE</text>
+<text x='20' y='67' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Team and projects</text>
+<text x='20' y='91' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Programme issue 2 (mirror folder)</text>
+<text x='20' y='115' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='800' letter-spacing='0.6'>TEAM</text>
+<defs><marker id='m8ea0d6' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#8ea0d6'/></marker></defs>
+<path d='M71.3,111.0 L97.3,111.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<text x='105.3' y='115' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='800' letter-spacing='0.6'>PROJECTS</text>
+<rect x='20' y='129' width='360' height='66' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='200.0' y='160.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Blood Plasma</text>
+<text x='200.0' y='180.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Valeria + Denis</text>
+<rect x='50' y='209' width='330' height='66' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='215.0' y='240.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Denis Banchenko</text>
+<text x='215.0' y='260.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>CEO / Physics</text>
+<rect x='50' y='283' width='330' height='66' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='215.0' y='314.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Valeria Ovseannicova</text>
+<text x='215.0' y='334.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>CBE / Biomedical</text>
+<rect x='50' y='357' width='330' height='66' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='215.0' y='388.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Kyryl Zmiienko</text>
+<text x='215.0' y='408.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Chief AI Engineer</text>
+<path d='M50.0,242.0 L30.0,242.0' fill='none' stroke='#ffa657' stroke-width='2'/>
+<path d='M50.0,316.0 L30.0,316.0' fill='none' stroke='#ffa657' stroke-width='2'/>
+<path d='M50.0,390.0 L30.0,390.0' fill='none' stroke='#ffa657' stroke-width='2'/>
+<defs><marker id='mffa657' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#ffa657'/></marker></defs>
+<path d='M30.0,390.0 L30.0,198.0' fill='none' stroke='#ffa657' stroke-width='2' marker-end='url(#mffa657)'></path>
+<rect x='20' y='441' width='360' height='66' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='200.0' y='472.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>DAAT Crystal</text>
+<text x='200.0' y='492.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Denis</text>
+<rect x='50' y='521' width='330' height='66' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='215.0' y='552.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Denis Banchenko</text>
+<text x='215.0' y='572.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>CEO / Physics</text>
+<path d='M50.0,554.0 L30.0,554.0' fill='none' stroke='#a78bfa' stroke-width='2'/>
+<defs><marker id='ma78bfa' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#a78bfa'/></marker></defs>
+<path d='M30.0,554.0 L30.0,510.0' fill='none' stroke='#a78bfa' stroke-width='2' marker-end='url(#ma78bfa)'></path>
+<rect x='20' y='605' width='360' height='66' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='200.0' y='636.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Agricultural</text>
+<text x='200.0' y='656.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Mykhailo</text>
+<rect x='50' y='685' width='330' height='66' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='215.0' y='716.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Mykhailo Kapustin</text>
+<text x='215.0' y='736.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>CTO / IT &amp; AI</text>
+<path d='M50.0,718.0 L30.0,718.0' fill='none' stroke='#34d399' stroke-width='2'/>
+<defs><marker id='m34d399' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#34d399'/></marker></defs>
+<path d='M30.0,718.0 L30.0,674.0' fill='none' stroke='#34d399' stroke-width='2' marker-end='url(#m34d399)'></path>
+<rect x='20' y='769' width='360' height='66' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='200.0' y='800.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Emitter Programs</text>
+<text x='200.0' y='820.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Mykhailo + Alexandr</text>
+<rect x='50' y='849' width='330' height='66' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='215.0' y='880.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Mykhailo Kapustin</text>
+<text x='215.0' y='900.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>CTO / IT &amp; AI</text>
+<rect x='50' y='923' width='330' height='66' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='215.0' y='954.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Alexandr Ovsyannikov</text>
+<text x='215.0' y='974.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Head Hardware Engineer</text>
+<path d='M50.0,882.0 L30.0,882.0' fill='none' stroke='#6f9bff' stroke-width='2'/>
+<path d='M50.0,956.0 L30.0,956.0' fill='none' stroke='#6f9bff' stroke-width='2'/>
+<defs><marker id='m6f9bff' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#6f9bff'/></marker></defs>
+<path d='M30.0,956.0 L30.0,838.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)'></path>
+</svg>

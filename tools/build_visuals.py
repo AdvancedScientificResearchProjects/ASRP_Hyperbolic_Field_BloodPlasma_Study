@@ -11,6 +11,7 @@ Output (English and Russian twin for every picture)
     guide/assets/diagrams/blinded-results.{en,ru}.svg     share of triplets where the provider picked channel 19, by provider
     guide/assets/diagrams/timeline.{en,ru}.svg            registration, four reports, last update, planned paper
     guide/assets/icons/*.svg                              navigation icons
+    NAME-mobile.{en,ru}.svg next to each figure above     phone twin, portrait layout (tools/mobile_visuals.py)
 
 Every number printed on a picture comes from tools/facts.py (computed from the repository at build time).
 Every date on the timeline is checked against the repository text it is taken from; the build aborts when it is
@@ -457,6 +458,8 @@ def main():
         write("guide/assets/diagrams/timeline.%s.svg" % lang, timeline(lang))
     for name, (col, body, title) in ICONS.items():
         write("guide/assets/icons/%s.svg" % name, icon(col, body, title))
+    import mobile_visuals  # phone twins NAME-mobile.<lang>.svg of the figures above (same data, portrait layout)
+    mobile_visuals.main()
 
 
 if __name__ == "__main__":
