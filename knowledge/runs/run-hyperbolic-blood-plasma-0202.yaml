@@ -1,0 +1,20 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-blood-plasma-0202
+date: '2026-12-07'
+corner: hyperbolic-blood-plasma
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic/1.0
+inputs:
+- path: knowledge/sources.yaml
+  sha256: f6f142d17cc1bd1a0eab3795557814fe99883db09eae35e12b9e8814f793997f
+- path: original_research/data/README.md
+  sha256: d24f1bb97215f3df4165a3178903abdeb22cc035784d39ccbb27d6e0499c13ab
+outputs:
+- path: knowledge/_parts/donor-sessions.yaml
+  sha256: b49fa8263750c1334f53810f39143cbb38ae7b1a4cc7d714bb22809c0f00b797
+counts:
+  sources: 0
+  findings: 58
+notes: 'Part donor-sessions verified: 58 mechanical pass, 58 semantic pass after 12 wording fixes. No record_status or evidence_level raised: quotes come from repo files, not stored source texts, and no data analysis is reproducible.'

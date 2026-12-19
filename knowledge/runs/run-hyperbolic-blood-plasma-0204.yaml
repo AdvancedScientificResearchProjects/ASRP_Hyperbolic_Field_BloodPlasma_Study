@@ -1,0 +1,18 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-blood-plasma-0204
+date: '2026-12-07'
+corner: hyperbolic-blood-plasma
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic/1.0
+inputs:
+- path: knowledge/sources.yaml
+  sha256: f6f142d17cc1bd1a0eab3795557814fe99883db09eae35e12b9e8814f793997f
+outputs:
+- path: knowledge/_parts/blinded-llm-and-cv-ml.yaml
+  sha256: 98465eca26dbbb22affd707afada5469ac6e4f687127c45691e5afa7da9b87ed
+counts:
+  sources: 0
+  findings: 51
+notes: 'Part blinded-llm-and-cv-ml. 51 findings: mechanical 51 pass, semantic 51 pass after edits, 0 contested. Edits: added missing supporting quotes (f2 GPT-5 row, f7, f15, f27, f29, f35, f40, f43, f45, f0); f3 and f28 retyped to review-statement; f34 record_status open->stated; f2 scope and alternative softened (single-run claim for 512 px not shown). No stored source texts (knowledge/files empty) so no finding raised to proven; none above E1. Source report is internally inconsistent: GPT-5 comparative full-res 26.3% (section 5) vs 23.6% pooled (section 3), Perplexity 35.7% vs 36.4%.'

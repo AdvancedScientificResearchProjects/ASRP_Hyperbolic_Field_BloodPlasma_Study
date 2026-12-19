@@ -1,0 +1,38 @@
+standard: asrp-knowledge/1.1
+run_id: run-hyperbolic-blood-plasma-0801
+date: '2026-12-07'
+corner: hyperbolic-blood-plasma
+step: sources
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-source-appraisal/1.0
+inputs:
+- path: knowledge/sources.yaml
+  sha256: f6f142d17cc1bd1a0eab3795557814fe99883db09eae35e12b9e8814f793997f
+- path: knowledge/findings.yaml
+  sha256: 5c0274fd6b9d6d6a27ec94cb75aa9197df782921d07da80b8086e4721f89c5e9
+- path: knowledge/argument.yaml
+  sha256: 4607ce59abac1c2127255ccce5eb6cb03a501fe67b20e15b1fb6187a507adecf
+outputs:
+- path: knowledge/sources.yaml
+  sha256: 4cf3daffa5f0946d93fdd6e36663c94b11ffda115b6f44cf3e48225bdab02c9f
+- path: knowledge/findings.yaml
+  sha256: b54c790692b5a4fa2a99231acce48ed50c89d8b3d0c88a1592427f09121070a1
+- path: knowledge/argument.yaml
+  sha256: a1c98a162f3d59f69a32c96721c6675d98b7fb53f1558c9097f2240fcb749d45
+counts:
+  sources: 20
+  appraised: 20
+  full_text: 19
+  abstract: 1
+  metadata_only: 0
+  followups: 0
+  thesis_context: 1
+  context_for: 5
+  context_against: 3
+  findings_upgraded_to_source_text: 67
+  evidence_items_added: 17
+  citation_fidelity_matches: 19
+  citation_fidelity_not_checked: 1
+  checker_errors: 0
+notes: 'Source appraisal (ADR-0007 D7) of the 20 sources under the 74 core findings. 19 sources are the study''s own documents or experiments and were read in full from the repository (3 reports, 1 cv/ml summary, 1 early report, 4 issues, 3 READMEs, 5 guide pages, 1 data hub); osf-prereg-gwa9e was appraised from the abstract only (DataCite record via doi.org plus the repository summary): the registration text itself was not available from the allowed hosts, so the registered outcomes, ANOVA plan and blinding stay unchecked and 7 core findings that depend on the OSF record keep basis study-text. No PDF was fetched or stored (no source has an open PDF; all sources are repository files). 67 core findings were set to basis source-text because the quoted text is the source''s own text; 17 evidence items were added with verified path:line quotes. record_status was not changed. Levels: E1 for the 2026-03-12 and 2026-03-14 reports (blinded, multi-run or cross-validated, no valid test of an effect), E0 for the rest. I recomputed the exact one-sided binomial p: 11 of 19 at 1/3 = 0.0241, 9 of 19 = 0.1462. Level 2 follow-up: not done, no source is an external work (the OSF registration and patent are by the same group), so K16 warnings remain for own documents. Level 3: thesis.context written with 5 works for and 3 against; no independent literature on hyperbolic-field emitters exists. OpenAlex refused requests (free daily budget used up, HTTP error 429-type message); I did not create an API key. Europe PMC returned 503 for the whole run; PubMed (eutils), arXiv and doi.org DataCite were used instead. Pause 0.3-0.4 s between requests.'

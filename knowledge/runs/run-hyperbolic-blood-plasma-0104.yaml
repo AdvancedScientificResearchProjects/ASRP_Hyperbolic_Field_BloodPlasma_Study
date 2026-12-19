@@ -1,0 +1,29 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-blood-plasma-0104
+date: '2026-12-07'
+corner: hyperbolic-blood-plasma
+step: extract
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-extract/1.0
+inputs:
+- path: original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md
+  sha256: bc7e7a1531650de7cd24c73a32c7b36f0c69bd02f608c16f3f446cee441599be
+- path: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md
+  sha256: 31315a1d22a14c30a74ffec2d819f981ee511c9ddeafbd4605ba1cfa87f9c12d
+- path: guide/RESULTS.md
+  sha256: 8f62721f9fd165553a06ba3d32a2c69b6bd886026114bdebcd9189beb22f0081
+- path: guide/METHODS.md
+  sha256: d13574cd1d009af6e689ea67bf751d4a0e8767248f84abade39db7283e6ad156
+- path: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/README.md
+  sha256: a425050b197c4fe0eb460dc59c31c86a6ade39f6d25d448923c8dbe71632d995
+- path: knowledge/sources.yaml
+  sha256: f6f142d17cc1bd1a0eab3795557814fe99883db09eae35e12b9e8814f793997f
+outputs:
+- path: knowledge/_parts/blinded-llm-and-cv-ml.yaml
+  sha256: 8d9937659220428f032f8b088f903e9081667243e66ff82c709d8c0e30f281d4
+counts:
+  sources: 0
+  findings: 51
+notes: Part blinded-llm-and-cv-ml. Quotes self-checked mechanically (whitespace-normalised,
+  lines line-1..line+3). All records stated/E1, verification pending.

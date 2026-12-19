@@ -1,0 +1,25 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-blood-plasma-0105
+date: '2026-12-07'
+corner: hyperbolic-blood-plasma
+step: extract
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-extract/1.0
+inputs:
+- path: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md
+  sha256: 0f5bc60827235f6460306e78d85cd243ac13383f1374bdf4e524d3909b044dcb
+- path: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md
+  sha256: 17e80520f42df0eee330f7e5529002d97ffdb2537a8d0cd1b9c6638f81c37bff
+outputs:
+- path: knowledge/_parts/issues-protocol-and-publication.yaml
+  sha256: 5ddf522a796f8e0aca12f74c01f112498c1113453a422c55972710172d32432e
+counts:
+  sources: 0
+  findings: 30
+notes: 'Part issues-protocol-and-publication: 30 findings from the master protocol
+  (issue 1) and publication issue (issue 8). All quotes self-checked by script (whitespace-normalised
+  quote found in lines line-1..line+3). No stored full text exists for these sources,
+  so no second source-text evidence item. Record status stated, evidence E0/E1 (agent
+  cap). Table figures are mirrored in issue 1 and issue 8 and in the cv-ml report
+  (other parts).'

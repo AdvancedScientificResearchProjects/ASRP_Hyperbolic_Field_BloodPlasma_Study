@@ -1,0 +1,22 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-blood-plasma-0201
+date: '2026-12-07'
+corner: hyperbolic-blood-plasma
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic/1.0
+inputs:
+- path: knowledge/_parts/design-protocol-prereg.yaml
+  sha256: e5815db77ca7fdaaff09d28ef5393060c5e71834a896f6c35fe723f0d58b3bff
+outputs:
+- path: knowledge/_parts/design-protocol-prereg.yaml
+  sha256: 640f9e4a3c25d342cd47e3ead1c578ca913e2f664076b0686566df0a92ea8bc9
+counts:
+  sources: 0
+  findings: 53
+notes: Part design-protocol-prereg. Mechanical pass 53/53, semantic pass 53/53, none contested.
+  Edits - claims 11 and 12 attributed to the study; patent number removed from the first-biological-test
+  claim; EDTA claim trimmed to the quoted sentence; relation of the OSF header quote changed from undermines
+  to qualifies; evidence quotes added for registration title, donor-data sensitivity and the p-value finding.
+  No record raised to proven (no stored full texts) and none above E1.

@@ -1,0 +1,41 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-blood-plasma-0101
+date: '2026-12-07'
+corner: hyperbolic-blood-plasma
+step: extract
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-extract/1.0
+inputs:
+- path: README.md
+  sha256: 587cea01fb89fe764eeaa1b531a46ba0e28420df3da4943feec657a36e4242fb
+- path: guide/STUDY.md
+  sha256: aa103504f5378a7d157d9b447212957cada5949d0918fdac77e12bcfc2ddc04e
+- path: guide/DATA.md
+  sha256: 686ca19e3e9997b96ce47d67aec7d8eeaf739cace59b74e30156b0d60ebbf01d
+- path: guide/PUBLICATIONS.md
+  sha256: 11d1f2435b569d9b5e793df84b9b671cb13ca11bc79c6f38b5d7b954cfd0e5ad
+- path: guide/OPEN.md
+  sha256: 5f8e7c52b40be6e4c7497cb720ae2eda25790313558a476dc81a1f7a5b88f1be
+- path: guide/ETHICS.md
+  sha256: 55ba04fe77ca2d0da606671264507e3bb537cc0e7ce51e3e8435deadc1e5a84a
+- path: OSF_PREREGISTRATION.md
+  sha256: 3259c0b778e6250623daf72eeed80b6643ec9a4d04de4cc72c43ed8c80864eb3
+- path: original_research/reports/experiment_protocol_en.md
+  sha256: dbcde37a294156856a4250781145de795b4b57e2ef5265509f1046b1aba15d68
+- path: original_research/README.md
+  sha256: 302171fea7cd15cff5eeb339e29b6d773cfdf3b62e0129f4eee86009d280a69b
+- path: original_research/en/README.md
+  sha256: 232cfdc70259f0ff8533f3bc63b4799f1fc42c8ea2c179b52f93f33c3697a5ee
+- path: knowledge/sources.yaml
+  sha256: f6f142d17cc1bd1a0eab3795557814fe99883db09eae35e12b9e8814f793997f
+outputs:
+- path: knowledge/_parts/design-protocol-prereg.yaml
+  sha256: e5815db77ca7fdaaff09d28ef5393060c5e71834a896f6c35fe723f0d58b3bff
+counts:
+  sources: 0
+  findings: 53
+notes: Part design-protocol-prereg. All findings record_status stated/open, evidence
+  E0/E1, verification pending. No stored full texts exist; evidence is the study's
+  own text. original_research/en/README.md has no source id in sources.yaml and yielded
+  no finding.

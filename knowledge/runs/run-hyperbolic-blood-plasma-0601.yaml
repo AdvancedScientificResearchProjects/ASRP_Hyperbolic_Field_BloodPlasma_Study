@@ -1,0 +1,88 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-blood-plasma-0601
+date: '2026-12-07'
+corner: hyperbolic-blood-plasma
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic-strict/1.0
+inputs:
+- path: knowledge/argument.yaml
+  sha256: 4607ce59abac1c2127255ccce5eb6cb03a501fe67b20e15b1fb6187a507adecf
+- path: knowledge/sources.yaml
+  sha256: f6f142d17cc1bd1a0eab3795557814fe99883db09eae35e12b9e8814f793997f
+outputs:
+- path: knowledge/findings.yaml
+  sha256: 5c0274fd6b9d6d6a27ec94cb75aa9197df782921d07da80b8086e4721f89c5e9
+counts:
+  sources: 0
+  findings: 101
+  checked: 101
+  core: 92
+  sample: 9
+  core_fail: 18
+  sample_fail: 2
+  non_core_total: 199
+  sample_error_rate: 0.222
+  sample_error_rate_95ci:
+  - 0.063
+  - 0.547
+  estimated_non_core_failures: 44
+  k8_rewritten: 92
+  locators_fixed: 0
+  checker_errors: 0
+notes: 'Strict re-verification. 101 findings checked (92 core, 9 sample). 18 core and 2 sample fail; failed findings set to record_status open, verification.semantic fail, external no, evidence_level E1
+  or lower. No record is proven: no source text is stored under knowledge/files, so passing records stay stated. No locator was of the form "p. N"; locators_fixed 0. The 92 core findings got finding-specific
+  falsifiable_by, alternatives and assumptions (EN/RU). Sample error rate 2/9 (22%, 95% CI about 6-55%): the 199 non-core findings are likely to contain a similar share of quote-hygiene errors; a full pass
+  on them is recommended. Rule: Default-reject. Fail when a material element of the claim (number, identifier, named entity, attribution) is in no quote of the finding, or when a quoted row contradicts
+  the claim. Only same-line context counts. Table headers may be used to read quoted rows. Sets: core = findings used by a premise with critical: true (92); no finding has E2+ or external != no; sample
+  = every 20th id (20th, 40th, ...) of the 199 remaining findings in sorted order = 9.
+
+  Failed core ids and reasons:
+
+  - f-blinded-llm-and-cv-ml-batch-amplifies-signal: Perplexity figures (36.4%, 53.3%, +16.9 pp) are in the adjacent table row (line 218), not in any quote; claim cites only the GPT-5 row.
+
+  - f-blinded-llm-and-cv-ml-blinded-above-chance-claim: GPT-5 batch 46.7% and Perplexity batch 53.3% are named in the claim but only the Gemini and Mistral rows are quoted.
+
+  - f-blinded-llm-and-cv-ml-cv-p05-anomaly: Quoted P05 row shows BiomedCLIP at 1/3 (33%), contradicting ''All CV models score 0% ch19 for P05''; P02/P04 also unquoted.
+
+  - f-blinded-llm-and-cv-ml-dino-leave-patient-out-9-of-19: BiomedCLIP 7/19 (and its table row at line 206) is not in any quote; the claim''s numeric statement is only partly supported.
+
+  - f-blinded-llm-and-cv-ml-dino-signal-maybe-confound: ''p = 0.15 and 19 sets'' is not in the quotes (line 231 is not quoted); only the confound and P05/P02 lines are.
+
+  - f-blinded-llm-and-cv-ml-mistral-multitube-blinded-54-5: ''The other 8 sets are not attributed to a channel'' and ''512 px'' are not in the quoted row; 8 is derived arithmetic and the footnote (line
+  136) is not quoted.
+
+  - f-blinded-llm-and-cv-ml-per-run-spread: GPT-5 range 21.1-27.8% and Perplexity range 22.2-41.7% need the Run 1 and Run 3 rows, which are not quoted; only Run 2 and Groq range are.
+
+  - f-blinded-llm-and-cv-ml-tier-1-gemini-mistral: Tier 2 membership (line 151) and the guide''s ''only one provider (in one run) is above chance'' (line 93) are not quoted; the ''undermines'' quote is
+  duplicated.
+
+  - f-claimed-vs-shown-and-ecosystem-readme-preregistered-before-data: DOI 10.17605/OSF.IO/GWA9E (line 108) is not in any quote of this finding.
+
+  - f-claimed-vs-shown-and-ecosystem-readme-reproducible-signal: ''46-58% accuracy against 33%'' (line 444) is not quoted; only the last bullet of the conclusion is.
+
+  - f-design-protocol-prereg-prereg-date-2026-01-25: Project id osf.io/8q42f is in the claim but not in either quote (OSF_PREREGISTRATION.md:12).
+
+  - f-design-protocol-prereg-review-best-cv-result-inconclusive: ''9 of 19 sets, p=0.1462'' is not in any quote; the quoted lines name ''best result'' and ''suggestive but inconclusive'' only.
+
+  - f-design-protocol-prereg-review-issue8-significance-unsupported: ''-37% clot count, -42% clot area'' are attributed to the guide, but the guide line quoted names neither figure; -42% is in no quote.
+
+  - f-donor-sessions-hub-ch21-clot-count-null: Control mean 8.92 (the comparator, line 37) is not quoted; only the ch21 row is.
+
+  - f-donor-sessions-hub-clot-area: Control 0.90% (line 47) is not quoted; only the ch19 and ch21 rows are.
+
+  - f-donor-sessions-i3-coagulation-assays-planned: APTT, fibrinogen and platelet count (lines 64, 65, 69) are in the claim but not quoted; only PT and D-dimer lines are.
+
+  - f-early-reports-and-planned-work-llm-vision-validated-primary-tool: ''Claude Opus 4.6'' (line 248) is named in the claim, but no quote names the model; quotes say only ''LLM Vision''.
+
+  - f-issues-protocol-and-publication-publication-claims-significant-findings-ready: Clot count 37%, area 42% and Gemini 57.9% (p=0.027) are claimed as ''ready for publication'' but only the heading and
+  the lysis item are quoted.
+
+  Failed sample ids and reasons:
+
+  - f-donor-sessions-d02-ch21-film-and-clots: Claim ''three same-series photographs of all arms ... uniform'' is not supported: the quoted row 3271 is a repeat shot of the same tube 21.2.1; the uniform
+  description belongs to ONE photo (IMG_3273) of three tubes of series 2.1.
+
+  - f-donor-sessions-d07-clear-no-clot-tubes: EXIF times given in the wrong pairing (IMG_3341 = 20:09:55, IMG_3347 = 20:07:48 in the file) and not quoted; ''28 of 30'' is not quoted and the file wording
+  is ''translucent; + clots''.'

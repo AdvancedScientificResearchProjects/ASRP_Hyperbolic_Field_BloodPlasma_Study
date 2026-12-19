@@ -1,0 +1,26 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-blood-plasma-0005
+date: '2026-12-07'
+corner: hyperbolic-blood-plasma
+step: spot-check
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-spot-check/1.0
+inputs:
+- path: knowledge/findings.yaml
+  sha256: 00e0d94260fe4620b8da3345bb66f2ea4787ecd279d5e113267f8b660460459d
+- path: knowledge/argument.yaml
+  sha256: 4607ce59abac1c2127255ccce5eb6cb03a501fe67b20e15b1fb6187a507adecf
+- path: knowledge/sources.yaml
+  sha256: f6f142d17cc1bd1a0eab3795557814fe99883db09eae35e12b9e8814f793997f
+outputs:
+- path: knowledge/spot-check.md
+  sha256: e84ae33099d34a82e7a58820e09f26fd995c7feb66125ea8dc907bab270928de
+- path: knowledge/signoff-queue.md
+  sha256: cf793ef3ac4d6311b59d43df7b02e137837a5a13aa9ffc3b5deb82f08662344c
+counts:
+  sources: 0
+  findings: 0
+notes: >-
+  Checker run: 0 errors, 0 warnings. Wrote spot-check.md (29 of 291 pass findings, seed 20261207) and
+  signoff-queue.md (56 preregistration/OSF-related candidates). No finding set to E3/E4 or external ok.

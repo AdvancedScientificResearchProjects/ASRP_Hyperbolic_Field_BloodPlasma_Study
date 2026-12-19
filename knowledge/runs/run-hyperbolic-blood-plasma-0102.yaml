@@ -1,0 +1,36 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-blood-plasma-0102
+date: '2026-12-07'
+corner: hyperbolic-blood-plasma
+step: extract
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-extract/1.0
+inputs:
+- path: original_research/data/README.md
+  sha256: d24f1bb97215f3df4165a3178903abdeb22cc035784d39ccbb27d6e0499c13ab
+- path: original_research/data/patient-01/en/README.md
+  sha256: 1bad72e3163a939c356ff806ec7b0ecdfee95c28b1555051db4547d02c1a5063
+- path: original_research/data/patient-02/en/README.md
+  sha256: 0c62b48af79fe7378a3ff15f0a8b0f926d2db03f80bcd8f9dfded543cae5b688
+- path: original_research/data/patient-03/en/README.md
+  sha256: edb2480a1285b89a891c43f40640e35f4c8e96e4500a43f0e5b080a3413db6df
+- path: original_research/data/patient-04/en/README.md
+  sha256: 421d3f0ddd3833e8f9ed9c95f0784f14234bf1430e29ea0c4c192e0b434fed6d
+- path: original_research/data/patient-05/en/README.md
+  sha256: 9505de17ea6036674d6f3ce60ffcca9dca44cf711856ad3fdddde932f9e7d7b0
+- path: original_research/data/patient-06/en/README.md
+  sha256: 634aedfb399dd70f67be649f1b06f501e5c460eeda3767d04e62d8c0422de40b
+- path: original_research/data/patient-07/en/README.md
+  sha256: 5538c20750c89803c67b8cc016ea4a835b413e3d74d26a0c402543c7807c3e34
+- path: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_3_UPDATED.md
+  sha256: 9b90ab60fbc25b63c9452e40a9f2de93a49d025ae343e3f6c62f54e8ac27b685
+- path: knowledge/sources.yaml
+  sha256: f6f142d17cc1bd1a0eab3795557814fe99883db09eae35e12b9e8814f793997f
+outputs:
+- path: knowledge/_parts/donor-sessions.yaml
+  sha256: f3d388a97763eaf96c066745c41bde24f8022d4df7d09fa8cd43bdbf2f8aa297
+counts:
+  sources: 0
+  findings: 58
+notes: 'Part donor-sessions: hub README, 7 donor session logs, ISSUE_3 plasma protocol. All quotes self-checked against path:line. All findings stated, E0/E1, verification pending. Part file is merged into findings.yaml in a later step.'

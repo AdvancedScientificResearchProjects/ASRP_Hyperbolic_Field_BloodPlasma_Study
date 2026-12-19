@@ -1,0 +1,28 @@
+standard: asrp-knowledge/1.1
+run_id: run-hyperbolic-blood-plasma-1001
+date: '2026-12-07'
+corner: hyperbolic-blood-plasma
+step: sources
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-source-appraisal/1.1
+inputs:
+- path: knowledge/sources.yaml
+  sha256: 4cf3daffa5f0946d93fdd6e36663c94b11ffda115b6f44cf3e48225bdab02c9f
+- path: knowledge/findings.yaml
+  sha256: 69b6efe324df0a289cd745111458e34c0200202fc0da06e52e12b263153328aa
+outputs:
+- path: knowledge/sources.yaml
+  sha256: e1f46c0db5fc142ca2ed072fea85cadda7402f737423da6251708d01185539f2
+- path: knowledge/findings.yaml
+  sha256: 69b6efe324df0a289cd745111458e34c0200202fc0da06e52e12b263153328aa
+counts:
+  sources: 2
+  stored_full_texts: 0
+  reappraised_full_text: 0
+  newly_appraised: 1
+  followups: 1
+  findings_upgraded_to_source_text: 0
+  evidence_items_added: 0
+  checker_errors: 0
+notes: 'No new full texts were available (fetch records empty). exp-photo-dataset was appraised from the two repository READMEs plus a check of the dataset files (101 photos, 11 PDFs, EXIF dates): level E0, fidelity matches for the 5 findings that cite it; two small data notes (donor 01 EXIF starts 2026-01-23; findings cite data/README.md, not the repo_path README). osf-prereg-gwa9e follow-up: status unknown. OpenAlex returned 429 (daily budget used up; no API key created), Crossref has no record for the DataCite DOI, Europe PMC gave 0 DOI hits and 503 on title search. No source file was stored; no record_status was changed.'

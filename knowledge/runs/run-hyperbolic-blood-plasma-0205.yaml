@@ -1,0 +1,18 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-blood-plasma-0205
+date: '2026-12-07'
+corner: hyperbolic-blood-plasma
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic/1.0
+inputs:
+- path: knowledge/sources.yaml
+  sha256: f6f142d17cc1bd1a0eab3795557814fe99883db09eae35e12b9e8814f793997f
+outputs:
+- path: knowledge/_parts/issues-protocol-and-publication.yaml
+  sha256: 4078b695401a9b7b8b4917616a4c131d1445560faa5ad05c7013207804833238
+counts:
+  sources: 0
+  findings: 30
+notes: 'Part issues-protocol-and-publication. 30 findings: mechanical 30 pass, semantic 30 pass after edits, 0 contested. Edits: added missing supporting quotes (primary-hypothesis ch21 row, siglip2 no-fibrin, method-control irradiation time, method-sample-and-photo-counts 101/15/34/12, publication-plan external review and status); perplexity-blinding claim reworded (source says "reversal", not which metric); medical-models claim reworded (SigLIP2 is a general CV model in the study table). No stored source texts, so none raised to proven; none above E1. Source inconsistency: significance threshold >=30 patients (limitations) vs target >=20 patients (recommendations); issue-8 states "statistically significant" for clot metrics with no test shown.'
