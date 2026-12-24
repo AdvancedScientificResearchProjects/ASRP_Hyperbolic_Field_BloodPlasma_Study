@@ -23,7 +23,7 @@ Where to start depends on the question:
 - Patent, registration, paper<br>[Publications, patent, preregistration](PUBLICATIONS.md)
 - What is unresolved<br>[Open questions](OPEN.md)
 
-The repository has three parts. `original_research/` holds everything the experiment produced (data, code, results, reports, charts). `ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/` is a mirror of the programme hub: the programme README and the issue documents. It is not byte-identical to the root README (a divergent copy, <!--n:mirror_files-->47<!--/n--> files), so the root and the mirror can disagree. `OSF_PREREGISTRATION.md` holds the registration text. The front page and `guide/` were added on 2026-11-19; no existing file was moved, changed or deleted, and the previous README is kept byte for byte in [`archive/`](../archive/README_2026-11-19_pre-showcase.md).
+The repository has three parts. `original_research/` holds everything the experiment produced (data, code, results, reports, charts). `ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/` is a mirror of the programme hub: the programme README and the issue documents. <!-- claim:s-blood-plasma-mirror-diverges -->It is not byte-identical to the root README (a divergent copy, <!--n:mirror_files-->47<!--/n--> files), so the root and the mirror can disagree.<!-- /claim:s-blood-plasma-mirror-diverges --> `OSF_PREREGISTRATION.md` holds the registration text. <!-- claim:s-blood-plasma-restructure-2026-11-19 -->The front page and `guide/` were added on 2026-11-19; no existing file was moved, changed or deleted, and the previous README is kept byte for byte<!-- /claim:s-blood-plasma-restructure-2026-11-19 --> in [`archive/`](../archive/README_2026-11-19_pre-showcase.md).
 
 ### Folder tree
 

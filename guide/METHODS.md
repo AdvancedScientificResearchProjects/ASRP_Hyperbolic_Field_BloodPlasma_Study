@@ -12,9 +12,9 @@
 
 Three kinds of reader score the <!--n:photos-->101<!--/n--> photographs. None of them measures coagulation directly; each reads a picture.
 
-1. **Classical computer vision.** SAM-2 segments the plasma region and HSV colour rules count "clots" (report of 2026-02-25). The repository's own later report rejects this detector: "<!--n:cv_false_pos-->95<!--/n-->%+ false positive rate", glass tube walls detected as plasma (report of 2026-02-26).
-2. **CV and zero-shot models.** A frozen DINOv2-large with a linear probe (leave-one-set-out over the <!--n:triplets-->19<!--/n--> triplets), SigLIP2, BiomedCLIP and, excluded as out of distribution, MedSigLIP (report of 2026-03-14).
-3. **LLM vision providers.** Photos or triplets are sent to GPT-5, Groq Llama 4 Scout, Gemini 2.5 flash-lite, Perplexity sonar-pro and Mistral Pixtral, with unblinded prompts (real channel names) and blinded prompts ("Sample A/B/C"). Claude was used only in the unblinded pass of 2026-02-26.
+1. **Classical computer vision.** SAM-2 segments the plasma region and HSV colour rules count "clots" (report of 2026-02-25). <!-- claim:f-early-reports-and-planned-work-cv-segment-analysis-rejected-95-false-positive -->The repository's own later report rejects this detector: "<!--n:cv_false_pos-->95<!--/n-->%+ false positive rate", glass tube walls detected as plasma (report of 2026-02-26).<!-- /claim:f-early-reports-and-planned-work-cv-segment-analysis-rejected-95-false-positive -->
+2. **CV and zero-shot models.** <!-- claim:s-blood-plasma-cv-models-method -->A frozen DINOv2-large with a linear probe (leave-one-set-out over the <!--n:triplets-->19<!--/n--> triplets), SigLIP2, BiomedCLIP and, excluded as out of distribution, MedSigLIP (report of 2026-03-14).<!-- /claim:s-blood-plasma-cv-models-method -->
+3. **LLM vision providers.** <!-- claim:s-blood-plasma-llm-providers-method -->Photos or triplets are sent to GPT-5, Groq Llama 4 Scout, Gemini 2.5 flash-lite, Perplexity sonar-pro and Mistral Pixtral, with unblinded prompts (real channel names) and blinded prompts ("Sample A/B/C").<!-- /claim:s-blood-plasma-llm-providers-method --> <!-- claim:s-blood-plasma-claude-unblinded-only -->Claude was used only in the unblinded pass of 2026-02-26.<!-- /claim:s-blood-plasma-claude-unblinded-only -->
 
 ### Analysis providers (as listed in the previous README)
 
@@ -22,18 +22,18 @@ Three kinds of reader score the <!--n:photos-->101<!--/n--> photographs. None of
 |---|---|
 | ASRP Science-LLM | SAM-2 + SigLIP2 + DINOv2<br>Computer Vision + ML<br>*Status:* Complete |
 | Claude Opus 4.6 | Multimodal<br>LLM Vision<br>*Status:* Complete |
-| Gemini 2.5 Flash | Google<br>LLM Vision<br>*Status:* Complete (p=0.027) |
+| Gemini 2.5 Flash | Google<br>LLM Vision<br><!-- claim:s-blood-plasma-table-gemini-p0027 -->*Status:* Complete (p=0.027)<!-- /claim:s-blood-plasma-table-gemini-p0027 --> |
 | GPT-5 | OpenAI<br>LLM Vision<br>*Status:* Complete |
 | Perplexity | Perplexity<br>LLM Vision<br>*Status:* Complete |
-| DINOv2 Linear Probe | Meta<br>Computer Vision<br>*Status:* Complete (p=0.15) |
-| BiomedCLIP | Specialized Medical<br>Medical CV<br>*Status:* Chance level (36.8%) |
+| DINOv2 Linear Probe | Meta<br>Computer Vision<br><!-- claim:s-blood-plasma-table-dino-p015 -->*Status:* Complete (p=0.15)<!-- /claim:s-blood-plasma-table-dino-p015 --> |
+| BiomedCLIP | Specialized Medical<br>Medical CV<br>*Status:* <!-- claim:s-blood-plasma-table-biomedclip-chance -->Chance level (36.8%)<!-- /claim:s-blood-plasma-table-biomedclip-chance --> |
 | MedSigLIP | Specialized Medical<br>Medical CV<br>*Status:* Out-of-distribution |
 
-The previous README counted "8 LLM + CV models" as providers. The blinded comparison actually used <!--n:blinded_providers-->4<!--/n--> provider families in <!--n:blinded_runs-->10<!--/n--> runs (see [Results](RESULTS.md)); the status column records that a run finished, not that its result is a finding.
+The previous README counted "8 LLM + CV models" as providers. <!-- claim:f-blinded-llm-and-cv-ml-providers-count-overstated -->The blinded comparison actually used <!--n:blinded_providers-->4<!--/n--> provider families in <!--n:blinded_runs-->10<!--/n--> runs<!-- /claim:f-blinded-llm-and-cv-ml-providers-count-overstated --> (see [Results](RESULTS.md)); the status column records that a run finished, not that its result is a finding.
 
 ### Blinding, and what it does not do
 
-Blinded prompts hide the channel names and the experiment context, and the verdict letters are remapped to channels after the run. **The label order is fixed, not randomised:** A is always control, B always channel 19, C always channel 21 (`BLIND_MAP` in `original_research/scripts/llm_analysis/data.py`). A provider that leans toward the letter B therefore looks as if it recognises channel 19. Earlier report versions (1.0-3.0) were computed on images wrongly downscaled to 512×512 pixels; Mistral stayed at that size.
+Blinded prompts hide the channel names and the experiment context, and the verdict letters are remapped to channels after the run. <!-- claim:f-blinded-llm-and-cv-ml-blind-mapping-fixed -->**The label order is fixed, not randomised:** A is always control, B always channel 19, C always channel 21 (`BLIND_MAP` in `original_research/scripts/llm_analysis/data.py`).<!-- /claim:f-blinded-llm-and-cv-ml-blind-mapping-fixed --> A provider that leans toward the letter B therefore looks as if it recognises channel 19. <!-- claim:f-blinded-llm-and-cv-ml-resize-bug-512px -->Earlier report versions (1.0-3.0) were computed on images wrongly downscaled to 512×512 pixels; Mistral stayed at that size.<!-- /claim:f-blinded-llm-and-cv-ml-resize-bug-512px -->
 
 ### Coagulation stage scale
 
@@ -51,8 +51,8 @@ Blinded prompts hide the channel names and the experiment context, and the verdi
 |---|---|
 | SAM-2 | Meta<br>Segmentation<br>*Purpose:* Clot segmentation |
 | SigLIP2-base | Google<br>Zero-shot classification<br>*Purpose:* Coagulation stage classification |
-| DINOv2-small | Meta<br>Image embeddings<br>*Purpose:* Feature extraction |
-| Claude Opus 4.6 | Anthropic<br>Multimodal LLM<br>*Purpose:* Direct vision analysis |
+| DINOv2-small | <!-- claim:s-blood-plasma-dinov2-small-listed -->Meta<br>Image embeddings<br>*Purpose:* Feature extraction<!-- /claim:s-blood-plasma-dinov2-small-listed --> |
+| Claude Opus 4.6 | <!-- claim:s-blood-plasma-claude-opus-direct-vision -->Anthropic<br>Multimodal LLM<br>*Purpose:* Direct vision analysis<!-- /claim:s-blood-plasma-claude-opus-direct-vision --> |
 
 ## Reports
 
@@ -60,14 +60,14 @@ Blinded prompts hide the channel names and the experiment context, and the verdi
 
 | # | Report · Date · Status · Direct link |
 |---|---|
-| 1 | Experiment Protocol<br>2026-02<br>*Status:* Complete<br>*Direct link:* [EN](../original_research/reports/experiment_protocol_en.md) \| [RU](../original_research/reports/experiment_protocol_ru.md) |
-| 2 | Multi-AI Image Analysis<br>2026-02-25<br>*Status:* Complete<br>*Direct link:* [EN](../original_research/reports/2026-02-25_ai-analysis/report_en.md) \| [RU](../original_research/reports/2026-02-25_ai-analysis/report_ru.md) |
-| 3 | LLM Vision Clot Analysis<br>2026-02-26<br>*Status:* Complete<br>*Direct link:* [EN](../original_research/reports/2026-02-26_llm-vision-analysis/report_en.md) \| [RU](../original_research/reports/2026-02-26_llm-vision-analysis/report_ru.md) |
-| 4 | Comparative LLM Analysis<br>2026-03-12<br>*Status:* Complete<br>*Direct link:* [EN](../original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md) \| [RU](../original_research/reports/2026-03-12_comparative-llm-analysis/report_ru.md) |
-| 5 | CV/ML Analysis<br>2026-03-14<br>*Status:* Complete<br>*Direct link:* [EN](../original_research/reports/2026-03-14_cv-ml-analysis/report_en.md) \| [RU](../original_research/reports/2026-03-14_cv-ml-analysis/report_ru.md) |
-| 6 | Biochemical Analysis Integration<br>In Progress<br>*Status:* In Production<br>*Direct link:* [Issue #5](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/5) |
+| 1 | <!-- claim:s-blood-plasma-report-protocol -->Experiment Protocol<br>2026-02<br>*Status:* Complete<!-- /claim:s-blood-plasma-report-protocol --><br>*Direct link:* [EN](../original_research/reports/experiment_protocol_en.md) \| [RU](../original_research/reports/experiment_protocol_ru.md) |
+| 2 | <!-- claim:s-blood-plasma-report-0225 -->Multi-AI Image Analysis<br>2026-02-25<br>*Status:* Complete<!-- /claim:s-blood-plasma-report-0225 --><br>*Direct link:* [EN](../original_research/reports/2026-02-25_ai-analysis/report_en.md) \| [RU](../original_research/reports/2026-02-25_ai-analysis/report_ru.md) |
+| 3 | <!-- claim:s-blood-plasma-report-0226 -->LLM Vision Clot Analysis<br>2026-02-26<br>*Status:* Complete<!-- /claim:s-blood-plasma-report-0226 --><br>*Direct link:* [EN](../original_research/reports/2026-02-26_llm-vision-analysis/report_en.md) \| [RU](../original_research/reports/2026-02-26_llm-vision-analysis/report_ru.md) |
+| 4 | <!-- claim:s-blood-plasma-report-0312 -->Comparative LLM Analysis<br>2026-03-12<br>*Status:* Complete<!-- /claim:s-blood-plasma-report-0312 --><br>*Direct link:* [EN](../original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md) \| [RU](../original_research/reports/2026-03-12_comparative-llm-analysis/report_ru.md) |
+| 5 | <!-- claim:s-blood-plasma-report-0314 -->CV/ML Analysis<br>2026-03-14<br>*Status:* Complete<!-- /claim:s-blood-plasma-report-0314 --><br>*Direct link:* [EN](../original_research/reports/2026-03-14_cv-ml-analysis/report_en.md) \| [RU](../original_research/reports/2026-03-14_cv-ml-analysis/report_ru.md) |
+| 6 | <!-- claim:s-blood-plasma-report-biochem-in-production -->Biochemical Analysis Integration<br>In Progress<br>*Status:* In Production<!-- /claim:s-blood-plasma-report-biochem-in-production --><br>*Direct link:* [Issue #5](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/5) |
 
-Report 6 has no report file: the repository holds no biochemical data (see [Evidence](EVIDENCE.md)).
+Report 6 has no report file: the repository holds no biochemical data<!-- /claim:f-claimed-vs-shown-and-ecosystem-audit-biochem-panel-not-done --> (see [Evidence](EVIDENCE.md)).
 
 ### Analysis pipeline
 
@@ -110,7 +110,7 @@ Original figure: <a href="../original_research/charts/mermaid/root_4.png"><code>
 
 ### References
 
-Code lives in `original_research/scripts/` (<!--n:scripts_py-->22<!--/n--> Python files, about <!--n:scripts_lines-->7290<!--/n--> lines): `llm_analysis/` (providers, prompts, imaging, data, parsing, run_batch, run_comparative, run_multi_tube, run_single) and `cv_analysis/` (segment, ml_models, run scripts, per-photo outputs). No script computes the p-values quoted in the reports; they appear only in report text.
+Code lives in `original_research/scripts/` (<!--n:scripts_py-->22<!--/n--> Python files, <!-- claim:s-blood-plasma-code-volume -->about <!--n:scripts_lines-->7290<!--/n--> lines): `llm_analysis/`<!-- /claim:s-blood-plasma-code-volume --> (providers, prompts, imaging, data, parsing, run_batch, run_comparative, run_multi_tube, run_single) and `cv_analysis/` (segment, ml_models, run scripts, per-photo outputs). <!-- claim:s-blood-plasma-no-script-for-p-values -->No script computes the p-values quoted in the reports; they appear only in report text.<!-- /claim:s-blood-plasma-no-script-for-p-values -->
 
 ## More figures redrawn from the previous README and the programme issues
 

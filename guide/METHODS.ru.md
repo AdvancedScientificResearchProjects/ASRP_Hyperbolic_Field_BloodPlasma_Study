@@ -12,9 +12,9 @@
 
 <!--n:photos-->101<!--/n--> фотографий оценивают три вида читателей. Ни один не измеряет свёртывание напрямую: каждый читает картинку.
 
-1. **Классическое компьютерное зрение.** SAM-2 выделяет область плазмы, а цветовые правила HSV считают «сгустки» (отчёт от 2026-02-25). Более поздний отчёт самого репозитория отвергает этот детектор: «<!--n:cv_false_pos-->95<!--/n-->%+ false positive rate», стенки стеклянной пробирки приняты за плазму (отчёт от 2026-02-26).
-2. **Модели CV и zero-shot.** Замороженный DINOv2-large с линейным пробом (leave-one-set-out по <!--n:triplets_ru-->19 триплетов<!--/n-->), SigLIP2, BiomedCLIP и исключённый как не подходящий по распределению MedSigLIP (отчёт от 2026-03-14).
-3. **LLM-провайдеры с видением.** Фото или триплеты отправляют в GPT-5, Groq Llama 4 Scout, Gemini 2.5 flash-lite, Perplexity sonar-pro и Mistral Pixtral с промптами без слепоты (реальные названия каналов) и слепыми промптами («Sample A/B/C»). Claude использовался только в проходе без слепоты от 2026-02-26.
+1. **Классическое компьютерное зрение.** SAM-2 выделяет область плазмы, а цветовые правила HSV считают «сгустки» (отчёт от 2026-02-25). <!-- claim:f-early-reports-and-planned-work-cv-segment-analysis-rejected-95-false-positive -->Более поздний отчёт самого репозитория отвергает этот детектор: «<!--n:cv_false_pos-->95<!--/n-->%+ false positive rate», стенки стеклянной пробирки приняты за плазму (отчёт от 2026-02-26).<!-- /claim:f-early-reports-and-planned-work-cv-segment-analysis-rejected-95-false-positive -->
+2. **Модели CV и zero-shot.** <!-- claim:s-blood-plasma-cv-models-method -->Замороженный DINOv2-large с линейным пробом (leave-one-set-out по <!--n:triplets_ru-->19 триплетов<!--/n-->), SigLIP2, BiomedCLIP и исключённый как не подходящий по распределению MedSigLIP (отчёт от 2026-03-14).<!-- /claim:s-blood-plasma-cv-models-method -->
+3. **LLM-провайдеры с видением.** <!-- claim:s-blood-plasma-llm-providers-method -->Фото или триплеты отправляют в GPT-5, Groq Llama 4 Scout, Gemini 2.5 flash-lite, Perplexity sonar-pro и Mistral Pixtral с промптами без слепоты (реальные названия каналов) и слепыми промптами («Sample A/B/C»).<!-- /claim:s-blood-plasma-llm-providers-method --> <!-- claim:s-blood-plasma-claude-unblinded-only -->Claude использовался только в проходе без слепоты от 2026-02-26.<!-- /claim:s-blood-plasma-claude-unblinded-only -->
 
 ### Провайдеры анализа (как в прежнем README)
 
@@ -22,18 +22,18 @@
 |---|---|
 | ASRP Science-LLM | SAM-2 + SigLIP2 + DINOv2<br>Computer Vision + ML<br>*Статус:* Завершено |
 | Claude Opus 4.6 | Multimodal<br>LLM Vision<br>*Статус:* Завершено |
-| Gemini 2.5 Flash | Google<br>LLM Vision<br>*Статус:* Завершено (p=0.027) |
+| Gemini 2.5 Flash | Google<br>LLM Vision<br><!-- claim:s-blood-plasma-table-gemini-p0027 -->*Статус:* Завершено (p=0.027)<!-- /claim:s-blood-plasma-table-gemini-p0027 --> |
 | GPT-5 | OpenAI<br>LLM Vision<br>*Статус:* Завершено |
 | Perplexity | Perplexity<br>LLM Vision<br>*Статус:* Завершено |
-| DINOv2 Linear Probe | Meta<br>Computer Vision<br>*Статус:* Завершено (p=0.15) |
-| BiomedCLIP | Specialized Medical<br>Medical CV<br>*Статус:* Уровень случайности (36.8%) |
+| DINOv2 Linear Probe | Meta<br>Computer Vision<br><!-- claim:s-blood-plasma-table-dino-p015 -->*Статус:* Завершено (p=0.15)<!-- /claim:s-blood-plasma-table-dino-p015 --> |
+| BiomedCLIP | Specialized Medical<br>Medical CV<br>*Статус:* <!-- claim:s-blood-plasma-table-biomedclip-chance -->Уровень случайности (36.8%)<!-- /claim:s-blood-plasma-table-biomedclip-chance --> |
 | MedSigLIP | Specialized Medical<br>Medical CV<br>*Статус:* Вне распределения |
 
-Прежний README называл провайдерами «8 моделей LLM + CV». В слепом сравнении фактически участвовали <!--n:blinded_providers-->4<!--/n--> семейства провайдеров в <!--n:blinded_runs-->10<!--/n--> прогонах (см. [Результаты](RESULTS.ru.md)); колонка статуса фиксирует, что прогон завершён, а не что его результат есть находка.
+Прежний README называл провайдерами «8 моделей LLM + CV». <!-- claim:f-blinded-llm-and-cv-ml-providers-count-overstated -->В слепом сравнении фактически участвовали <!--n:blinded_providers-->4<!--/n--> семейства провайдеров в <!--n:blinded_runs-->10<!--/n--> прогонах<!-- /claim:f-blinded-llm-and-cv-ml-providers-count-overstated --> (см. [Результаты](RESULTS.ru.md)); колонка статуса фиксирует, что прогон завершён, а не что его результат есть находка.
 
 ### Слепота и чего она не делает
 
-Слепые промпты скрывают названия каналов и контекст эксперимента, а буквы вердиктов после прогона переводятся обратно в каналы. **Порядок меток фиксирован, а не случаен:** A всегда контроль, B всегда канал 19, C всегда канал 21 (`BLIND_MAP` в `original_research/scripts/llm_analysis/data.py`). Провайдер, склонный к букве B, поэтому выглядит так, будто узнаёт канал 19. Ранние версии отчёта (1.0-3.0) посчитаны на изображениях, ошибочно уменьшенных до 512×512 пикселей; Mistral остался на этом размере.
+Слепые промпты скрывают названия каналов и контекст эксперимента, а буквы вердиктов после прогона переводятся обратно в каналы. <!-- claim:f-blinded-llm-and-cv-ml-blind-mapping-fixed -->**Порядок меток фиксирован, а не случаен:** A всегда контроль, B всегда канал 19, C всегда канал 21 (`BLIND_MAP` в `original_research/scripts/llm_analysis/data.py`).<!-- /claim:f-blinded-llm-and-cv-ml-blind-mapping-fixed --> Провайдер, склонный к букве B, поэтому выглядит так, будто узнаёт канал 19. <!-- claim:f-blinded-llm-and-cv-ml-resize-bug-512px -->Ранние версии отчёта (1.0-3.0) посчитаны на изображениях, ошибочно уменьшенных до 512×512 пикселей; Mistral остался на этом размере.<!-- /claim:f-blinded-llm-and-cv-ml-resize-bug-512px -->
 
 ### Шкала стадий свёртывания
 
@@ -51,8 +51,8 @@
 |---|---|
 | SAM-2 | Meta<br>Сегментация<br>*Назначение:* Сегментация сгустков |
 | SigLIP2-base | Google<br>Классификация zero-shot<br>*Назначение:* Классификация стадий свёртывания |
-| DINOv2-small | Meta<br>Эмбеддинги изображений<br>*Назначение:* Извлечение признаков |
-| Claude Opus 4.6 | Anthropic<br>Мультимодальная LLM<br>*Назначение:* Прямой визуальный анализ |
+| DINOv2-small | <!-- claim:s-blood-plasma-dinov2-small-listed -->Meta<br>Эмбеддинги изображений<br>*Назначение:* Извлечение признаков<!-- /claim:s-blood-plasma-dinov2-small-listed --> |
+| Claude Opus 4.6 | <!-- claim:s-blood-plasma-claude-opus-direct-vision -->Anthropic<br>Мультимодальная LLM<br>*Назначение:* Прямой визуальный анализ<!-- /claim:s-blood-plasma-claude-opus-direct-vision --> |
 
 ## Отчёты
 
@@ -60,14 +60,14 @@
 
 | # | Отчёт · Дата · Статус · Прямая ссылка |
 |---|---|
-| 1 | Протокол эксперимента<br>2026-02<br>*Статус:* Завершено<br>*Прямая ссылка:* [EN](../original_research/reports/experiment_protocol_en.md) \| [RU](../original_research/reports/experiment_protocol_ru.md) |
-| 2 | Мультипровайдерный AI-анализ изображений<br>2026-02-25<br>*Статус:* Завершено<br>*Прямая ссылка:* [EN](../original_research/reports/2026-02-25_ai-analysis/report_en.md) \| [RU](../original_research/reports/2026-02-25_ai-analysis/report_ru.md) |
-| 3 | LLM Vision анализ сгустков<br>2026-02-26<br>*Статус:* Завершено<br>*Прямая ссылка:* [EN](../original_research/reports/2026-02-26_llm-vision-analysis/report_en.md) \| [RU](../original_research/reports/2026-02-26_llm-vision-analysis/report_ru.md) |
-| 4 | Сравнительный анализ LLM<br>2026-03-12<br>*Статус:* Завершено<br>*Прямая ссылка:* [EN](../original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md) \| [RU](../original_research/reports/2026-03-12_comparative-llm-analysis/report_ru.md) |
-| 5 | Computer Vision + ML анализ<br>2026-03-14<br>*Статус:* Завершено<br>*Прямая ссылка:* [EN](../original_research/reports/2026-03-14_cv-ml-analysis/report_en.md) \| [RU](../original_research/reports/2026-03-14_cv-ml-analysis/report_ru.md) |
-| 6 | Интеграция биохимического анализа<br>In Progress<br>*Статус:* In Production<br>*Прямая ссылка:* [Issue #5](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/5) |
+| 1 | <!-- claim:s-blood-plasma-report-protocol -->Протокол эксперимента<br>2026-02<br>*Статус:* Завершено<!-- /claim:s-blood-plasma-report-protocol --><br>*Прямая ссылка:* [EN](../original_research/reports/experiment_protocol_en.md) \| [RU](../original_research/reports/experiment_protocol_ru.md) |
+| 2 | <!-- claim:s-blood-plasma-report-0225 -->Мультипровайдерный AI-анализ изображений<br>2026-02-25<br>*Статус:* Завершено<!-- /claim:s-blood-plasma-report-0225 --><br>*Прямая ссылка:* [EN](../original_research/reports/2026-02-25_ai-analysis/report_en.md) \| [RU](../original_research/reports/2026-02-25_ai-analysis/report_ru.md) |
+| 3 | <!-- claim:s-blood-plasma-report-0226 -->LLM Vision анализ сгустков<br>2026-02-26<br>*Статус:* Завершено<!-- /claim:s-blood-plasma-report-0226 --><br>*Прямая ссылка:* [EN](../original_research/reports/2026-02-26_llm-vision-analysis/report_en.md) \| [RU](../original_research/reports/2026-02-26_llm-vision-analysis/report_ru.md) |
+| 4 | <!-- claim:s-blood-plasma-report-0312 -->Сравнительный анализ LLM<br>2026-03-12<br>*Статус:* Завершено<!-- /claim:s-blood-plasma-report-0312 --><br>*Прямая ссылка:* [EN](../original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md) \| [RU](../original_research/reports/2026-03-12_comparative-llm-analysis/report_ru.md) |
+| 5 | <!-- claim:s-blood-plasma-report-0314 -->Computer Vision + ML анализ<br>2026-03-14<br>*Статус:* Завершено<!-- /claim:s-blood-plasma-report-0314 --><br>*Прямая ссылка:* [EN](../original_research/reports/2026-03-14_cv-ml-analysis/report_en.md) \| [RU](../original_research/reports/2026-03-14_cv-ml-analysis/report_ru.md) |
+| 6 | <!-- claim:s-blood-plasma-report-biochem-in-production -->Интеграция биохимического анализа<br>In Progress<br>*Статус:* In Production<!-- /claim:s-blood-plasma-report-biochem-in-production --><br>*Прямая ссылка:* [Issue #5](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/5) |
 
-У отчёта 6 нет файла отчёта: биохимических данных в репозитории нет (см. [Свидетельства](EVIDENCE.ru.md)).
+У отчёта 6 нет файла отчёта: биохимических данных в репозитории нет<!-- /claim:f-claimed-vs-shown-and-ecosystem-audit-biochem-panel-not-done --> (см. [Свидетельства](EVIDENCE.ru.md)).
 
 ### Конвейер анализа
 
@@ -110,7 +110,7 @@
 
 ### Ссылки
 
-Код лежит в `original_research/scripts/` (<!--n:scripts_py-->22<!--/n--> файла Python, около <!--n:scripts_lines-->7290<!--/n--> строк): `llm_analysis/` (providers, prompts, imaging, data, parsing, run_batch, run_comparative, run_multi_tube, run_single) и `cv_analysis/` (segment, ml_models, скрипты запуска, выходы по фото). Ни один скрипт не считает p-значения из отчётов; они есть только в тексте отчётов.
+Код лежит в `original_research/scripts/` (<!--n:scripts_py-->22<!--/n--> файла Python, <!-- claim:s-blood-plasma-code-volume -->около <!--n:scripts_lines-->7290<!--/n--> строк<!-- /claim:s-blood-plasma-code-volume -->): `llm_analysis/` (providers, prompts, imaging, data, parsing, run_batch, run_comparative, run_multi_tube, run_single) и `cv_analysis/` (segment, ml_models, скрипты запуска, выходы по фото). <!-- claim:s-blood-plasma-no-script-for-p-values -->Ни один скрипт не считает p-значения из отчётов; они есть только в тексте отчётов.<!-- /claim:s-blood-plasma-no-script-for-p-values -->
 
 ## Ещё схемы, перерисованные из прежнего README и задач программы
 

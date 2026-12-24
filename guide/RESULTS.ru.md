@@ -51,12 +51,12 @@
 
 | Параметр | Контроль · Канал 19 (ускорение) · Канал 21 (замедление) |
 |---|---|
-| Фото со сгустками | 62-65%<br>71-78%<br>*Канал 21 (замедление):* 41-54% |
-| Количество сгустков (среднее) | 8.92<br>5.64 **(−37%)**<br>*Канал 21 (замедление):* 8.69 (−3%) |
-| Общая площадь сгустков | 0.90%<br>0.52% **(−42%)**<br>*Канал 21 (замедление):* 0.58% (−35%) |
+| Фото со сгустками | <!-- claim:f-claimed-vs-shown-and-ecosystem-readme-photos-with-clots-rate -->62-65%<br>71-78%<br>*Канал 21 (замедление):* 41-54%<!-- /claim:f-claimed-vs-shown-and-ecosystem-readme-photos-with-clots-rate --> |
+| Количество сгустков (среднее) | 8.92<br><!-- claim:f-claimed-vs-shown-and-ecosystem-readme-clot-count-minus-37 -->5.64 **(−37%)**<!-- /claim:f-claimed-vs-shown-and-ecosystem-readme-clot-count-minus-37 --><br>*Канал 21 (замедление):* 8.69 (−3%) |
+| Общая площадь сгустков | 0.90%<br><!-- claim:f-claimed-vs-shown-and-ecosystem-readme-clot-area-minus-42 -->0.52% **(−42%)**<!-- /claim:f-claimed-vs-shown-and-ecosystem-readme-clot-area-minus-42 --><br>*Канал 21 (замедление):* 0.58% (−35%) |
 | Случаи лизиса | 0<br>**1 (единственный канал)**<br>*Канал 21 (замедление):* 0 |
-| Контраст GLCM | 4.12<br>5.26 **(+28%)**<br>*Канал 21 (замедление):* 4.16 (+1%) |
-| Плотность краёв | 0.0016<br>0.0012 (−25%)<br>*Канал 21 (замедление):* 0.0034 **(+113%)** |
+| Контраст GLCM | <!-- claim:f-claimed-vs-shown-and-ecosystem-readme-glcm-contrast-plus-28 -->4.12<br>5.26 **(+28%)**<!-- /claim:f-claimed-vs-shown-and-ecosystem-readme-glcm-contrast-plus-28 --><br>*Канал 21 (замедление):* 4.16 (+1%) |
+| Плотность краёв | 0.0016<br>0.0012 (−25%)<br>*Канал 21 (замедление):* <!-- claim:f-claimed-vs-shown-and-ecosystem-readme-edge-density-ch21-plus-113 -->0.0034 **(+113%)**<!-- /claim:f-claimed-vs-shown-and-ecosystem-readme-edge-density-ch21-plus-113 --> |
 
 Эти числа взяты из первого отчёта (CV и ML). Его детектор сгустков тот самый, который репозиторий позже сам отвергает (<!--n:cv_false_pos-->95<!--/n-->%+ ложных срабатываний, стенки стекла приняты за плазму). Единственный случай лизиса — одна фотография из <!--n:photos-->101<!--/n-->.
 
@@ -64,8 +64,8 @@
 
 | Канал | Эффект · Интерпретация |
 |---|---|
-| Канал 19 | На 37% меньше сгустков, на 42% меньше площадь, ЕДИНСТВЕННЫЙ канал с лизисом<br>Образцы выглядят «СТАРШЕ»: ускоренный жизненный цикл свёртывания |
-| Канал 21 | 41% доля сгустков против 65% в контроле, плотное образование<br>Образцы выглядят «МОЛОЖЕ»: замедленное начало свёртывания |
+| Канал 19 | <!-- claim:f-claimed-vs-shown-and-ecosystem-readme-ch19-older-accelerated -->На 37% меньше сгустков, на 42% меньше площадь, ЕДИНСТВЕННЫЙ канал с лизисом<br>Образцы выглядят «СТАРШЕ»: ускоренный жизненный цикл свёртывания<!-- /claim:f-claimed-vs-shown-and-ecosystem-readme-ch19-older-accelerated --> |
+| Канал 21 | <!-- claim:f-claimed-vs-shown-and-ecosystem-readme-ch21-younger-delayed -->41% доля сгустков против 65% в контроле, плотное образование<br>Образцы выглядят «МОЛОЖЕ»: замедленное начало свёртывания<!-- /claim:f-claimed-vs-shown-and-ecosystem-readme-ch21-younger-delayed --> |
 | Контроль | Базовая динамика свёртывания<br>Нормальное свёртывание без воздействия |
 
 ### Статистическая значимость (прежний README)
@@ -74,7 +74,7 @@
 |---|---|
 | Gemini 2.5 Flash | 57.9%<br>p = 0.027<br>*Статус:* Статистически значимо |
 | DINOv2 Linear Probe | 47.4%<br>p = 0.15<br>*Статус:* Предположительно |
-| GPT-5 Batch | 46.7%<br>-<br>*Статус:* Согласованно |
+| GPT-5 Batch | <!-- claim:f-claimed-vs-shown-and-ecosystem-readme-gpt5-perplexity-batch -->46.7%<br>-<br>*Статус:* Согласованно<!-- /claim:f-claimed-vs-shown-and-ecosystem-readme-gpt5-perplexity-batch --> |
 | Perplexity Batch | 53.3%<br>-<br>*Статус:* Согласованно |
 
 Прежний README заключал: если бы эффекта не существовало, все модели показывали бы около 33% (уровень случайности); вместо этого разные архитектуры показывают 46-58% точности; «это не доказательство эффекта, но воспроизводимый сигнал на разных моделях». Следующий раздел сверяет эту фразу с сырыми файлами результатов.
@@ -91,23 +91,23 @@
 </details>
 </div>
 
-Слепые вердикты пересчитаны по сырым файлам `results.json` скриптом `tools/facts.py`; итоги равны сводной таблице отчёта.
+Слепые вердикты пересчитаны по сырым файлам `results.json` скриптом `tools/facts.py`; <!-- claim:s-blood-plasma-verdicts-recounted -->итоги равны сводной таблице отчёта.<!-- /claim:s-blood-plasma-verdicts-recounted -->
 
 | Провайдер | Прогонов · Вердиктов · Канал 19 · Контроль · Канал 21 · Доля канала 19 |
 |---|---|
-| Gemini 2.5 flash-lite | <!--n:gemini_runs-->1<!--/n--><br><!--n:gemini_n-->19<!--/n--><br>*Канал 19:* <!--n:gemini_ch19-->11<!--/n--><br>*Контроль:* <!--n:gemini_ctrl-->5<!--/n--><br>*Канал 21:* <!--n:gemini_ch21-->3<!--/n--><br>*Доля канала 19:* <!--n:gemini_pct-->57.9<!--/n-->% |
-| Perplexity sonar-pro | <!--n:perplexity_runs-->3<!--/n--><br><!--n:perplexity_n-->33<!--/n--><br>*Канал 19:* <!--n:perplexity_ch19-->12<!--/n--><br>*Контроль:* <!--n:perplexity_ctrl-->8<!--/n--><br>*Канал 21:* <!--n:perplexity_ch21-->13<!--/n--><br>*Доля канала 19:* <!--n:perplexity_pct-->36.4<!--/n-->% |
-| Groq Llama 4 Scout | <!--n:groq_runs-->3<!--/n--><br><!--n:groq_n-->57<!--/n--><br>*Канал 19:* <!--n:groq_ch19-->19<!--/n--><br>*Контроль:* <!--n:groq_ctrl-->26<!--/n--><br>*Канал 21:* <!--n:groq_ch21-->12<!--/n--><br>*Доля канала 19:* <!--n:groq_pct-->33.3<!--/n-->% |
-| GPT-5 | <!--n:openai_runs-->3<!--/n--><br><!--n:openai_n-->55<!--/n--><br>*Канал 19:* <!--n:openai_ch19-->13<!--/n--><br>*Контроль:* <!--n:openai_ctrl-->13<!--/n--><br>*Канал 21:* <!--n:openai_ch21-->29<!--/n--><br>*Доля канала 19:* <!--n:openai_pct-->23.6<!--/n-->% |
+| Gemini 2.5 flash-lite | <!-- claim:f-blinded-llm-and-cv-ml-gemini-comp-blinded-57-9 --><!--n:gemini_runs-->1<!--/n--><br><!--n:gemini_n-->19<!--/n--><br>*Канал 19:* <!--n:gemini_ch19-->11<!--/n--><br>*Контроль:* <!--n:gemini_ctrl-->5<!--/n--><br>*Канал 21:* <!--n:gemini_ch21-->3<!--/n--><br>*Доля канала 19:* <!--n:gemini_pct-->57.9<!--/n-->%<!-- /claim:f-blinded-llm-and-cv-ml-gemini-comp-blinded-57-9 --> |
+| Perplexity sonar-pro | <!--n:perplexity_runs-->3<!--/n--><br><!--n:perplexity_n-->33<!--/n--><br><!-- claim:f-blinded-llm-and-cv-ml-perplexity-comp-blinded-36-4 -->*Канал 19:* <!--n:perplexity_ch19-->12<!--/n--><br>*Контроль:* <!--n:perplexity_ctrl-->8<!--/n--><br>*Канал 21:* <!--n:perplexity_ch21-->13<!--/n--><br>*Доля канала 19:* <!--n:perplexity_pct-->36.4<!--/n-->%<!-- /claim:f-blinded-llm-and-cv-ml-perplexity-comp-blinded-36-4 --> |
+| Groq Llama 4 Scout | <!-- claim:f-blinded-llm-and-cv-ml-groq-comp-blinded-chance --><!--n:groq_runs-->3<!--/n--><br><!--n:groq_n-->57<!--/n--><br>*Канал 19:* <!--n:groq_ch19-->19<!--/n--><br>*Контроль:* <!--n:groq_ctrl-->26<!--/n--><br>*Канал 21:* <!--n:groq_ch21-->12<!--/n--><br>*Доля канала 19:* <!--n:groq_pct-->33.3<!--/n-->%<!-- /claim:f-blinded-llm-and-cv-ml-groq-comp-blinded-chance --> |
+| GPT-5 | <!-- claim:f-blinded-llm-and-cv-ml-gpt5-comp-blinded-ch21-bias --><!--n:openai_runs-->3<!--/n--><br><!--n:openai_n-->55<!--/n--><br>*Канал 19:* <!--n:openai_ch19-->13<!--/n--><br>*Контроль:* <!--n:openai_ctrl-->13<!--/n--><br>*Канал 21:* <!--n:openai_ch21-->29<!--/n--><br>*Доля канала 19:* <!--n:openai_pct-->23.6<!--/n-->%<!-- /claim:f-blinded-llm-and-cv-ml-gpt5-comp-blinded-ch21-bias --> |
 
 Что из этого следует:
 
-- **Один провайдер выше случайности, и в одном прогоне.** Gemini выбрал канал 19 в <!--n:gemini_ch19-->11<!--/n--> из <!--n:gemini_n-->19<!--/n--> триплетов (<!--n:gemini_pct-->57.9<!--/n-->%). Точная односторонняя биномиальная вероятность <!--n:gemini_ch19-->11<!--/n--> и более из <!--n:gemini_n-->19<!--/n--> при 1/3 равна <!--n:gemini_p_exact-->0.024<!--/n--> (посчитано здесь; отчёты и прежний README называют 0.027, а скрипта, который это выводит, в репозитории нет). Это один тест из многих, без поправки на множественные сравнения.
-- **Позиция смешана с каналом.** Канал 19 всегда буква B, поэтому <!--n:gemini_ch19-->11<!--/n--> выборов буквы B у Gemini не отличить от предпочтения второй позиции.
-- **Остальные провайдеры на уровне случайности или ниже** (Perplexity <!--n:perplexity_pct-->36.4<!--/n-->%, Groq <!--n:groq_pct-->33.3<!--/n-->%, GPT-5 <!--n:openai_pct-->23.6<!--/n-->% при <!--n:chance_pct-->33.3<!--/n-->%). «Воспроизводимый сигнал на разных моделях» верен, только если эти прогоны не считать.
-- **Ни одна модель CV не достигает p ниже 0.05.** Лучшая, проб DINOv2, даёт <!--n:dino_probe-->47.4<!--/n-->% (9 из <!--n:triplets-->19<!--/n-->, точное p <!--n:dino_probe_p-->0.1462<!--/n-->); авторы называют это «наводящим, но неубедительным». Обрезка по плазме снижает результат с <!--n:dino_full-->47.8<!--/n-->% (целое фото) до <!--n:dino_sam-->34.3<!--/n-->%: сигнал в контексте пробирки, а не в жидкости.
-- **Промпт имеет значение.** На тех же изображениях Perplexity выбирал канал 19 в <!--n:perplexity_unblinded-->0<!--/n-->% вердиктов без слепоты и в <!--n:perplexity_blinded-->53<!--/n-->% слепых.
-- **Единица это донор.** <!--n:triplets_ru-->19 триплетов<!--/n--> получены от <!--n:triplet_donors-->5<!--/n--> доноров; повторные прогоны тех же триплетов доноров не добавляют.
+- **Один провайдер выше случайности, и в одном прогоне.** Gemini выбрал канал 19 в <!--n:gemini_ch19-->11<!--/n--> из <!--n:gemini_n-->19<!--/n--> триплетов (<!--n:gemini_pct-->57.9<!--/n-->%). <!-- claim:s-blood-plasma-p-exact-0024 -->Точная односторонняя биномиальная вероятность <!--n:gemini_ch19-->11<!--/n--> и более из <!--n:gemini_n-->19<!--/n--> при 1/3 равна <!--n:gemini_p_exact-->0.024<!--/n--><!-- /claim:s-blood-plasma-p-exact-0024 --> (посчитано здесь; отчёты и прежний README называют 0.027, а скрипта, который это выводит, в репозитории нет). <!-- claim:s-blood-plasma-uncorrected-multiple-testing -->Это один тест из многих, без поправки на множественные сравнения.<!-- /claim:s-blood-plasma-uncorrected-multiple-testing -->
+- **Позиция смешана с каналом.** <!-- claim:f-blinded-llm-and-cv-ml-position-confounded-with-channel -->Канал 19 всегда буква B, поэтому <!--n:gemini_ch19-->11<!--/n--> выборов буквы B у Gemini не отличить от предпочтения второй позиции.<!-- /claim:f-blinded-llm-and-cv-ml-position-confounded-with-channel -->
+- **Остальные провайдеры на уровне случайности или ниже** (Perplexity <!--n:perplexity_pct-->36.4<!--/n-->%, Groq <!--n:groq_pct-->33.3<!--/n-->%, GPT-5 <!--n:openai_pct-->23.6<!--/n-->% при <!--n:chance_pct-->33.3<!--/n-->%). <!-- claim:f-blinded-llm-and-cv-ml-previous-readme-reproducible-signal -->«Воспроизводимый сигнал на разных моделях» верен, только если эти прогоны не считать.<!-- /claim:f-blinded-llm-and-cv-ml-previous-readme-reproducible-signal -->
+- **Ни одна модель CV не достигает p ниже 0.05.** <!-- claim:f-blinded-llm-and-cv-ml-dino-probe-not-significant -->Лучшая, проб DINOv2, даёт <!--n:dino_probe-->47.4<!--/n-->% (9 из <!--n:triplets-->19<!--/n-->, точное p <!--n:dino_probe_p-->0.1462<!--/n--><!-- /claim:f-blinded-llm-and-cv-ml-dino-probe-not-significant -->); авторы называют это «наводящим, но неубедительным». <!-- claim:f-claimed-vs-shown-and-ecosystem-audit-dino-signal-is-tube-context -->Обрезка по плазме снижает результат с <!--n:dino_full-->47.8<!--/n-->% (целое фото) до <!--n:dino_sam-->34.3<!--/n-->%: сигнал в контексте пробирки, а не в жидкости.<!-- /claim:f-claimed-vs-shown-and-ecosystem-audit-dino-signal-is-tube-context -->
+- **Промпт имеет значение.** <!-- claim:f-blinded-llm-and-cv-ml-priming-batch-perplexity-0-vs-53 -->На тех же изображениях Perplexity выбирал канал 19 в <!--n:perplexity_unblinded-->0<!--/n-->% вердиктов без слепоты и в <!--n:perplexity_blinded-->53<!--/n-->% слепых.<!-- /claim:f-blinded-llm-and-cv-ml-priming-batch-perplexity-0-vs-53 -->
+- **Единица это донор.** <!-- claim:f-design-protocol-prereg-obs-independent-unit-is-donor --><!--n:triplets_ru-->19 триплетов<!--/n--> получены от <!--n:triplet_donors-->5<!--/n--> доноров; повторные прогоны тех же триплетов доноров не добавляют.<!-- /claim:f-design-protocol-prereg-obs-independent-unit-is-donor -->
 
 ## Ещё схемы, перерисованные из прежнего README и задач программы
 

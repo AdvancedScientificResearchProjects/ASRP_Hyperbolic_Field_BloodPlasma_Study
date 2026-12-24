@@ -28,29 +28,29 @@
 
 A second collaborator, an independent blood plasma specialist of an external laboratory, is credited in the previous README for blood collection and centrifugation. Name and personal contact are deliberately not repeated here (see [Ethics and contact](ETHICS.md)); the person is reached via ASRP.
 
-Roles are as stated in the previous README. The repository also records one GitHub account with 18 of its 66 commits that is not named anywhere in the team tables.
+Roles are as stated in the previous README. <!-- claim:s-blood-plasma-git-account-18-of-66 -->The repository also records one GitHub account with 18 of its 66 commits<!-- /claim:s-blood-plasma-git-account-18-of-66 --> that is not named anywhere in the team tables.
 
 ## Active issues and tasks
 
 | Issue # | Title · Status · Priority · Assignees |
 |---|---|
-| [#9](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/9) | PATENT APPLICATION: FRACTAL BIOMEDICAL (KZ 2025/1095.1)<br>Open<br>*Priority:* Critical<br>*Assignees:* Valeria Ovseannicova, Denis Banchenko, Mykhailo Kapustin |
-| [#8](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/8) | PEER REVIEW PUBLICATION PREPARATION<br>Open<br>*Priority:* High<br>*Assignees:* Ivan Savelyev |
-| [#7](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/7) | BLIND ANALYSIS PROTOCOL<br>Open<br>*Priority:* Medium<br>*Assignees:* Kyryl Zmiienko |
-| [#6](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/6) | TIME-LAPSE PHOTOGRAPHY SYSTEM<br>Open<br>*Priority:* Medium<br>*Assignees:* Valeria Ovseannicova, Kyryl Zmiienko |
-| [#5](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/5) | BIOCHEMICAL ANALYSIS INTEGRATION<br>Open<br>*Priority:* Medium<br>*Assignees:* Valeria Ovseannicova |
-| [#4](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/4) | EXPAND DONOR BASE TO 30 PARTICIPANTS<br>Open<br>*Priority:* Low<br>*Assignees:* Valeria Ovseannicova |
-| [#3](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/3) | BLOOD PLASMA PROTOCOL<br>Open<br>*Priority:* Low<br>*Assignees:* Valeria Ovseannicova |
-| [#2](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/2) | ASRP HYPERBOLIC FIELD RESEARCH PROGRAM 2026-2027: MASTER HUB<br>Open<br>*Priority:* Low<br>*Assignees:* Denis Banchenko |
-| [#1](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/1) | HYPERBOLIC FIELD BLOOD PLASMA COAGULATION STUDY PROTOCOL<br>Open<br>*Priority:* Low<br>*Assignees:* Valeria Ovseannicova |
+| [#9](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/9) | <!-- claim:s-blood-plasma-issue9-open -->PATENT APPLICATION: FRACTAL BIOMEDICAL (KZ 2025/1095.1)<br>Open<br>*Priority:* Critical<!-- /claim:s-blood-plasma-issue9-open --><br>*Assignees:* Valeria Ovseannicova, Denis Banchenko, Mykhailo Kapustin |
+| [#8](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/8) | <!-- claim:s-blood-plasma-issue8-publication-open -->PEER REVIEW PUBLICATION PREPARATION<br>Open<!-- /claim:s-blood-plasma-issue8-publication-open --><br>*Priority:* High<br>*Assignees:* Ivan Savelyev |
+| [#7](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/7) | <!-- claim:s-blood-plasma-issue7-blind-open -->BLIND ANALYSIS PROTOCOL<br>Open<!-- /claim:s-blood-plasma-issue7-blind-open --><br>*Priority:* Medium<br>*Assignees:* Kyryl Zmiienko |
+| [#6](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/6) | <!-- claim:s-blood-plasma-issue6-timelapse-open -->TIME-LAPSE PHOTOGRAPHY SYSTEM<br>Open<!-- /claim:s-blood-plasma-issue6-timelapse-open --><br>*Priority:* Medium<br>*Assignees:* Valeria Ovseannicova, Kyryl Zmiienko |
+| [#5](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/5) | <!-- claim:s-blood-plasma-issue5-biochem-open -->BIOCHEMICAL ANALYSIS INTEGRATION<br>Open<!-- /claim:s-blood-plasma-issue5-biochem-open --><br>*Priority:* Medium<br>*Assignees:* Valeria Ovseannicova |
+| [#4](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/4) | <!-- claim:s-blood-plasma-issue4-30-donors -->EXPAND DONOR BASE TO 30 PARTICIPANTS<br>Open<!-- /claim:s-blood-plasma-issue4-30-donors --><br>*Priority:* Low<br>*Assignees:* Valeria Ovseannicova |
+| [#3](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/3) | <!-- claim:s-blood-plasma-issue3-protocol-open -->BLOOD PLASMA PROTOCOL<br>Open<!-- /claim:s-blood-plasma-issue3-protocol-open --><br>*Priority:* Low<br>*Assignees:* Valeria Ovseannicova |
+| [#2](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/2) | <!-- claim:s-blood-plasma-issue2-hub-open -->ASRP HYPERBOLIC FIELD RESEARCH PROGRAM 2026-2027: MASTER HUB<br>Open<!-- /claim:s-blood-plasma-issue2-hub-open --><br>*Priority:* Low<br>*Assignees:* Denis Banchenko |
+| [#1](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/1) | <!-- claim:s-blood-plasma-issue1-protocol-open -->HYPERBOLIC FIELD BLOOD PLASMA COAGULATION STUDY PROTOCOL<br>Open<!-- /claim:s-blood-plasma-issue1-protocol-open --><br>*Priority:* Low<br>*Assignees:* Valeria Ovseannicova |
 
-The table lists <!--n:issues_listed-->9<!--/n--> issues. Issue documents exist in the repository for 1, 2, 3, 5, 6 and 8 only (<!--n:issue_docs-->6<!--/n--> files under `ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/`); issues 4, 7 and 9 exist only as table rows, so the list cannot be checked against GitHub from here.
+The table lists <!--n:issues_listed-->9<!--/n--> issues. Issue documents exist in the repository for 1, 2, 3, 5, 6 and 8 only<!-- /claim:f-claimed-vs-shown-and-ecosystem-audit-issue-docs-only-6-of-9 --> (<!--n:issue_docs-->6<!--/n--> files under `ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/`); issues 4, 7 and 9 exist only as table rows, so the list cannot be checked against GitHub from here.
 
 ## ASRP ecosystem
 
 ### Related research repositories
 
-The previous README states that all repositories below use hyperbolic field emitters covered by the patent application KZ 2025/1095.1 (an application, not a granted patent; see [Publications, patent, preregistration](PUBLICATIONS.md)).
+The previous README states that all repositories below use hyperbolic field emitters covered by the patent application KZ 2025/1095.1<!-- /claim:s-blood-plasma-all-repos-patented-emitters --> (an application, not a granted patent; see [Publications, patent, preregistration](PUBLICATIONS.md)).
 
 | # | Repository · Direct link · Research focus · Status |
 |---|---|
@@ -60,7 +60,7 @@ The previous README states that all repositories below use hyperbolic field emit
 | 4 | Emitter Programs<br>[View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Emitter_Programs)<br>*Research focus:* Emitter control software<br>*Status:* Development |
 | 5 | Saccharomyces cerevisiae Study<br>[View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_SaccharomycesCerevisiae_Study)<br>*Research focus:* Yeast cell division dynamics: companion study, shared CH17/19/21<br>*Status:* Active |
 
-The studies are siblings; no code or data from one is imported into another. The emitter control software of repository 4 is not part of this repository.
+The studies are siblings; no code or data from one is imported into another.<!-- /claim:f-claimed-vs-shown-and-ecosystem-eco-siblings-no-shared-code-or-data --> The emitter control software of repository 4 is not part of this repository.
 
 ### Patent repositories
 
@@ -68,7 +68,7 @@ The studies are siblings; no code or data from one is imported into another. The
 |---|---|
 | 1 | Fractal FBHFS Patent<br>[View](https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent)<br>*Patent:* KZ 2025/1095.1<br>*Status:* Filed |
 
-The data and code of this study were imported from an earlier working repository (`HyperbolicField-BloodPlasma-Study`).
+The data and code of this study were imported from an earlier working repository<!-- /claim:f-claimed-vs-shown-and-ecosystem-eco-data-imported-from-earlier-repo --> (`HyperbolicField-BloodPlasma-Study`).
 
 ## More figures redrawn from the previous README and the programme issues
 
