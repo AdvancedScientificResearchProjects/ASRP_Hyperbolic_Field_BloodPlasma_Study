@@ -30,8 +30,10 @@ Detail pages behind the [front-page README](../README.md). Numbers on these page
 
 ## Related material
 
-| | Material | What it is |
-|---|---|---|
-| <img src="assets/icons/archive.svg" width="30" alt="archive icon"> | [archive/](../archive/README_2026-11-19_pre-showcase.md) | the previous README, kept byte for byte |
-| <img src="assets/icons/study.svg" width="30" alt="study icon"> | [OSF preregistration](../OSF_PREREGISTRATION.md) | the registration text, bilingual |
-| <img src="assets/icons/data.svg" width="30" alt="data icon"> | [original_research/README.md](../original_research/README.md) | entry to data, code, results and reports |
+|  | Material · What it is |
+|---|---|
+| <img src="assets/icons/archive.svg" width="30" alt="archive icon"> | [archive/](../archive/README_2026-11-19_pre-showcase.md)<br>the previous README, kept byte for byte |
+| <img src="assets/icons/study.svg" width="30" alt="study icon"> | [OSF preregistration](../OSF_PREREGISTRATION.md)<br>the registration text, bilingual |
+| <img src="assets/icons/data.svg" width="30" alt="data icon"> | [original_research/README.md](../original_research/README.md)<br>entry to data, code, results and reports |
+
+Reading on a phone: [what to open and what to look at](PHONE_CHECK.md).

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 1078" width="400" height="1078" role="img" aria-labelledby="t d">
+<title id="t">Как устроен пилот</title>
+<desc id="d">Поток слева направо. 7 доноров дают плазму. Плазма каждого донора делится на три условия: контроль без воздействия, канал 19 (метка: ускорение времени) и канал 21 (метка: замедление времени); экспозиция около часа. Пробирки фотографируют телефоном на светодиодной панели: 101 фотографий. Фотографии оценивают три вида читателей: классическое компьютерное зрение, модели зрения и zero-shot, и LLM-провайдеры с видением, вслепую и без слепоты (10 слепых прогонов, 4 провайдера). Измерений времени свёртывания и биохимии в репозитории нет.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='400' height='1078' rx='18' fill='url(#bg)'/>
+
+<text x='20' y='32' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1.5'>ДИЗАЙН ИССЛЕДОВАНИЯ</text>
+<text x='20' y='67' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Как устроен пилот</text>
+<text x='20' y='91' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Сверху вниз: образцы, фотографии, читатели</text>
+<rect x='20' y='115' width='360' height='106' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='200.0' y='146.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>7 доноров</text>
+<text x='200.0' y='166.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Плазма, делится на три условия</text>
+<text x='200.0' y='186.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Забор и центрифугирование: внешний</text>
+<text x='200.0' y='206.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>специалист</text>
+<rect x='50' y='237' width='300' height='66' rx='12' fill='#0b1430' stroke='#8ea0d6' stroke-width='1.6'/>
+<text x='200.0' y='268.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Контроль</text>
+<text x='200.0' y='288.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>без воздействия</text>
+<rect x='50' y='313' width='300' height='66' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='200.0' y='344.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Канал 19</text>
+<text x='200.0' y='364.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>метка: ускорение времени</text>
+<rect x='50' y='389' width='300' height='66' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='200.0' y='420.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Канал 21</text>
+<text x='200.0' y='440.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>метка: замедление времени</text>
+<path d='M30.0,221.0 L30.0,422.0' fill='none' stroke='#ffcf5c' stroke-width='2'/>
+<defs><marker id='mffcf5c' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#ffcf5c'/></marker></defs>
+<path d='M30.0,270.0 L47.0,270.0' fill='none' stroke='#ffcf5c' stroke-width='2' marker-end='url(#mffcf5c)'></path>
+<path d='M30.0,346.0 L47.0,346.0' fill='none' stroke='#ffcf5c' stroke-width='2' marker-end='url(#mffcf5c)'></path>
+<path d='M30.0,422.0 L47.0,422.0' fill='none' stroke='#ffcf5c' stroke-width='2' marker-end='url(#mffcf5c)'></path>
+<rect x='20' y='485' width='360' height='106' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='200.0' y='516.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>101 фотографий</text>
+<text x='200.0' y='536.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Камера телефона на LED-панели</text>
+<text x='200.0' y='556.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>98 оригиналов HEIC и копии JPG</text>
+<text x='200.0' y='576.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>отдельные кадры, не time-lapse</text>
+<path d='M350.0,270.0 L370.0,270.0' fill='none' stroke='#6f9bff' stroke-width='2'/>
+<path d='M350.0,346.0 L370.0,346.0' fill='none' stroke='#6f9bff' stroke-width='2'/>
+<path d='M350.0,422.0 L370.0,422.0' fill='none' stroke='#6f9bff' stroke-width='2'/>
+<defs><marker id='m6f9bff' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#6f9bff'/></marker></defs>
+<path d='M370.0,270.0 L370.0,482.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)'></path>
+<rect x='50' y='607' width='330' height='86' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='215.0' y='637.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Классический CV</text>
+<text x='215.0' y='657.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>SAM-2 сегментация + цветовые правила</text>
+<path d='M132.4,668.9 L140.5,677.0 M140.5,668.9 L132.4,677.0' stroke='#ffa657' stroke-width='2' stroke-linecap='round'/><text x='148.4' y='678.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='800'>ОТВЕРГНУТО В РЕПО</text>
+<rect x='50' y='703' width='330' height='86' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='215.0' y='733.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>CV и zero-shot модели</text>
+<text x='215.0' y='753.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>DINOv2 probe, SigLIP2, BiomedCLIP</text>
+<rect x='183.7' y='764.7' width='8.5' height='8.5' fill='none' stroke='#ffcf5c' stroke-width='1.6'/><rect x='182.9' y='763.9' width='5.1' height='10.1' fill='#ffcf5c'/><text x='199.9' y='774.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='800'>СЛАБО</text>
+<rect x='50' y='799' width='330' height='86' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='215.0' y='829.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>LLM-провайдеры с видением</text>
+<text x='215.0' y='849.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>4 слепых + 1 без слепоты</text>
+<rect x='169.5' y='860.7' width='8.5' height='8.5' fill='none' stroke='#ffcf5c' stroke-width='1.6'/><rect x='168.7' y='859.9' width='5.1' height='10.1' fill='#ffcf5c'/><text x='185.7' y='870.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='800'>ЧАСТИЧНО</text>
+<path d='M30.0,591.0 L30.0,842.0' fill='none' stroke='#6f9bff' stroke-width='2'/>
+<path d='M30.0,650.0 L47.0,650.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)'></path>
+<path d='M30.0,746.0 L47.0,746.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)'></path>
+<path d='M30.0,842.0 L47.0,842.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)'></path>
+<rect x='20' y='903' width='360' height='84' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='200.0' y='932.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Нет в репозитории: время свёртывания,</text>
+<text x='200.0' y='952.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>фибриноген, D-димер, PT/APTT, спецификация</text>
+<text x='200.0' y='972.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>излучателей.</text>
+<text x='20' y='1020' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Источник: experiment_protocol_ru.md,</text>
+<text x='20' y='1039' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>original_research/README.md, четыре датированных</text>
+<text x='20' y='1058' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>отчёта.</text>
+</svg>

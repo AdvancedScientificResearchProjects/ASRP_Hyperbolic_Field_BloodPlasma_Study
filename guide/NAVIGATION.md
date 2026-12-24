@@ -12,16 +12,16 @@
 
 Where to start depends on the question:
 
-| If you want | Read |
-|---|---|
-| What the study is and how it was run | [The study](STUDY.md), then `original_research/reports/experiment_protocol_en.md` |
-| Whether the claims hold | [Evidence](EVIDENCE.md), each row with its source path |
-| The numbers as reported, and how to read them | [Results](RESULTS.md) |
-| Every chart and diagram, with its folder | [Figures gallery](FIGURES.md) |
-| The photographs and counts | [Data and photographs](DATA.md), then `original_research/data/` |
-| The analysis code and the four dated reports | [Analysis methods](METHODS.md), then `original_research/scripts/` and `original_research/reports/` |
-| Patent, registration, paper | [Publications, patent, preregistration](PUBLICATIONS.md) |
-| What is unresolved | [Open questions](OPEN.md) |
+*If you want · Read*
+
+- What the study is and how it was run<br>[The study](STUDY.md), then `original_research/reports/experiment_protocol_en.md`
+- Whether the claims hold<br>[Evidence](EVIDENCE.md), each row with its source path
+- The numbers as reported, and how to read them<br>[Results](RESULTS.md)
+- Every chart and diagram, with its folder<br>[Figures gallery](FIGURES.md)
+- The photographs and counts<br>[Data and photographs](DATA.md), then `original_research/data/`
+- The analysis code and the four dated reports<br>[Analysis methods](METHODS.md), then `original_research/scripts/` and `original_research/reports/`
+- Patent, registration, paper<br>[Publications, patent, preregistration](PUBLICATIONS.md)
+- What is unresolved<br>[Open questions](OPEN.md)
 
 The repository has three parts. `original_research/` holds everything the experiment produced (data, code, results, reports, charts). `ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/` is a mirror of the programme hub: the programme README and the issue documents. It is not byte-identical to the root README (a divergent copy, <!--n:mirror_files-->47<!--/n--> files), so the root and the mirror can disagree. `OSF_PREREGISTRATION.md` holds the registration text. The front page and `guide/` were added on 2026-11-19; no existing file was moved, changed or deleted, and the previous README is kept byte for byte in [`archive/`](../archive/README_2026-11-19_pre-showcase.md).
 

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 839" width="400" height="839" role="img" aria-labelledby="t d">
+<title id="t">Даты сбора и фотографии по кодам доноров</title>
+<desc id="d">Семь блоков со стрелками: 24 янв P01 13 фотографий, 28 янв P02 25, 29 янв P03 16, 30 янв P04 4, 31 янв P05 10, 1 фев P06 3, 7 фев P07 30.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='400' height='839' rx='18' fill='url(#bg)'/>
+
+<text x='20' y='32' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1.5'>ПЕРЕРИСОВАННАЯ СХЕМА</text>
+<text x='20' y='67' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Даты сбора и фотографии</text>
+<text x='20' y='96' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>по кодам доноров</text>
+<text x='20' y='120' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Прежний README, схема данных 4</text>
+<rect x='20' y='144' width='360' height='66' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='200.0' y='175.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>24 янв</text>
+<text x='200.0' y='195.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>P01 (13)</text>
+<rect x='20' y='240' width='360' height='66' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='200.0' y='271.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>28 янв</text>
+<text x='200.0' y='291.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>P02 (25)</text>
+<defs><marker id='m8ea0d6' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#8ea0d6'/></marker></defs>
+<path d='M200.0,210.0 L200.0,237.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20' y='336' width='360' height='66' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='200.0' y='367.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>29 янв</text>
+<text x='200.0' y='387.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>P03 (16)</text>
+<path d='M200.0,306.0 L200.0,333.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20' y='432' width='360' height='66' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='200.0' y='463.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>30 янв</text>
+<text x='200.0' y='483.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>P04 (4)</text>
+<path d='M200.0,402.0 L200.0,429.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20' y='528' width='360' height='66' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='200.0' y='559.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>31 янв</text>
+<text x='200.0' y='579.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>P05 (10)</text>
+<path d='M200.0,498.0 L200.0,525.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20' y='624' width='360' height='66' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='200.0' y='655.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>1 фев</text>
+<text x='200.0' y='675.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>P06 (3)</text>
+<path d='M200.0,594.0 L200.0,621.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20' y='720' width='360' height='66' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='200.0' y='751.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>7 фев</text>
+<text x='200.0' y='771.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>P07 (30)</text>
+<path d='M200.0,690.0 L200.0,717.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<text x='20' y='819' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>В скобках число фотографий этого кода донора.</text>
+</svg>

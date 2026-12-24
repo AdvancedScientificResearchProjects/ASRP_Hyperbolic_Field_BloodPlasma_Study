@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 1037" width="400" height="1037" role="img" aria-labelledby="t d">
+<title id="t">Metrics by condition, as quoted</title>
+<desc id="d">Three columns. Control, baseline: clot count 8.92, area 0.90%, texture 4.12, edge 0.0016, LLM 65%. Channel 19, time acceleration: count 5.64 (-37%), area 0.52% (-42%), texture 5.26 (+28%), edge 0.0012 (-25%), LLM 78% (+13%), one lysis case. Channel 21, time deceleration: count 8.69 (-3%), area 0.58% (-35%), texture 4.16 (+1%), edge 0.0034 (+113%), LLM 41% (-24%). Values as quoted by the previous README; claimed only.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='400' height='1037' rx='18' fill='url(#bg)'/>
+
+<text x='20' y='32' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1.5'>REDRAWN FIGURE</text>
+<text x='20' y='67' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Metrics by condition, as</text>
+<text x='20' y='96' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>quoted</text>
+<text x='20' y='120' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Previous README, data diagram 2</text>
+<rect x='20' y='144.0' width='360' height='235.0' rx='14' fill='#0b1430' stroke='#4ecdc4'/>
+<text x='200.0' y='174' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' fill='#e6ecff' text-anchor='middle' font-weight='800'>Control</text>
+<text x='200.0' y='196' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='middle' font-weight='800'>BASELINE</text>
+<rect x='32.0' y='210' width='163.0' height='45' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='113.5' y='240.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Clot count: 8.92</text>
+<rect x='205.0' y='210' width='163.0' height='45' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='286.5' y='240.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Area: 0.90%</text>
+<rect x='32.0' y='265' width='163.0' height='45' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='113.5' y='295.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Texture: 4.12</text>
+<rect x='205.0' y='265' width='163.0' height='45' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='286.5' y='295.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Edge: 0.0016</text>
+<rect x='32.0' y='320' width='336.0' height='45' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='200.0' y='350.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>LLM: 65%</text>
+<rect x='20' y='397.0' width='360' height='256.0' rx='14' fill='#0b1430' stroke='#a78bfa'/>
+<text x='200.0' y='427' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' fill='#e6ecff' text-anchor='middle' font-weight='800'>Channel 19</text>
+<text x='200.0' y='449' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='middle' font-weight='800'>TIME ACCELERATION</text>
+<rect x='32.0' y='463' width='163.0' height='45' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='113.5' y='493.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Count: 5.64 −37%</text>
+<rect x='205.0' y='463' width='163.0' height='45' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='286.5' y='493.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Area: 0.52% −42%</text>
+<rect x='32.0' y='518' width='163.0' height='66' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='113.5' y='548.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Texture: 5.26</text>
+<text x='113.5' y='569.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>+28%</text>
+<rect x='205.0' y='518' width='163.0' height='66' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='286.5' y='548.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Edge: 0.0012</text>
+<text x='286.5' y='569.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>−25%</text>
+<rect x='32.0' y='594' width='163.0' height='45' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='113.5' y='624.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>LLM: 78% +13%</text>
+<rect x='205.0' y='594' width='163.0' height='45' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='286.5' y='624.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Lysis case</text>
+<rect x='20' y='671.0' width='360' height='256.0' rx='14' fill='#0b1430' stroke='#6f9bff'/>
+<text x='200.0' y='701' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' fill='#e6ecff' text-anchor='middle' font-weight='800'>Channel 21</text>
+<text x='200.0' y='723' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='middle' font-weight='800'>TIME DECELERATION</text>
+<rect x='32.0' y='737' width='163.0' height='45' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='113.5' y='767.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Count: 8.69 −3%</text>
+<rect x='205.0' y='737' width='163.0' height='45' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='286.5' y='767.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Area: 0.58% −35%</text>
+<rect x='32.0' y='792' width='163.0' height='66' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='113.5' y='822.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Texture: 4.16</text>
+<text x='113.5' y='843.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>+1%</text>
+<rect x='205.0' y='792' width='163.0' height='66' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='286.5' y='822.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>Edge: 0.0034</text>
+<text x='286.5' y='843.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>+113%</text>
+<rect x='32.0' y='868' width='336.0' height='45' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='200.0' y='898.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>LLM: 41% −24%</text>
+<text x='20' y='960' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>All values are quoted from the previous README and</text>
+<text x='20' y='979' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>are claimed only; the clot detector behind them was</text>
+<text x='20' y='998' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>rejected by the repository's own report</text>
+<text x='20' y='1017' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>(guide/EVIDENCE.md).</text>
+</svg>

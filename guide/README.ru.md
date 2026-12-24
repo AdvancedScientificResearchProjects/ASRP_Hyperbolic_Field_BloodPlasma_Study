@@ -30,8 +30,10 @@
 
 ## Связанные материалы
 
-| | Материал | Что это |
-|---|---|---|
-| <img src="assets/icons/archive.svg" width="30" alt="иконка архива"> | [archive/](../archive/README_2026-11-19_pre-showcase.md) | прежний README, сохранённый байт в байт |
-| <img src="assets/icons/study.svg" width="30" alt="иконка исследования"> | [Предрегистрация OSF](../OSF_PREREGISTRATION.md) | текст регистрации, двуязычный |
-| <img src="assets/icons/data.svg" width="30" alt="иконка данных"> | [original_research/README.md](../original_research/README.md) | вход к данным, коду, результатам и отчётам |
+|  | Материал · Что это |
+|---|---|
+| <img src="assets/icons/archive.svg" width="30" alt="иконка архива"> | [archive/](../archive/README_2026-11-19_pre-showcase.md)<br>прежний README, сохранённый байт в байт |
+| <img src="assets/icons/study.svg" width="30" alt="иконка исследования"> | [Предрегистрация OSF](../OSF_PREREGISTRATION.md)<br>текст регистрации, двуязычный |
+| <img src="assets/icons/data.svg" width="30" alt="иконка данных"> | [original_research/README.md](../original_research/README.md)<br>вход к данным, коду, результатам и отчётам |
+
+Чтение с телефона: [что открыть и на что смотреть](PHONE_CHECK.ru.md).

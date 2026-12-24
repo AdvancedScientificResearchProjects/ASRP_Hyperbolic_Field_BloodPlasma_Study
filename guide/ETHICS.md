@@ -14,12 +14,12 @@ The study works with blood plasma from human donors. The repository holds per-do
 
 ### Data classification
 
-| Level | Access | Marking | Description |
-|---|---|---|---|
-| PUBLIC | Open | GREEN | General information |
-| RESEARCH | Team Only | YELLOW | Research data |
-| RESTRICTED | Core Team | RED | Sensitive analysis |
-| INTERNAL | Director Only | BLACK | Director-level review only |
+| Level | Access · Marking · Description |
+|---|---|
+| PUBLIC | Open<br>GREEN<br>*Description:* General information |
+| RESEARCH | Team Only<br>YELLOW<br>*Description:* Research data |
+| RESTRICTED | Core Team<br>RED<br>*Description:* Sensitive analysis |
+| INTERNAL | Director Only<br>BLACK<br>*Description:* Director-level review only |
 
 The per-donor material (`original_research/data/`) should be treated as RESTRICTED. The repository is public, so what it holds is visible to every reader. A review of the donor logs, the PDFs and the per-photo data is needed, and the git history needs a check as well; this restructuring did not change or remove any data file.
 
@@ -37,23 +37,23 @@ A patent application is an IP claim, not validation of the study. Results here a
 
 ### Corporate contact
 
-| Field | Value |
-|---|---|
-| Organization | ТОО "Перспективные Научно-Исследовательские Разработки" / Advanced Scientific Research Projects LLP |
-| Country | Republic of Kazakhstan |
-| Website | [asrp.tech](https://asrp.tech) |
-| Email | info@asrp.tech |
+*Field · Value*
+
+- Organization<br>ТОО "Перспективные Научно-Исследовательские Разработки" / Advanced Scientific Research Projects LLP
+- Country<br>Republic of Kazakhstan
+- Website<br>[asrp.tech](https://asrp.tech)
+- Email<br>info@asrp.tech
 
 ### Team contacts
 
-| Name | Email | Role |
-|---|---|---|
-| Valeria Ovseannicova | [valeriaovseannicova@asrp.tech](mailto:valeriaovseannicova@asrp.tech) | CBE / Director of Biomedical Research Department, Chief Researcher & Head of Experimental Work |
-| Denis Banchenko | [info@asrp.tech](mailto:info@asrp.tech) | CEO / Program Director |
-| Mykhailo Kapustin | [mykhailokapustin@asrp.tech](mailto:mykhailokapustin@asrp.tech) | CTO / IT & AI |
-| Kyryl Zmiienko | [kyrylzmiienko@asrp.tech](mailto:kyrylzmiienko@asrp.tech) | Chief AI Engineer |
-| Ivan Savelyev | not reproduced (privacy) | Science Director / ASRP.science |
-| Alexandr Ovsyannikov | [alexandrovsyannikov@asrp.tech](mailto:alexandrovsyannikov@asrp.tech) | Head Hardware Engineer |
+*Name · Email · Role*
+
+- Valeria Ovseannicova<br>[valeriaovseannicova@asrp.tech](mailto:valeriaovseannicova@asrp.tech)<br>CBE / Director of Biomedical Research Department, Chief Researcher & Head of Experimental Work
+- Denis Banchenko<br>[info@asrp.tech](mailto:info@asrp.tech)<br>CEO / Program Director
+- Mykhailo Kapustin<br>[mykhailokapustin@asrp.tech](mailto:mykhailokapustin@asrp.tech)<br>CTO / IT & AI
+- Kyryl Zmiienko<br>[kyrylzmiienko@asrp.tech](mailto:kyrylzmiienko@asrp.tech)<br>Chief AI Engineer
+- Ivan Savelyev<br>not reproduced (privacy)<br>Science Director / ASRP.science
+- Alexandr Ovsyannikov<br>[alexandrovsyannikov@asrp.tech](mailto:alexandrovsyannikov@asrp.tech)<br>Head Hardware Engineer
 
 All addresses above are company-domain addresses. The external collaborator is reached via ASRP.
 
