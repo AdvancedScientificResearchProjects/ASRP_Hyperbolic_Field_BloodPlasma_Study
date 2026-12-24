@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 550" width="400" height="550" role="img" aria-labelledby="t d">
+<title id="t">Blood Plasma Study</title>
+<desc id="d">Сгенерированная иллюстрация, не скриншот. Слева три пробирки: контроль, канал 19 и канал 21; заголовок; три числа, посчитанные по репозиторию: 7 доноров и 101 фотографий, 19 триплетов для слепой оценки, 10 слепых прогонов провайдеров. Подвал: данных о времени свёртывания и биохимии в репозитории нет.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='400' height='550' rx='18' fill='url(#bg)'/>
+
+<text x='20' y='38' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700'>ГИПЕРБОЛИЧЕСКОЕ ПОЛЕ · ПОИСКОВЫЙ ПИЛОТ</text>
+<text x='20' y='60' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='700' letter-spacing='1.5'>ГЕНЕРИРУЕТ ГИПОТЕЗЫ</text>
+<text x='20' y='104' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' fill='#e6ecff' text-anchor='start' font-weight='800'>Blood Plasma Study</text>
+<text x='20' y='129' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Плазма на фото после двух настроек поля</text>
+<text x='20' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>и без обработки; читают CV и ИИ</text>
+<rect x='70' y='190' width='40' height='120' rx='17' fill='#0b1430' fill-opacity='0.35' stroke='#8ea0d6' stroke-width='2.2'/>
+<rect x='73' y='240' width='34' height='67' rx='13' fill='#8ea0d6' fill-opacity='0.45'/>
+<rect x='67' y='184' width='46' height='9' rx='4' fill='#8ea0d6'/>
+<text x='90' y='334' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>контроль</text>
+<rect x='180' y='190' width='40' height='120' rx='17' fill='#0b1430' fill-opacity='0.35' stroke='#4ecdc4' stroke-width='2.2'/>
+<rect x='183' y='233' width='34' height='74' rx='13' fill='#4ecdc4' fill-opacity='0.45'/>
+<rect x='177' y='184' width='46' height='9' rx='4' fill='#4ecdc4'/>
+<text x='200' y='334' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>кан. 19</text>
+<rect x='290' y='190' width='40' height='120' rx='17' fill='#0b1430' fill-opacity='0.35' stroke='#a78bfa' stroke-width='2.2'/>
+<rect x='293' y='255' width='34' height='52' rx='13' fill='#a78bfa' fill-opacity='0.45'/>
+<rect x='287' y='184' width='46' height='9' rx='4' fill='#a78bfa'/>
+<text x='310' y='334' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>кан. 21</text>
+<rect x='20' y='360' width='190.1' height='34' rx='17' fill='#0b1430' stroke='#ffcf5c'/>
+<text x='115.0' y='382' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>7 доноров · 101 фото</text>
+<rect x='20' y='404' width='205.7' height='34' rx='17' fill='#0b1430' stroke='#4ecdc4'/>
+<text x='122.8' y='426' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>19 триплетов вслепую</text>
+<rect x='20' y='448' width='187.7' height='34' rx='17' fill='#0b1430' stroke='#34d399'/>
+<text x='113.8' y='470' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>10 слепых прогонов</text>
+<text x='20' y='511' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>данных о времени свёртывания и биохимии в</text>
+<text x='20' y='530' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>репозитории нет</text>
+</svg>

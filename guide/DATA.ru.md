@@ -13,7 +13,13 @@
 Набор данных: фотографии пробирок с плазмой (<!--n:photos-->101<!--/n-->) от <!--n:donors_ru-->7 доноров<!--/n-->, отсканированные протоколы в PDF (<!--n:pdfs-->11<!--/n-->) и журналы по донорам. Числа заново выведены из файлов `analysis.json` по донорам и из дерева файлов (`tools/facts.py`) и сходятся с цифрами README папки исследования. Сырой материал чувствителен (см. [Этика](ETHICS.ru.md)): журналы доноров содержат группу крови и поминутные времена, поэтому здесь только агрегаты.
 
 <div align="center">
-<a href="assets/diagrams/units.ru.svg"><img src="assets/diagrams/units.ru.svg" width="100%" alt="Четыре блока слева направо: доноры, независимая единица, меньше десяти; фотографии, много на донора и не независимы; триплеты для слепой оценки от пяти доноров; слепые прогоны, повторы тех же триплетов у четырёх провайдеров"></a>
+<a href="assets/diagrams/units.ru.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/units-mobile.ru.svg"><img src="assets/diagrams/units.ru.svg" width="100%" alt="Четыре блока слева направо: доноры, независимая единица, меньше десяти; фотографии, много на донора и не независимы; триплеты для слепой оценки от пяти доноров; слепые прогоны, повторы тех же триплетов у четырёх провайдеров"></picture></a>
+
+<details><summary>Описание рисунка</summary>
+
+Четыре блока со стрелками. 7 доноров. 101 фотографий, они не независимы: один донор даёт много снимков. 19 триплетов для слепой оценки (по одному снимку на условие) от 5 доноров. Вердикты провайдеров: Gemini 19, Perplexity 33, GPT-5 55 и Groq 57 по повторным прогонам тех же триплетов: это повторы, а не новые данные.
+
+</details>
 </div>
 
 ### Спецификации визуализации
@@ -34,12 +40,12 @@
 
 Прежний README перечислял такие категории <!--n:photos-->101<!--/n--> фотографий:
 
-| Категория | Количество | Описание |
-|---|---|---|
-| Размеченные одноканальные | 40 фото | 13 контроль, 14 канал 19, 13 канал 21 |
-| Одноканальные, выведенные из EXIF | 15 фото | Один донор, канал выведен по меткам времени камеры |
-| Многоканальные сравнения | 34 фото | 2-6 пробирок на фото, всего 75 пробирок |
-| Неклассифицированные | 12 фото | Метки протокола нет |
+| Категория | Количество · Описание |
+|---|---|
+| Размеченные одноканальные | 40 фото<br>13 контроль, 14 канал 19, 13 канал 21 |
+| Одноканальные, выведенные из EXIF | 15 фото<br>Один донор, канал выведен по меткам времени камеры |
+| Многоканальные сравнения | 34 фото<br>2-6 пробирок на фото, всего 75 пробирок |
+| Неклассифицированные | 12 фото<br>Метки протокола нет |
 
 Категории дают в сумме 101 фотографию. Отчёт по CV считает те же снимки как 67 одноканальных и 34 многопробирочных, поэтому число одноканальных зависит от того, включены ли снимки, выведенные из EXIF.
 
@@ -59,15 +65,15 @@
 
 ### Объём данных
 
-| Тип данных | Объём | Расположение |
-|---|---|---|
-| Всего фотографий | <!--n:photos-->101<!--/n--> изображение | `original_research/data/patient-XX/photos/` |
-| PDF-протоколы | ~637 МБ по прежнему README (<!--n:pdfs_ru-->11 протоколов<!--/n-->; <!--n:pdf_mb-->667<!--/n--> МБ в десятичных единицах, около 636 МиБ) | `original_research/data/patient-XX/` |
-| Ноутбуки Jupyter | <!--n:notebook_mb-->42.9<!--/n--> МБ | `original_research/notebooks/` |
-| JSON-файлы анализа | ~1.2 МБ | `original_research/data/patient-XX/en/`, `original_research/processed/` |
-| Файлы результатов LLM | <!--n:result_files_ru-->47 файлов<!--/n--> в <!--n:result_folders-->48<!--/n--> папках | `original_research/results/` |
-| Выходы ML по фото | <!--n:ml_result_files_ru-->102 файла<!--/n--> | `original_research/scripts/cv_analysis/ml_results/` |
-| Отчёты | <!--n:reports_dated-->4<!--/n--> датированных отчёта и протокол | `original_research/reports/` |
+*Тип данных · Объём · Расположение*
+
+- Всего фотографий<br><!--n:photos-->101<!--/n--> изображение<br>`original_research/data/patient-XX/photos/`
+- PDF-протоколы<br>~637 МБ по прежнему README (<!--n:pdfs_ru-->11 протоколов<!--/n-->; <!--n:pdf_mb-->667<!--/n--> МБ в десятичных единицах, около 636 МиБ)<br>`original_research/data/patient-XX/`
+- Ноутбуки Jupyter<br><!--n:notebook_mb-->42.9<!--/n--> МБ<br>`original_research/notebooks/`
+- JSON-файлы анализа<br>~1.2 МБ<br>`original_research/data/patient-XX/en/`, `original_research/processed/`
+- Файлы результатов LLM<br><!--n:result_files_ru-->47 файлов<!--/n--> в <!--n:result_folders-->48<!--/n--> папках<br>`original_research/results/`
+- Выходы ML по фото<br><!--n:ml_result_files_ru-->102 файла<!--/n--><br>`original_research/scripts/cv_analysis/ml_results/`
+- Отчёты<br><!--n:reports_dated-->4<!--/n--> датированных отчёта и протокол<br>`original_research/reports/`
 
 PDF-протоколы (по 19,7-93,5 МБ) лежат обычными блобами Git, не в Git LFS; рабочее дерево около 1,8 ГБ. Структура папок: см. [Навигация и структура](NAVIGATION.ru.md).
 
@@ -76,13 +82,25 @@ PDF-протоколы (по 19,7-93,5 МБ) лежат обычными бло�
 Каждая схема ниже была Mermaid-PNG; она перерисована с тем же содержанием, оригинал остаётся в репозитории.
 
 <div align="center">
-<a href="assets/diagrams/redraw-data-photos.ru.svg"><img src="assets/diagrams/redraw-data-photos.ru.svg" width="100%" alt="Круговая диаграмма 101 фотографии по анонимным кодам доноров, Пациент 01-07"></a>
+<a href="assets/diagrams/redraw-data-photos.ru.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/redraw-data-photos-mobile.ru.svg"><img src="assets/diagrams/redraw-data-photos.ru.svg" width="100%" alt="Круговая диаграмма 101 фотографии по анонимным кодам доноров, Пациент 01-07"></picture></a>
+
+<details><summary>Описание рисунка</summary>
+
+Круговая диаграмма 101 фотографии по анонимным кодам доноров: пациент 01 13, 02 25, 03 16, 04 4, 05 10, 06 3, 07 30 фотографий.
+
+</details>
 
 Исходная схема: <a href="../original_research/charts/mermaid/data_1.png"><code>original_research/charts/mermaid/data_1.png</code></a> · <a href="../ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/charts/mermaid/advdataretry_1.png"><code>ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/charts/mermaid/advdataretry_1.png</code></a>
 </div>
 
 <div align="center">
-<a href="assets/diagrams/redraw-data-dates.ru.svg"><img src="assets/diagrams/redraw-data-dates.ru.svg" width="100%" alt="Семь дат сбора с числом фотографий по кодам доноров"></a>
+<a href="assets/diagrams/redraw-data-dates.ru.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/redraw-data-dates-mobile.ru.svg"><img src="assets/diagrams/redraw-data-dates.ru.svg" width="100%" alt="Семь дат сбора с числом фотографий по кодам доноров"></picture></a>
+
+<details><summary>Описание рисунка</summary>
+
+Семь блоков со стрелками: 24 янв P01 13 фотографий, 28 янв P02 25, 29 янв P03 16, 30 янв P04 4, 31 янв P05 10, 1 фев P06 3, 7 фев P07 30.
+
+</details>
 
 Исходная схема: <a href="../original_research/charts/mermaid/data_4.png"><code>original_research/charts/mermaid/data_4.png</code></a> · <a href="../ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/charts/mermaid/advdata_2.png"><code>ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/charts/mermaid/advdata_2.png</code></a>
 </div>

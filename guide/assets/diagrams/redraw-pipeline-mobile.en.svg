@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 663" width="400" height="663" role="img" aria-labelledby="t d">
+<title id="t">Analysis pipeline</title>
+<desc id="d">Flow chart. Raw images, then preprocessing, which splits into stage 1 CV analysis (SAM-2, SigLIP2, DINOv2) and stage 2 LLM vision (Claude Opus 4.6). Both feed stage 3 comparative cross-validation, then stage 4 statistical (ANOVA, t-tests, p-values), then final reports.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='400' height='663' rx='18' fill='url(#bg)'/>
+
+<text x='20' y='32' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1.5'>REDRAWN FIGURE</text>
+<text x='20' y='67' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Analysis pipeline</text>
+<text x='20' y='91' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Previous README, diagram 5</text>
+<rect x='20' y='115' width='360' height='46' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='200.0' y='146.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Raw images</text>
+<rect x='20' y='191' width='360' height='46' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='200.0' y='222.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Preprocessing</text>
+<defs><marker id='m8ea0d6' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#8ea0d6'/></marker></defs>
+<path d='M200.0,161.0 L200.0,188.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20.0' y='267' width='174.0' height='108' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='107.0' y='298.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Stage 1: CV</text>
+<text x='107.0' y='320.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>analysis</text>
+<text x='107.0' y='340.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>SAM-2, SigLIP2,</text>
+<text x='107.0' y='360.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>DINOv2</text>
+<rect x='206.0' y='267' width='174.0' height='108' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='293.0' y='308.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Stage 2: LLM</text>
+<text x='293.0' y='330.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>vision</text>
+<text x='293.0' y='350.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Claude Opus 4.6</text>
+<path d='M200.0,237.0 L200.0,252.0' fill='none' stroke='#4ecdc4' stroke-width='2'/>
+<path d='M107.0,252.0 L293.0,252.0' fill='none' stroke='#4ecdc4' stroke-width='2'/>
+<defs><marker id='m4ecdc4' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#4ecdc4'/></marker></defs>
+<path d='M107.0,252.0 L107.0,264.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M293.0,252.0 L293.0,264.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<rect x='20' y='405' width='360' height='66' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='200.0' y='436.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Stage 3: Comparative</text>
+<text x='200.0' y='456.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Cross-validation</text>
+<path d='M107.0,375.0 L107.0,390.0' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<path d='M293.0,375.0 L293.0,390.0' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<path d='M107.0,390.0 L293.0,390.0' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<path d='M200.0,390.0 L200.0,402.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20' y='501' width='360' height='66' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='200.0' y='532.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Stage 4: Statistical</text>
+<text x='200.0' y='552.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>ANOVA, t-tests, p-values</text>
+<path d='M200.0,471.0 L200.0,498.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='20' y='597' width='360' height='46' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='200.0' y='628.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Final reports</text>
+<path d='M200.0,567.0 L200.0,594.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+</svg>

@@ -12,6 +12,7 @@ Output: guide/assets/diagrams/redraw-<name>.{en,ru}.svg
     timelapse  <- root_4.png   time-lapse imaging system
     pipeline   <- root_5.png   analysis pipeline
     protocol   <- root_6.png   experimental protocol
+Phone twins: redraw-<name>-mobile.{en,ru}.svg, laid out by tools/mobile_redraws.py from the same figure functions.
 No donor names appear; donor codes (Patient 01..07) are anonymous, as in the original figure.
 """
 import os
@@ -278,6 +279,8 @@ def main():
                          ("timelapse", timelapse), ("pipeline", pipeline), ("protocol", protocol)):
             write("guide/assets/diagrams/redraw-%s.%s.svg" % (name, lang), fn(lang))
         write("guide/assets/diagrams/redraw-issue6-imaging.%s.svg" % lang, timelapse(lang, True))
+    import mobile_redraws  # phone twins redraw-<name>-mobile.<lang>.svg of every redraw (same recorded labels, portrait)
+    mobile_redraws.main()
 
 
 if __name__ == "__main__":

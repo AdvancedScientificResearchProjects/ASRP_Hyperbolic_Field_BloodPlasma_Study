@@ -2,7 +2,13 @@
 
 <div align="center">
 
-<img src="guide/assets/banner/hero-banner.en.svg" width="100%" alt="Blood Plasma Study: three test tubes labelled control, channel 19 and channel 21, the title, and three computed figures: donors and photographs, blinded triplets, blinded runs (generated illustration)">
+<picture><source media="(max-width: 600px)" srcset="guide/assets/banner/hero-banner-mobile.en.svg"><img src="guide/assets/banner/hero-banner.en.svg" width="100%" alt="Blood Plasma Study: three test tubes labelled control, channel 19 and channel 21, the title, and three computed figures: donors and photographs, blinded triplets, blinded runs (generated illustration)"></picture>
+
+<details><summary>Figure description</summary>
+
+Generated illustration, not a screenshot. Three test tubes labelled control, channel 19 and channel 21 on the left; the title; three figures computed from the repository: 7 donors and 101 photographs, 19 blinded triplets, 10 blinded provider runs. Footer: no clotting-time or biochemical data in the repository.
+
+</details>
 
 # HYPERBOLIC FIELD BLOOD PLASMA STUDY
 
@@ -77,9 +83,9 @@ The hypothesis of the protocol issue is that hyperbolic-field exposure affects p
 
 **What it is not.** There is no clotting-time, fibrinogen, D-dimer, PT or APTT measurement anywhere in the repository. Everything below the photographs is computed from pictures. The authors' own computer-vision report calls its best result "suggestive but inconclusive". Read the study as hypothesis-generating, not as evidence that the field affects coagulation (see [Evidence](guide/EVIDENCE.md)).
 
-| Repository | Status |
-|---|---|
-| `Hyperbolic_Field_BloodPlasma_Study` | Active Research (self-declared; content last updated 26 March 2026) |
+*Repository · Status*
+
+- `Hyperbolic_Field_BloodPlasma_Study`<br>Active Research (self-declared; content last updated 26 March 2026)
 
 **Organization:** Advanced Scientific Research Projects (ASRP), part of the ASRP ecosystem. The repository is public.
 <!-- /excerpt -->
@@ -93,7 +99,13 @@ Full page: [The study](guide/STUDY.md)
 
 <!-- excerpt STUDY 1 -->
 <div align="center">
-<a href="guide/assets/diagrams/study-design.en.svg"><img src="guide/assets/diagrams/study-design.en.svg" width="100%" alt="Flow from left to right: donors, three conditions (control, channel 19, channel 21), photographs, three kinds of reader (classical CV rejected by the repository, CV and zero-shot models weak, LLM vision providers partly); a box lists what is not in the repository: clotting time, biochemistry, emitter specification"></a>
+<a href="guide/assets/diagrams/study-design.en.svg"><picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/study-design-mobile.en.svg"><img src="guide/assets/diagrams/study-design.en.svg" width="100%" alt="Flow from left to right: donors, three conditions (control, channel 19, channel 21), photographs, three kinds of reader (classical CV rejected by the repository, CV and zero-shot models weak, LLM vision providers partly); a box lists what is not in the repository: clotting time, biochemistry, emitter specification"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Flow from left to right. 7 donors give plasma. Each donor's plasma is split into three conditions: untreated control, channel 19 (labelled time acceleration) and channel 21 (labelled time deceleration), exposed for roughly an hour. The tubes are photographed with a phone on an LED panel, giving 101 photographs. Three kinds of reader score the photographs: classical computer vision, computer-vision and zero-shot models, and LLM vision providers, run unblinded and blinded (10 blinded runs by 4 providers). No clotting-time or biochemical measurement exists in the repository.
+
+</details>
 </div>
 
 The protocol summary (`original_research/reports/experiment_protocol_en.md`) states:
@@ -106,7 +118,13 @@ The protocol summary (`original_research/reports/experiment_protocol_en.md`) sta
 
 **The protocol documents disagree** on several points (exposure time, tube type, centrifugation settings, anticoagulant); the differences are listed on [Open questions](guide/OPEN.md) and none is resolved here. The preregistered design (OSF) is a mixed between- and within-donor design with 5-10 donors and 30-60 aliquots, primary outcomes clot-formation time and clot degradation rate, ANOVA with two-sided p below .05 and Tukey-Kramer comparisons. The clot-time outcomes were never measured; the photographs stand in for them.
 
-<a href="guide/assets/diagrams/redraw-overview.en.svg"><img src="guide/assets/diagrams/redraw-overview.en.svg" width="100%" alt="Research overview: donors, plasma separation, exposure to channel 19, channel 21 and control, photography, AI/ML and statistics, reports"></a>
+<a href="guide/assets/diagrams/redraw-overview.en.svg"><picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/redraw-overview-mobile.en.svg"><img src="guide/assets/diagrams/redraw-overview.en.svg" width="100%" alt="Research overview: donors, plasma separation, exposure to channel 19, channel 21 and control, photography, AI/ML and statistics, reports"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Flow chart. Blood donors, 7 patients, then plasma separation, then hyperbolic field exposure, which branches into four: time-lapse photography, channel 19 (time acceleration, claimed only), channel 21 (time deceleration, claimed only) and control (no exposure). Photography continues to AI/ML analysis, statistical analysis and scientific reports.
+
+</details>
 
 Original figure: <a href="original_research/charts/mermaid/root_1.png"><code>original_research/charts/mermaid/root_1.png</code></a>
 <!-- /excerpt -->
@@ -122,7 +140,13 @@ Full page: [The study](guide/STUDY.md#design-and-protocol)
 The dataset is <!--n:photos-->101<!--/n--> photographs of plasma tubes from <!--n:donors-->7<!--/n--> donors, <!--n:pdfs-->11<!--/n--> scanned protocol PDFs, and per-donor logs. The counts were re-derived from the per-donor `analysis.json` files and the file tree (`tools/facts.py`) and agree with the figures of the research folder README. The raw material is sensitive (see [Ethics](guide/ETHICS.md)): per-donor logs carry blood group and minute-level times, so this page gives aggregates only.
 
 <div align="center">
-<a href="guide/assets/diagrams/units.en.svg"><img src="guide/assets/diagrams/units.en.svg" width="100%" alt="Four boxes left to right: donors, the independent unit and fewer than ten; photographs, many per donor and not independent; blinded triplets from five donors; blinded runs, repeats of the same triplets by four providers"></a>
+<a href="guide/assets/diagrams/units.en.svg"><picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/units-mobile.en.svg"><img src="guide/assets/diagrams/units.en.svg" width="100%" alt="Four boxes left to right: donors, the independent unit and fewer than ten; photographs, many per donor and not independent; blinded triplets from five donors; blinded runs, repeats of the same triplets by four providers"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Four boxes with arrows. 7 donors. 101 photographs, which are not independent, since one donor yields many. 19 blinded triplets (one photo per condition) drawn from 5 donors. Provider verdicts: Gemini 19, Perplexity 33, GPT-5 55 and Groq 57 over repeated runs of the same triplets, so they are repeats, not new data.
+
+</details>
 </div>
 
 ### Imaging specifications
@@ -143,12 +167,12 @@ The dataset is <!--n:photos-->101<!--/n--> photographs of plasma tubes from <!--
 
 The previous README listed these categories of the <!--n:photos-->101<!--/n--> photographs:
 
-| Category | Count | Description |
-|---|---|---|
-| Labeled single-channel | 40 photos | 13 control, 14 channel 19, 13 channel 21 |
-| EXIF-inferred single-channel | 15 photos | One donor, channel inferred from camera timestamps |
-| Multi-channel comparison | 34 photos | 2-6 tubes per photo, 75 tubes total |
-| Unclassified | 12 photos | No protocol label available |
+| Category | Count · Description |
+|---|---|
+| Labeled single-channel | 40 photos<br>13 control, 14 channel 19, 13 channel 21 |
+| EXIF-inferred single-channel | 15 photos<br>One donor, channel inferred from camera timestamps |
+| Multi-channel comparison | 34 photos<br>2-6 tubes per photo, 75 tubes total |
+| Unclassified | 12 photos<br>No protocol label available |
 
 The categories add up to 101 photographs. The CV report counts the same photographs as 67 single-channel and 34 multi-tube, so the single-channel figure depends on whether EXIF-inferred photos are included.
 <!-- /excerpt -->
@@ -169,16 +193,16 @@ Three kinds of reader score the <!--n:photos-->101<!--/n--> photographs. None of
 
 ### Analysis providers (as listed in the previous README)
 
-| Provider | Model | Analysis type | Status |
-|---|---|---|---|
-| ASRP Science-LLM | SAM-2 + SigLIP2 + DINOv2 | Computer Vision + ML | Complete |
-| Claude Opus 4.6 | Multimodal | LLM Vision | Complete |
-| Gemini 2.5 Flash | Google | LLM Vision | Complete (p=0.027) |
-| GPT-5 | OpenAI | LLM Vision | Complete |
-| Perplexity | Perplexity | LLM Vision | Complete |
-| DINOv2 Linear Probe | Meta | Computer Vision | Complete (p=0.15) |
-| BiomedCLIP | Specialized Medical | Medical CV | Chance level (36.8%) |
-| MedSigLIP | Specialized Medical | Medical CV | Out-of-distribution |
+| Provider | Model · Analysis type · Status |
+|---|---|
+| ASRP Science-LLM | SAM-2 + SigLIP2 + DINOv2<br>Computer Vision + ML<br>*Status:* Complete |
+| Claude Opus 4.6 | Multimodal<br>LLM Vision<br>*Status:* Complete |
+| Gemini 2.5 Flash | Google<br>LLM Vision<br>*Status:* Complete (p=0.027) |
+| GPT-5 | OpenAI<br>LLM Vision<br>*Status:* Complete |
+| Perplexity | Perplexity<br>LLM Vision<br>*Status:* Complete |
+| DINOv2 Linear Probe | Meta<br>Computer Vision<br>*Status:* Complete (p=0.15) |
+| BiomedCLIP | Specialized Medical<br>Medical CV<br>*Status:* Chance level (36.8%) |
+| MedSigLIP | Specialized Medical<br>Medical CV<br>*Status:* Out-of-distribution |
 
 The previous README counted "8 LLM + CV models" as providers. The blinded comparison actually used <!--n:blinded_providers-->4<!--/n--> provider families in <!--n:blinded_runs-->10<!--/n--> runs (see [Results](guide/RESULTS.md)); the status column records that a run finished, not that its result is a finding.
 
@@ -192,14 +216,14 @@ Blinded prompts hide the channel names and the experiment context, and the verdi
 <!-- excerpt METHODS 1 stop=^###.Analysis.pipeline -->
 ### All reports
 
-| # | Report | Date | Status | Direct link |
-|---|---|---|---|---|
-| 1 | Experiment Protocol | 2026-02 | Complete | [EN](original_research/reports/experiment_protocol_en.md) \| [RU](original_research/reports/experiment_protocol_ru.md) |
-| 2 | Multi-AI Image Analysis | 2026-02-25 | Complete | [EN](original_research/reports/2026-02-25_ai-analysis/report_en.md) \| [RU](original_research/reports/2026-02-25_ai-analysis/report_ru.md) |
-| 3 | LLM Vision Clot Analysis | 2026-02-26 | Complete | [EN](original_research/reports/2026-02-26_llm-vision-analysis/report_en.md) \| [RU](original_research/reports/2026-02-26_llm-vision-analysis/report_ru.md) |
-| 4 | Comparative LLM Analysis | 2026-03-12 | Complete | [EN](original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md) \| [RU](original_research/reports/2026-03-12_comparative-llm-analysis/report_ru.md) |
-| 5 | CV/ML Analysis | 2026-03-14 | Complete | [EN](original_research/reports/2026-03-14_cv-ml-analysis/report_en.md) \| [RU](original_research/reports/2026-03-14_cv-ml-analysis/report_ru.md) |
-| 6 | Biochemical Analysis Integration | In Progress | In Production | [Issue #5](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/5) |
+| # | Report · Date · Status · Direct link |
+|---|---|
+| 1 | Experiment Protocol<br>2026-02<br>*Status:* Complete<br>*Direct link:* [EN](original_research/reports/experiment_protocol_en.md) \| [RU](original_research/reports/experiment_protocol_ru.md) |
+| 2 | Multi-AI Image Analysis<br>2026-02-25<br>*Status:* Complete<br>*Direct link:* [EN](original_research/reports/2026-02-25_ai-analysis/report_en.md) \| [RU](original_research/reports/2026-02-25_ai-analysis/report_ru.md) |
+| 3 | LLM Vision Clot Analysis<br>2026-02-26<br>*Status:* Complete<br>*Direct link:* [EN](original_research/reports/2026-02-26_llm-vision-analysis/report_en.md) \| [RU](original_research/reports/2026-02-26_llm-vision-analysis/report_ru.md) |
+| 4 | Comparative LLM Analysis<br>2026-03-12<br>*Status:* Complete<br>*Direct link:* [EN](original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md) \| [RU](original_research/reports/2026-03-12_comparative-llm-analysis/report_ru.md) |
+| 5 | CV/ML Analysis<br>2026-03-14<br>*Status:* Complete<br>*Direct link:* [EN](original_research/reports/2026-03-14_cv-ml-analysis/report_en.md) \| [RU](original_research/reports/2026-03-14_cv-ml-analysis/report_ru.md) |
+| 6 | Biochemical Analysis Integration<br>In Progress<br>*Status:* In Production<br>*Direct link:* [Issue #5](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/5) |
 
 Report 6 has no report file: the repository holds no biochemical data (see [Evidence](guide/EVIDENCE.md)).
 <!-- /excerpt -->
@@ -213,17 +237,23 @@ Full page: [Analysis methods](guide/METHODS.md)
 
 <!-- excerpt RESULTS 1 -->
 <div align="center">
-<a href="guide/assets/diagrams/blinded-results.en.svg"><img src="guide/assets/diagrams/blinded-results.en.svg" width="100%" alt="Horizontal bars of the share of blinded verdicts naming channel 19: Gemini 57.9 percent in one run, Perplexity 36.4, Groq 33.3, GPT-5 23.6, with a chance line at 33.3 percent"></a>
+<a href="guide/assets/diagrams/blinded-results.en.svg"><picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/blinded-results-mobile.en.svg"><img src="guide/assets/diagrams/blinded-results.en.svg" width="100%" alt="Horizontal bars of the share of blinded verdicts naming channel 19: Gemini 57.9 percent in one run, Perplexity 36.4, Groq 33.3, GPT-5 23.6, with a chance line at 33.3 percent"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Horizontal bars, share of blinded verdicts that named channel 19 as the most coagulated sample, with a chance line at 33.3 percent. Gemini 57.9 percent over 19 verdicts, one run (above chance, one run). Perplexity 36.4 percent over 33, Groq 33.3 over 57, GPT-5 23.6 over 55 (at or below chance). Counts are recomputed from the raw results files.
+
+</details>
 </div>
 
 The blinded verdicts were recounted from the raw `results.json` files by `tools/facts.py`; the totals equal the report's aggregate table.
 
-| Provider | Runs | Verdicts | Channel 19 | Control | Channel 21 | Channel 19 share |
-|---|---:|---:|---:|---:|---:|---:|
-| Gemini 2.5 flash-lite | <!--n:gemini_runs-->1<!--/n--> | <!--n:gemini_n-->19<!--/n--> | <!--n:gemini_ch19-->11<!--/n--> | <!--n:gemini_ctrl-->5<!--/n--> | <!--n:gemini_ch21-->3<!--/n--> | <!--n:gemini_pct-->57.9<!--/n-->% |
-| Perplexity sonar-pro | <!--n:perplexity_runs-->3<!--/n--> | <!--n:perplexity_n-->33<!--/n--> | <!--n:perplexity_ch19-->12<!--/n--> | <!--n:perplexity_ctrl-->8<!--/n--> | <!--n:perplexity_ch21-->13<!--/n--> | <!--n:perplexity_pct-->36.4<!--/n-->% |
-| Groq Llama 4 Scout | <!--n:groq_runs-->3<!--/n--> | <!--n:groq_n-->57<!--/n--> | <!--n:groq_ch19-->19<!--/n--> | <!--n:groq_ctrl-->26<!--/n--> | <!--n:groq_ch21-->12<!--/n--> | <!--n:groq_pct-->33.3<!--/n-->% |
-| GPT-5 | <!--n:openai_runs-->3<!--/n--> | <!--n:openai_n-->55<!--/n--> | <!--n:openai_ch19-->13<!--/n--> | <!--n:openai_ctrl-->13<!--/n--> | <!--n:openai_ch21-->29<!--/n--> | <!--n:openai_pct-->23.6<!--/n-->% |
+| Provider | Runs · Verdicts · Channel 19 · Control · Channel 21 · Channel 19 share |
+|---|---|
+| Gemini 2.5 flash-lite | <!--n:gemini_runs-->1<!--/n--><br><!--n:gemini_n-->19<!--/n--><br>*Channel 19:* <!--n:gemini_ch19-->11<!--/n--><br>*Control:* <!--n:gemini_ctrl-->5<!--/n--><br>*Channel 21:* <!--n:gemini_ch21-->3<!--/n--><br>*Channel 19 share:* <!--n:gemini_pct-->57.9<!--/n-->% |
+| Perplexity sonar-pro | <!--n:perplexity_runs-->3<!--/n--><br><!--n:perplexity_n-->33<!--/n--><br>*Channel 19:* <!--n:perplexity_ch19-->12<!--/n--><br>*Control:* <!--n:perplexity_ctrl-->8<!--/n--><br>*Channel 21:* <!--n:perplexity_ch21-->13<!--/n--><br>*Channel 19 share:* <!--n:perplexity_pct-->36.4<!--/n-->% |
+| Groq Llama 4 Scout | <!--n:groq_runs-->3<!--/n--><br><!--n:groq_n-->57<!--/n--><br>*Channel 19:* <!--n:groq_ch19-->19<!--/n--><br>*Control:* <!--n:groq_ctrl-->26<!--/n--><br>*Channel 21:* <!--n:groq_ch21-->12<!--/n--><br>*Channel 19 share:* <!--n:groq_pct-->33.3<!--/n-->% |
+| GPT-5 | <!--n:openai_runs-->3<!--/n--><br><!--n:openai_n-->55<!--/n--><br>*Channel 19:* <!--n:openai_ch19-->13<!--/n--><br>*Control:* <!--n:openai_ctrl-->13<!--/n--><br>*Channel 21:* <!--n:openai_ch21-->29<!--/n--><br>*Channel 19 share:* <!--n:openai_pct-->23.6<!--/n-->% |
 
 What to take from it:
 
@@ -243,7 +273,13 @@ Full page: [Results](guide/RESULTS.md) (the tables of the previous README are ke
 
 <!-- excerpt EVIDENCE 0 -->
 <div align="center">
-<a href="guide/assets/diagrams/claimed-vs-shown.en.svg"><img src="guide/assets/diagrams/claimed-vs-shown.en.svg" width="100%" alt="Six rows: effect (hypothesis supported claimed, suggestive but inconclusive shown, partly), significance (p 0.027 claimed significant, one run with letter B always channel 19 shown, weak), clot counts (minus 37 and 42 percent claimed, detector rejected by the repository's own report), biochemistry (fibrinogen claimed, no data, not in repo), patent (technology protected claimed, application filed, claimed only), paper (planned April-May 2026, no manuscript, planned)"></a>
+<a href="guide/assets/diagrams/claimed-vs-shown.en.svg"><picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/claimed-vs-shown-mobile.en.svg"><img src="guide/assets/diagrams/claimed-vs-shown.en.svg" width="100%" alt="Six rows: effect (hypothesis supported claimed, suggestive but inconclusive shown, partly), significance (p 0.027 claimed significant, one run with letter B always channel 19 shown, weak), clot counts (minus 37 and 42 percent claimed, detector rejected by the repository's own report), biochemistry (fibrinogen claimed, no data, not in repo), patent (technology protected claimed, application filed, claimed only), paper (planned April-May 2026, no manuscript, planned)"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Six rows, left to right: topic, what the texts say, what the data and code show, and a state word. Effect on clotting: README says hypothesis validated; reports call the best CV result suggestive but inconclusive, p 0.1462 (partly). Significance: README lists p = 0.027 as significant; one run of 19 verdicts, exact one-sided p 0.024, position confounded with channel (weak). Clot counts: -37 and -42 percent in the README; the CV detector behind them has over 95 percent false positives per the repo's own report (rejected). Biochemistry: fibrinogen r = 0.72 reported, no data (not in repo). Patent: README says technology protected; it is an application (claimed only). Publication: planned April-May 2026, no manuscript (planned).
+
+</details>
 </div>
 
 The verdict in one paragraph: this is a **pilot with a real dataset** (<!--n:photos-->101<!--/n--> photographs from <!--n:donors-->7<!--/n--> donors, kept, counted and consistent) and **weak, mostly negative, analysis of it**. The strongest single number is one blinded Gemini run (<!--n:gemini_ch19-->11<!--/n--> of <!--n:triplets-->19<!--/n--> triplets) that cannot be separated from a position preference; the computer-vision results are at or below chance; and the README and the issue documents state the effect more strongly than the reports under them. Nothing here shows that the field affects coagulation, and nothing shows that it does not: the experiment never measured clotting. Every row below carries the file (and line) that supports it.
@@ -260,7 +296,13 @@ Full page: [Evidence](guide/EVIDENCE.md)
 The study is described as the first biological test of hyperbolic-field emitters covered by a patent **application**: KZ 2025/1095.1, "Fractal Biomedical System" (FBHFS). An application is an IP claim. It is not a granted patent, and it is not validation of the method or of this study's results. The previous README said that the research "uses technology protected by patent"; the patent repository and the programme table in the same README give the status as "Filed". The repository does not name the applicants; an application is not a granted patent.
 
 <div align="center">
-<a href="guide/assets/diagrams/redraw-patent.en.svg"><img src="guide/assets/diagrams/redraw-patent.en.svg" width="100%" alt="Patent application KZ 2025/1095.1 (not a granted patent) and the three studies that use the emitters"></a>
+<a href="guide/assets/diagrams/redraw-patent.en.svg"><picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/redraw-patent-mobile.en.svg"><img src="guide/assets/diagrams/redraw-patent.en.svg" width="100%" alt="Patent application KZ 2025/1095.1 (not a granted patent) and the three studies that use the emitters"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Flow chart. KZ 2025/1095.1, Fractal FBHFS patent, 14 March 2025 (an application, not a granted patent), protects (claimed) the hyperbolic field emitters, which are used in three studies: Blood Plasma Study, DAAT Crystal Study and Agricultural Study.
+
+</details>
 
 Original figure: <a href="original_research/charts/mermaid/root_2.png"><code>original_research/charts/mermaid/root_2.png</code></a>
 </div>
@@ -277,15 +319,15 @@ The study does not publish any emitter specification, so it cannot serve as evid
 <!-- excerpt PUBLICATIONS 1 -->
 The README states that the study was preregistered on OSF before data collection (the text of the registration is in [`OSF_PREREGISTRATION.md`](OSF_PREREGISTRATION.md)).
 
-| Parameter | Value |
-|---|---|
-| OSF Project | [osf.io/8q42f](https://osf.io/8q42f) |
-| DOI | [10.17605/OSF.IO/GWA9E](https://doi.org/10.17605/OSF.IO/GWA9E) |
-| Date | January 25, 2026 |
-| Type | OSF Preregistration |
-| Title | Chrono-Regulatory and Biochronal Therapeutics: A Framework for Temporal Regulation in Human Physiology |
-| Contributors (README) | Ovseannicova, Banchenko, Kapustin, Savelyev, an external plasma specialist, et al. |
-| Preregistered design | Mixed design, 5-10 donors, 30-60 aliquots; primary outcomes clot-formation time and degradation rate; data analysts blinded |
+*Parameter · Value*
+
+- OSF Project<br>[osf.io/8q42f](https://osf.io/8q42f)
+- DOI<br>[10.17605/OSF.IO/GWA9E](https://doi.org/10.17605/OSF.IO/GWA9E)
+- Date<br>January 25, 2026
+- Type<br>OSF Preregistration
+- Title<br>Chrono-Regulatory and Biochronal Therapeutics: A Framework for Temporal Regulation in Human Physiology
+- Contributors (README)<br>Ovseannicova, Banchenko, Kapustin, Savelyev, an external plasma specialist, et al.
+- Preregistered design<br>Mixed design, 5-10 donors, 30-60 aliquots; primary outcomes clot-formation time and degradation rate; data analysts blinded
 
 Two cautions. The registration is dated 25 January 2026, while at least one donor log in the repository predates it, so "before data collection" does not hold for that donor. And the registered primary outcomes (clot-formation time, degradation rate) were not measured; the photographs stand in for them (see [Evidence](guide/EVIDENCE.md)). The registration title is a general theme, not "plasma"; the repository never cites a published article under that title.
 
@@ -302,19 +344,19 @@ Full page: [Patent, preregistration, publication](guide/PUBLICATIONS.md)
 <!-- excerpt ECOSYSTEM 0 -->
 ### Leadership
 
-| # | Name | Role | Responsibilities | Email |
-|---|---|---|---|---|
-| 1 | OVSEANNICOVA VALERIA ALEXANDROVNA | CBE (Chief Biomedical Engineer) / Director of Biomedical Research Department; Chief Researcher & Head of Experimental Work; Technology Co-Author | Author of the experimental program and methodology; research infrastructure and hardware development; full-cycle research; hyperbolic field physics | [valeriaovseannicova@asrp.tech](mailto:valeriaovseannicova@asrp.tech) |
-| 2 | BANCHENKO DENIS YURIEVICH | CEO ASRP / Program Director; Technology Co-Author | Hyperbolic field physics; excitation systems; lensing & focusing; control software | [info@asrp.tech](mailto:info@asrp.tech) |
-| 3 | KAPUSTIN MYKHAILO MYKHALOVICH | CTO (Chief Technology Officer) / Director of IT & AI Department; Technology Co-Author | IT/AI infrastructure; data systems; technical platform; control systems | [mykhailokapustin@asrp.tech](mailto:mykhailokapustin@asrp.tech) |
-| 4 | ZMIENKO KYRYL | Chief AI Engineer | Neural network analysis; multi-LLM coordination; specialized vision models | [kyrylzmiienko@asrp.tech](mailto:kyrylzmiienko@asrp.tech) |
-| 5 | OVSYANNIKOV ALEXANDR | Head Hardware Engineer; Technology Engineer | Electrical and power systems; hyperbolic emitter excitation; power components design | [alexandrovsyannikov@asrp.tech](mailto:alexandrovsyannikov@asrp.tech) |
+| # | Name · Role · Responsibilities · Email |
+|---|---|
+| 1 | OVSEANNICOVA VALERIA ALEXANDROVNA<br>CBE (Chief Biomedical Engineer) / Director of Biomedical Research Department; Chief Researcher & Head of Experimental Work; Technology Co-Author<br>*Responsibilities:* Author of the experimental program and methodology; research infrastructure and hardware development; full-cycle research; hyperbolic field physics<br>*Email:* [valeriaovseannicova@asrp.tech](mailto:valeriaovseannicova@asrp.tech) |
+| 2 | BANCHENKO DENIS YURIEVICH<br>CEO ASRP / Program Director; Technology Co-Author<br>*Responsibilities:* Hyperbolic field physics; excitation systems; lensing & focusing; control software<br>*Email:* [info@asrp.tech](mailto:info@asrp.tech) |
+| 3 | KAPUSTIN MYKHAILO MYKHALOVICH<br>CTO (Chief Technology Officer) / Director of IT & AI Department; Technology Co-Author<br>*Responsibilities:* IT/AI infrastructure; data systems; technical platform; control systems<br>*Email:* [mykhailokapustin@asrp.tech](mailto:mykhailokapustin@asrp.tech) |
+| 4 | ZMIENKO KYRYL<br>Chief AI Engineer<br>*Responsibilities:* Neural network analysis; multi-LLM coordination; specialized vision models<br>*Email:* [kyrylzmiienko@asrp.tech](mailto:kyrylzmiienko@asrp.tech) |
+| 5 | OVSYANNIKOV ALEXANDR<br>Head Hardware Engineer; Technology Engineer<br>*Responsibilities:* Electrical and power systems; hyperbolic emitter excitation; power components design<br>*Email:* [alexandrovsyannikov@asrp.tech](mailto:alexandrovsyannikov@asrp.tech) |
 
 ### Collaborators
 
-| Name | Organization | Role | Email |
-|---|---|---|---|
-| SAVELYEV IVAN | ASRP.science | Science Director / Editor-in-Chief | not reproduced (privacy) |
+| Name | Organization · Role · Email |
+|---|---|
+| SAVELYEV IVAN | ASRP.science<br>Science Director / Editor-in-Chief<br>*Email:* not reproduced (privacy) |
 
 A second collaborator, an independent blood plasma specialist of an external laboratory, is credited in the previous README for blood collection and centrifugation. Name and personal contact are deliberately not repeated here (see [Ethics and contact](guide/ETHICS.md)); the person is reached via ASRP.
 
@@ -327,17 +369,17 @@ Roles are as stated in the previous README. The repository also records one GitH
 ## Active issues
 
 <!-- excerpt ECOSYSTEM 1 -->
-| Issue # | Title | Status | Priority | Assignees |
-|---|---|---|---|---|
-| [#9](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/9) | PATENT APPLICATION: FRACTAL BIOMEDICAL (KZ 2025/1095.1) | Open | Critical | Valeria Ovseannicova, Denis Banchenko, Mykhailo Kapustin |
-| [#8](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/8) | PEER REVIEW PUBLICATION PREPARATION | Open | High | Ivan Savelyev |
-| [#7](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/7) | BLIND ANALYSIS PROTOCOL | Open | Medium | Kyryl Zmiienko |
-| [#6](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/6) | TIME-LAPSE PHOTOGRAPHY SYSTEM | Open | Medium | Valeria Ovseannicova, Kyryl Zmiienko |
-| [#5](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/5) | BIOCHEMICAL ANALYSIS INTEGRATION | Open | Medium | Valeria Ovseannicova |
-| [#4](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/4) | EXPAND DONOR BASE TO 30 PARTICIPANTS | Open | Low | Valeria Ovseannicova |
-| [#3](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/3) | BLOOD PLASMA PROTOCOL | Open | Low | Valeria Ovseannicova |
-| [#2](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/2) | ASRP HYPERBOLIC FIELD RESEARCH PROGRAM 2026-2027: MASTER HUB | Open | Low | Denis Banchenko |
-| [#1](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/1) | HYPERBOLIC FIELD BLOOD PLASMA COAGULATION STUDY PROTOCOL | Open | Low | Valeria Ovseannicova |
+| Issue # | Title · Status · Priority · Assignees |
+|---|---|
+| [#9](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/9) | PATENT APPLICATION: FRACTAL BIOMEDICAL (KZ 2025/1095.1)<br>Open<br>*Priority:* Critical<br>*Assignees:* Valeria Ovseannicova, Denis Banchenko, Mykhailo Kapustin |
+| [#8](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/8) | PEER REVIEW PUBLICATION PREPARATION<br>Open<br>*Priority:* High<br>*Assignees:* Ivan Savelyev |
+| [#7](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/7) | BLIND ANALYSIS PROTOCOL<br>Open<br>*Priority:* Medium<br>*Assignees:* Kyryl Zmiienko |
+| [#6](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/6) | TIME-LAPSE PHOTOGRAPHY SYSTEM<br>Open<br>*Priority:* Medium<br>*Assignees:* Valeria Ovseannicova, Kyryl Zmiienko |
+| [#5](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/5) | BIOCHEMICAL ANALYSIS INTEGRATION<br>Open<br>*Priority:* Medium<br>*Assignees:* Valeria Ovseannicova |
+| [#4](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/4) | EXPAND DONOR BASE TO 30 PARTICIPANTS<br>Open<br>*Priority:* Low<br>*Assignees:* Valeria Ovseannicova |
+| [#3](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/3) | BLOOD PLASMA PROTOCOL<br>Open<br>*Priority:* Low<br>*Assignees:* Valeria Ovseannicova |
+| [#2](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/2) | ASRP HYPERBOLIC FIELD RESEARCH PROGRAM 2026-2027: MASTER HUB<br>Open<br>*Priority:* Low<br>*Assignees:* Denis Banchenko |
+| [#1](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study/issues/1) | HYPERBOLIC FIELD BLOOD PLASMA COAGULATION STUDY PROTOCOL<br>Open<br>*Priority:* Low<br>*Assignees:* Valeria Ovseannicova |
 
 The table lists <!--n:issues_listed-->9<!--/n--> issues. Issue documents exist in the repository for 1, 2, 3, 5, 6 and 8 only (<!--n:issue_docs-->6<!--/n--> files under `ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/`); issues 4, 7 and 9 exist only as table rows, so the list cannot be checked against GitHub from here.
 <!-- /excerpt -->
@@ -352,21 +394,21 @@ The table lists <!--n:issues_listed-->9<!--/n--> issues. Issue documents exist i
 
 The previous README states that all repositories below use hyperbolic field emitters covered by the patent application KZ 2025/1095.1 (an application, not a granted patent; see [Publications, patent, preregistration](guide/PUBLICATIONS.md)).
 
-| # | Repository | Direct link | Research focus | Status |
-|---|---|---|---|---|
-| 1 | Blood Plasma Study | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study) | Blood coagulation | Active |
-| 2 | DAAT Crystal Study | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study) | Human-crystal interaction | Active |
-| 3 | Agricultural Study | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study) | Plant & fungi growth | Growing |
-| 4 | Emitter Programs | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Emitter_Programs) | Emitter control software | Development |
-| 5 | Saccharomyces cerevisiae Study | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_SaccharomycesCerevisiae_Study) | Yeast cell division dynamics: companion study, shared CH17/19/21 | Active |
+| # | Repository · Direct link · Research focus · Status |
+|---|---|
+| 1 | Blood Plasma Study<br>[View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study)<br>*Research focus:* Blood coagulation<br>*Status:* Active |
+| 2 | DAAT Crystal Study<br>[View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study)<br>*Research focus:* Human-crystal interaction<br>*Status:* Active |
+| 3 | Agricultural Study<br>[View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study)<br>*Research focus:* Plant & fungi growth<br>*Status:* Growing |
+| 4 | Emitter Programs<br>[View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Emitter_Programs)<br>*Research focus:* Emitter control software<br>*Status:* Development |
+| 5 | Saccharomyces cerevisiae Study<br>[View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_SaccharomycesCerevisiae_Study)<br>*Research focus:* Yeast cell division dynamics: companion study, shared CH17/19/21<br>*Status:* Active |
 
 The studies are siblings; no code or data from one is imported into another. The emitter control software of repository 4 is not part of this repository.
 
 ### Patent repositories
 
-| # | Repository | Direct link | Patent | Status |
-|---|---|---|---|---|
-| 1 | Fractal FBHFS Patent | [View](https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent) | KZ 2025/1095.1 | Filed |
+| # | Repository · Direct link · Patent · Status |
+|---|---|
+| 1 | Fractal FBHFS Patent<br>[View](https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent)<br>*Patent:* KZ 2025/1095.1<br>*Status:* Filed |
 
 The data and code of this study were imported from an earlier working repository (`HyperbolicField-BloodPlasma-Study`).
 <!-- /excerpt -->
@@ -381,16 +423,16 @@ Full page: [Team, issues, ecosystem](guide/ECOSYSTEM.md)
 <!-- excerpt NAVIGATION 0 stop=^###.Quick.links -->
 Where to start depends on the question:
 
-| If you want | Read |
-|---|---|
-| What the study is and how it was run | [The study](guide/STUDY.md), then `original_research/reports/experiment_protocol_en.md` |
-| Whether the claims hold | [Evidence](guide/EVIDENCE.md), each row with its source path |
-| The numbers as reported, and how to read them | [Results](guide/RESULTS.md) |
-| Every chart and diagram, with its folder | [Figures gallery](guide/FIGURES.md) |
-| The photographs and counts | [Data and photographs](guide/DATA.md), then `original_research/data/` |
-| The analysis code and the four dated reports | [Analysis methods](guide/METHODS.md), then `original_research/scripts/` and `original_research/reports/` |
-| Patent, registration, paper | [Publications, patent, preregistration](guide/PUBLICATIONS.md) |
-| What is unresolved | [Open questions](guide/OPEN.md) |
+*If you want · Read*
+
+- What the study is and how it was run<br>[The study](guide/STUDY.md), then `original_research/reports/experiment_protocol_en.md`
+- Whether the claims hold<br>[Evidence](guide/EVIDENCE.md), each row with its source path
+- The numbers as reported, and how to read them<br>[Results](guide/RESULTS.md)
+- Every chart and diagram, with its folder<br>[Figures gallery](guide/FIGURES.md)
+- The photographs and counts<br>[Data and photographs](guide/DATA.md), then `original_research/data/`
+- The analysis code and the four dated reports<br>[Analysis methods](guide/METHODS.md), then `original_research/scripts/` and `original_research/reports/`
+- Patent, registration, paper<br>[Publications, patent, preregistration](guide/PUBLICATIONS.md)
+- What is unresolved<br>[Open questions](guide/OPEN.md)
 
 The repository has three parts. `original_research/` holds everything the experiment produced (data, code, results, reports, charts). `ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/` is a mirror of the programme hub: the programme README and the issue documents. It is not byte-identical to the root README (a divergent copy, <!--n:mirror_files-->47<!--/n--> files), so the root and the mirror can disagree. `OSF_PREREGISTRATION.md` holds the registration text. The front page and `guide/` were added on 2026-11-19; no existing file was moved, changed or deleted, and the previous README is kept byte for byte in [`archive/`](archive/README_2026-11-19_pre-showcase.md).
 
@@ -450,12 +492,12 @@ The study works with blood plasma from human donors. The repository holds per-do
 
 ### Data classification
 
-| Level | Access | Marking | Description |
-|---|---|---|---|
-| PUBLIC | Open | GREEN | General information |
-| RESEARCH | Team Only | YELLOW | Research data |
-| RESTRICTED | Core Team | RED | Sensitive analysis |
-| INTERNAL | Director Only | BLACK | Director-level review only |
+| Level | Access · Marking · Description |
+|---|---|
+| PUBLIC | Open<br>GREEN<br>*Description:* General information |
+| RESEARCH | Team Only<br>YELLOW<br>*Description:* Research data |
+| RESTRICTED | Core Team<br>RED<br>*Description:* Sensitive analysis |
+| INTERNAL | Director Only<br>BLACK<br>*Description:* Director-level review only |
 
 The per-donor material (`original_research/data/`) should be treated as RESTRICTED. The repository is public, so what it holds is visible to every reader. A review of the donor logs, the PDFs and the per-photo data is needed, and the git history needs a check as well; this restructuring did not change or remove any data file.
 <!-- /excerpt -->
@@ -470,23 +512,23 @@ Full page: [Ethics, support, contact](guide/ETHICS.md)
 <!-- excerpt ETHICS 1 -->
 ### Corporate contact
 
-| Field | Value |
-|---|---|
-| Organization | ТОО "Перспективные Научно-Исследовательские Разработки" / Advanced Scientific Research Projects LLP |
-| Country | Republic of Kazakhstan |
-| Website | [asrp.tech](https://asrp.tech) |
-| Email | info@asrp.tech |
+*Field · Value*
+
+- Organization<br>ТОО "Перспективные Научно-Исследовательские Разработки" / Advanced Scientific Research Projects LLP
+- Country<br>Republic of Kazakhstan
+- Website<br>[asrp.tech](https://asrp.tech)
+- Email<br>info@asrp.tech
 
 ### Team contacts
 
-| Name | Email | Role |
-|---|---|---|
-| Valeria Ovseannicova | [valeriaovseannicova@asrp.tech](mailto:valeriaovseannicova@asrp.tech) | CBE / Director of Biomedical Research Department, Chief Researcher & Head of Experimental Work |
-| Denis Banchenko | [info@asrp.tech](mailto:info@asrp.tech) | CEO / Program Director |
-| Mykhailo Kapustin | [mykhailokapustin@asrp.tech](mailto:mykhailokapustin@asrp.tech) | CTO / IT & AI |
-| Kyryl Zmiienko | [kyrylzmiienko@asrp.tech](mailto:kyrylzmiienko@asrp.tech) | Chief AI Engineer |
-| Ivan Savelyev | not reproduced (privacy) | Science Director / ASRP.science |
-| Alexandr Ovsyannikov | [alexandrovsyannikov@asrp.tech](mailto:alexandrovsyannikov@asrp.tech) | Head Hardware Engineer |
+*Name · Email · Role*
+
+- Valeria Ovseannicova<br>[valeriaovseannicova@asrp.tech](mailto:valeriaovseannicova@asrp.tech)<br>CBE / Director of Biomedical Research Department, Chief Researcher & Head of Experimental Work
+- Denis Banchenko<br>[info@asrp.tech](mailto:info@asrp.tech)<br>CEO / Program Director
+- Mykhailo Kapustin<br>[mykhailokapustin@asrp.tech](mailto:mykhailokapustin@asrp.tech)<br>CTO / IT & AI
+- Kyryl Zmiienko<br>[kyrylzmiienko@asrp.tech](mailto:kyrylzmiienko@asrp.tech)<br>Chief AI Engineer
+- Ivan Savelyev<br>not reproduced (privacy)<br>Science Director / ASRP.science
+- Alexandr Ovsyannikov<br>[alexandrovsyannikov@asrp.tech](mailto:alexandrovsyannikov@asrp.tech)<br>Head Hardware Engineer
 
 All addresses above are company-domain addresses. The external collaborator is reached via ASRP.
 <!-- /excerpt -->

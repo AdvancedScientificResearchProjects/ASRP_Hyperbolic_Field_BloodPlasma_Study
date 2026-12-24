@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 1049" width="400" height="1049" role="img" aria-labelledby="t d">
+<title id="t">Research programme structure</title>
+<desc id="d">Tree. ASRP Hyperbolic Field Research Program 2026-2027 has four branches. Blood Plasma Study: coagulation analysis, time-lapse imaging (planned), biochemical analysis (not in repo). DAAT Crystal Study: human-crystal interaction. Agricultural Study: plant growth, fungi cultivation. Emitter Programs: control software, AI algorithms.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='400' height='1049' rx='18' fill='url(#bg)'/>
+
+<text x='20' y='32' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1.5'>REDRAWN FIGURE</text>
+<text x='20' y='67' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Research programme</text>
+<text x='20' y='96' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>structure</text>
+<text x='20' y='120' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Programme issue 2 (mirror folder)</text>
+<rect x='20' y='144' width='360' height='68' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='200.0' y='175.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>ASRP Hyperbolic Field Research Program</text>
+<text x='200.0' y='197.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>2026-2027</text>
+<rect x='50' y='228' width='330' height='46' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='215.0' y='259.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Blood Plasma Study</text>
+<rect x='80' y='286' width='300' height='46' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='230.0' y='317.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Coagulation analysis</text>
+<rect x='80' y='342' width='300' height='67' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='230.0' y='373.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Time-lapse imaging</text>
+<path d='M193.5,382.9 L199.5,388.9 L193.5,395.0 L187.4,388.9 Z' fill='none' stroke='#a78bfa' stroke-width='1.6'/><text x='205.4' y='394.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='800'>PLANNED</text>
+<rect x='80' y='419' width='300' height='67' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='230.0' y='450.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Biochemical analysis</text>
+<path d='M175.8,461.9 L183.9,470.0 M183.9,461.9 L175.8,470.0' stroke='#ffa657' stroke-width='2' stroke-linecap='round'/><text x='191.8' y='471.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='800'>NOT IN REPO</text>
+<path d='M60.0,274.0 L60.0,452.5' fill='none' stroke='#ffa657' stroke-width='2'/>
+<defs><marker id='mffa657' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#ffa657'/></marker></defs>
+<path d='M60.0,309.0 L77.0,309.0' fill='none' stroke='#ffa657' stroke-width='2' marker-end='url(#mffa657)'></path>
+<path d='M60.0,375.5 L77.0,375.5' fill='none' stroke='#ffa657' stroke-width='2' marker-end='url(#mffa657)'></path>
+<path d='M60.0,452.5 L77.0,452.5' fill='none' stroke='#ffa657' stroke-width='2' marker-end='url(#mffa657)'></path>
+<rect x='50' y='502' width='330' height='46' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='215.0' y='533.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>DAAT Crystal Study</text>
+<rect x='80' y='560' width='300' height='46' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='230.0' y='591.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Human-crystal interaction</text>
+<path d='M60.0,548.0 L60.0,583.0' fill='none' stroke='#4ecdc4' stroke-width='2'/>
+<defs><marker id='m4ecdc4' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#4ecdc4'/></marker></defs>
+<path d='M60.0,583.0 L77.0,583.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<rect x='50' y='622' width='330' height='46' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='215.0' y='653.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Agricultural Study</text>
+<rect x='80' y='680' width='300' height='46' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='230.0' y='711.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Plant growth</text>
+<rect x='80' y='736' width='300' height='46' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='230.0' y='767.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Fungi cultivation</text>
+<path d='M60.0,668.0 L60.0,759.0' fill='none' stroke='#34d399' stroke-width='2'/>
+<defs><marker id='m34d399' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#34d399'/></marker></defs>
+<path d='M60.0,703.0 L77.0,703.0' fill='none' stroke='#34d399' stroke-width='2' marker-end='url(#m34d399)'></path>
+<path d='M60.0,759.0 L77.0,759.0' fill='none' stroke='#34d399' stroke-width='2' marker-end='url(#m34d399)'></path>
+<rect x='50' y='798' width='330' height='46' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='215.0' y='829.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Emitter Programs</text>
+<rect x='80' y='856' width='300' height='46' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='230.0' y='887.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Control software</text>
+<rect x='80' y='912' width='300' height='46' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='230.0' y='943.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>AI algorithms</text>
+<path d='M60.0,844.0 L60.0,935.0' fill='none' stroke='#6f9bff' stroke-width='2'/>
+<defs><marker id='m6f9bff' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#6f9bff'/></marker></defs>
+<path d='M60.0,879.0 L77.0,879.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)'></path>
+<path d='M60.0,935.0 L77.0,935.0' fill='none' stroke='#6f9bff' stroke-width='2' marker-end='url(#m6f9bff)'></path>
+<path d='M30.0,212.0 L30.0,821.0' fill='none' stroke='#ffcf5c' stroke-width='2'/>
+<defs><marker id='mffcf5c' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#ffcf5c'/></marker></defs>
+<path d='M30.0,251.0 L47.0,251.0' fill='none' stroke='#ffcf5c' stroke-width='2' marker-end='url(#mffcf5c)'></path>
+<path d='M30.0,525.0 L47.0,525.0' fill='none' stroke='#ffcf5c' stroke-width='2' marker-end='url(#mffcf5c)'></path>
+<path d='M30.0,645.0 L47.0,645.0' fill='none' stroke='#ffcf5c' stroke-width='2' marker-end='url(#mffcf5c)'></path>
+<path d='M30.0,821.0 L47.0,821.0' fill='none' stroke='#ffcf5c' stroke-width='2' marker-end='url(#mffcf5c)'></path>
+<text x='20' y='991' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Status words follow guide/EVIDENCE.md: no</text>
+<text x='20' y='1010' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>biochemical data are in the repository and time-lapse</text>
+<text x='20' y='1029' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>is a planned system.</text>
+</svg>

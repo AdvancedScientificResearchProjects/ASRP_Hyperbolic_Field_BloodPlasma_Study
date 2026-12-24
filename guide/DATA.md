@@ -13,7 +13,13 @@
 The dataset is <!--n:photos-->101<!--/n--> photographs of plasma tubes from <!--n:donors-->7<!--/n--> donors, <!--n:pdfs-->11<!--/n--> scanned protocol PDFs, and per-donor logs. The counts were re-derived from the per-donor `analysis.json` files and the file tree (`tools/facts.py`) and agree with the figures of the research folder README. The raw material is sensitive (see [Ethics](ETHICS.md)): per-donor logs carry blood group and minute-level times, so this page gives aggregates only.
 
 <div align="center">
-<a href="assets/diagrams/units.en.svg"><img src="assets/diagrams/units.en.svg" width="100%" alt="Four boxes left to right: donors, the independent unit and fewer than ten; photographs, many per donor and not independent; blinded triplets from five donors; blinded runs, repeats of the same triplets by four providers"></a>
+<a href="assets/diagrams/units.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/units-mobile.en.svg"><img src="assets/diagrams/units.en.svg" width="100%" alt="Four boxes left to right: donors, the independent unit and fewer than ten; photographs, many per donor and not independent; blinded triplets from five donors; blinded runs, repeats of the same triplets by four providers"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Four boxes with arrows. 7 donors. 101 photographs, which are not independent, since one donor yields many. 19 blinded triplets (one photo per condition) drawn from 5 donors. Provider verdicts: Gemini 19, Perplexity 33, GPT-5 55 and Groq 57 over repeated runs of the same triplets, so they are repeats, not new data.
+
+</details>
 </div>
 
 ### Imaging specifications
@@ -34,12 +40,12 @@ The dataset is <!--n:photos-->101<!--/n--> photographs of plasma tubes from <!--
 
 The previous README listed these categories of the <!--n:photos-->101<!--/n--> photographs:
 
-| Category | Count | Description |
-|---|---|---|
-| Labeled single-channel | 40 photos | 13 control, 14 channel 19, 13 channel 21 |
-| EXIF-inferred single-channel | 15 photos | One donor, channel inferred from camera timestamps |
-| Multi-channel comparison | 34 photos | 2-6 tubes per photo, 75 tubes total |
-| Unclassified | 12 photos | No protocol label available |
+| Category | Count · Description |
+|---|---|
+| Labeled single-channel | 40 photos<br>13 control, 14 channel 19, 13 channel 21 |
+| EXIF-inferred single-channel | 15 photos<br>One donor, channel inferred from camera timestamps |
+| Multi-channel comparison | 34 photos<br>2-6 tubes per photo, 75 tubes total |
+| Unclassified | 12 photos<br>No protocol label available |
 
 The categories add up to 101 photographs. The CV report counts the same photographs as 67 single-channel and 34 multi-tube, so the single-channel figure depends on whether EXIF-inferred photos are included.
 
@@ -59,15 +65,15 @@ Browse all photographs (anonymous donor codes and counts):
 
 ### Data volume
 
-| Data type | Volume | Location |
-|---|---|---|
-| Total photos | <!--n:photos-->101<!--/n--> images | `original_research/data/patient-XX/photos/` |
-| PDF protocols | ~637 MB per the previous README (<!--n:pdfs-->11<!--/n--> files; <!--n:pdf_mb-->667<!--/n--> MB in decimal units, about 636 MiB) | `original_research/data/patient-XX/` |
-| Jupyter notebooks | <!--n:notebook_mb-->42.9<!--/n--> MB | `original_research/notebooks/` |
-| JSON analysis files | ~1.2 MB | `original_research/data/patient-XX/en/`, `original_research/processed/` |
-| LLM result files | <!--n:result_files-->47<!--/n--> files in <!--n:result_folders-->48<!--/n--> folders | `original_research/results/` |
-| Per-photo ML outputs | <!--n:ml_result_files-->102<!--/n--> files | `original_research/scripts/cv_analysis/ml_results/` |
-| Reports | <!--n:reports_dated-->4<!--/n--> dated reports plus the protocol | `original_research/reports/` |
+*Data type · Volume · Location*
+
+- Total photos<br><!--n:photos-->101<!--/n--> images<br>`original_research/data/patient-XX/photos/`
+- PDF protocols<br>~637 MB per the previous README (<!--n:pdfs-->11<!--/n--> files; <!--n:pdf_mb-->667<!--/n--> MB in decimal units, about 636 MiB)<br>`original_research/data/patient-XX/`
+- Jupyter notebooks<br><!--n:notebook_mb-->42.9<!--/n--> MB<br>`original_research/notebooks/`
+- JSON analysis files<br>~1.2 MB<br>`original_research/data/patient-XX/en/`, `original_research/processed/`
+- LLM result files<br><!--n:result_files-->47<!--/n--> files in <!--n:result_folders-->48<!--/n--> folders<br>`original_research/results/`
+- Per-photo ML outputs<br><!--n:ml_result_files-->102<!--/n--> files<br>`original_research/scripts/cv_analysis/ml_results/`
+- Reports<br><!--n:reports_dated-->4<!--/n--> dated reports plus the protocol<br>`original_research/reports/`
 
 The protocol PDFs (19.7 to 93.5 MB each) are ordinary Git blobs, not Git LFS; the working tree is about 1.8 GB. Folder layout: see [Navigation and structure](NAVIGATION.md).
 
@@ -76,13 +82,25 @@ The protocol PDFs (19.7 to 93.5 MB each) are ordinary Git blobs, not Git LFS; th
 Each figure below was a Mermaid PNG; it is redrawn with the same content and the original stays in the repository.
 
 <div align="center">
-<a href="assets/diagrams/redraw-data-photos.en.svg"><img src="assets/diagrams/redraw-data-photos.en.svg" width="100%" alt="Pie chart of 101 photographs by anonymous donor code, Patient 01 to 07"></a>
+<a href="assets/diagrams/redraw-data-photos.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/redraw-data-photos-mobile.en.svg"><img src="assets/diagrams/redraw-data-photos.en.svg" width="100%" alt="Pie chart of 101 photographs by anonymous donor code, Patient 01 to 07"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Pie chart of 101 photographs by anonymous donor code: Patient 01 13, 02 25, 03 16, 04 4, 05 10, 06 3, 07 30 photographs.
+
+</details>
 
 Original figure: <a href="../original_research/charts/mermaid/data_1.png"><code>original_research/charts/mermaid/data_1.png</code></a> · <a href="../ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/charts/mermaid/advdataretry_1.png"><code>ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/charts/mermaid/advdataretry_1.png</code></a>
 </div>
 
 <div align="center">
-<a href="assets/diagrams/redraw-data-dates.en.svg"><img src="assets/diagrams/redraw-data-dates.en.svg" width="100%" alt="Seven collection dates with photograph counts per donor code"></a>
+<a href="assets/diagrams/redraw-data-dates.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/redraw-data-dates-mobile.en.svg"><img src="assets/diagrams/redraw-data-dates.en.svg" width="100%" alt="Seven collection dates with photograph counts per donor code"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Seven boxes joined by arrows: Jan 24 P01 13 photographs, Jan 28 P02 25, Jan 29 P03 16, Jan 30 P04 4, Jan 31 P05 10, Feb 01 P06 3, Feb 07 P07 30.
+
+</details>
 
 Original figure: <a href="../original_research/charts/mermaid/data_4.png"><code>original_research/charts/mermaid/data_4.png</code></a> · <a href="../ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/charts/mermaid/advdata_2.png"><code>ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/charts/mermaid/advdata_2.png</code></a>
 </div>
