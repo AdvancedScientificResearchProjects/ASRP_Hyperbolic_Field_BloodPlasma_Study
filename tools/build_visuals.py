@@ -240,7 +240,7 @@ CLAIM = {
     "en": {
         "title": "What is claimed and what the repository shows",
         "desc": ("Six rows, left to right: topic, what the texts say, what the data and code show, and a state word. Effect on clotting: README says "
-                 "hypothesis validated; reports call the best CV result suggestive but inconclusive, p {dino_probe_p} (partly). Significance: README lists "
+                 "hypothesis supported; reports call the best CV result suggestive but inconclusive, p {dino_probe_p} (partly). Significance: README lists "
                  "p = 0.027 as significant; one run of {triplets} verdicts, exact one-sided p {gemini_p_exact}, position confounded with channel (weak). "
                  "Clot counts: -37 and -42 percent in the README; the CV detector behind them has over {cv_false_pos} percent false positives per the repo's own "
                  "report (rejected). Biochemistry: fibrinogen r = 0.72 reported, no data (not in repo). Patent: README says technology protected; "
