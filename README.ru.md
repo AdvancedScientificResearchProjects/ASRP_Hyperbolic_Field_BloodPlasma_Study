@@ -314,8 +314,8 @@ README сообщает, что исследование было предвар
 
 *Параметр · Значение*
 
-- Проект OSF<br>[osf.io/8q42f](https://osf.io/8q42f)<!-- /claim:s-blood-plasma-osf-project-8q42f -->
-- DOI<br><!-- claim:f-design-protocol-prereg-prereg-date-2026-01-25 -->[10.17605/OSF.IO/GWA9E](https://doi.org/10.17605/OSF.IO/GWA9E)<!-- /claim:f-design-protocol-prereg-prereg-date-2026-01-25 -->
+- Проект OSF<br>[osf.io/8q42f](https://osf.io/8q42f)<!-- /claim:f-design-protocol-prereg-prereg-date-2026-01-25 -->
+- DOI<br><!-- claim:s-blood-plasma-osf-doi-gwa9e -->[10.17605/OSF.IO/GWA9E](https://doi.org/10.17605/OSF.IO/GWA9E)<!-- /claim:s-blood-plasma-osf-doi-gwa9e -->
 - Дата<br>25 января 2026<!-- /claim:s-blood-plasma-prereg-date -->
 - Тип<br>Предварительная регистрация OSF
 - Название<br>Хроно-регуляторная и биохрональная терапия: структура темпоральной регуляции в физиологии человека
