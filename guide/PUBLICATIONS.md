@@ -36,7 +36,7 @@ The README states that the study was preregistered on OSF before data collection
 
 *Parameter · Value*
 
-- OSF Project<br>[osf.io/8q42f](https://osf.io/8q42f)<!-- /claim:f-design-protocol-prereg-prereg-date-2026-01-25 -->
+- OSF Project<br>[osf.io/8q42f](https://osf.io/8q42f)<!-- /claim:s-blood-plasma-osf-project-8q42f -->
 - DOI<br><!-- claim:s-blood-plasma-osf-doi-gwa9e -->[10.17605/OSF.IO/GWA9E](https://doi.org/10.17605/OSF.IO/GWA9E)<!-- /claim:s-blood-plasma-osf-doi-gwa9e -->
 - Date<br>January 25, 2026<!-- /claim:s-blood-plasma-prereg-date -->
 - Type<br>OSF Preregistration

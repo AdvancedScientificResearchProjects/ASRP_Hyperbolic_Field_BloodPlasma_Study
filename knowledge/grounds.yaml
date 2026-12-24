@@ -119,9 +119,6 @@ marks:
 - id: f-claimed-vs-shown-and-ecosystem-readme-preregistered-before-data
   at: guide/PUBLICATIONS.md
   sha: {en: 'h1:50b1b198dae043a386b9a81247a98f3b4a74fa65273daf4d93aa5305d3b24327', ru: 'h1:4fb3d6014a2743d04e941903597186cf015e30ff6db3e9845d9171a3a5e67740'}
-- id: f-design-protocol-prereg-prereg-date-2026-01-25
-  at: guide/PUBLICATIONS.md
-  sha: {en: 'h1:63f63b86938bd85a4e59c8218f8ed5159d3358958c8aef922c671668c813e793', ru: 'h1:febea4d906ecf066d439f4440c9951830ecac90ab37242eb39aae4b6268f7965'}
 - id: f-design-protocol-prereg-review-prereg-title-general-theme
   at: guide/PUBLICATIONS.md
   sha: {en: 'h1:003e85ca0038fe9001f8a37dba9a5504e270d9e3640ca37460a8f04b5a92df37', ru: 'h1:010be9325ade8871aac1eabc1e6041ceffcd2d03cb68c826f02e50e7c29b7d22'}
@@ -620,6 +617,15 @@ statements:
     target: 'science-documents:f-chrono-patent-status'
     pin: {commit: 7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3, sha: {en: 'h1:8e2e35a9f08b46651e0736edcb03f02991d69768c945186d76a5b31d5194ff38', ru: 'h1:ad4e7a01982cefb5c55d53fe4f2f4f720f133c4cea814cd5a693b6bcb3b7106d'}}
     checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-blood-plasma-osf-project-8q42f
+  at: guide/PUBLICATIONS.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: 'hyperbolic-blood-plasma:f-design-protocol-prereg-prereg-date-2026-01-25'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:82bf32b508d666f84b8068b2ccdedd235a9adcbe78db2da6c0c3dfc7aa9b69b2', ru: 'h1:ee6b65a946dab06bd643e009a22674fb2e47ef54e532aa6cd7f92d0a7d8d9fed'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
 - id: s-blood-plasma-osf-doi-gwa9e
   at: guide/PUBLICATIONS.md
   kind: claim
