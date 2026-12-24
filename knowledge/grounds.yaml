@@ -1,0 +1,1138 @@
+# What the statements of this study rest on (ADR-0018 of ASRP_All_Memory, knowledge standard 1.4, section 15).
+# README.md copies sections of guide/, so marks stand in guide/; README.md is marked only outside the copied sections.
+# Memory facts and journal articles written from this study are its retellings: such links are circular and are not written.
+standard: asrp-knowledge/1.4
+corner: hyperbolic-blood-plasma
+enforce: warn
+marks:
+- id: f-blinded-llm-and-cv-ml-gemini-comp-blinded-57-9
+  at: README.md
+  sha: {en: 'h1:62391baa21286dd6b62e9862742bd024bfa5d1679fd7d7d97b09c4bbb0705359', ru: 'h1:2af5175fbeaad5d5b7e44c7625b2ec997726779a9cfb9d856672615ade4c0d6b'}
+- id: f-blinded-llm-and-cv-ml-dino-probe-not-significant
+  at: README.md
+  sha: {en: 'h1:591f7f0b88f095ae474c65b0498650673f41a7fcc179080569d7fdfada907487', ru: 'h1:0c10af1f90e6b48f572473e32c9eee8c6e0fce574ae8f6c75dab6072141a619d'}
+- id: f-design-protocol-prereg-null-no-coagulation-measurement
+  at: README.md
+  sha: {en: 'h1:0cfc0548b4129c0c7d058d139b4e4fd77c91d57da36ed96b542bb78125897eb6', ru: 'h1:0be4bc77c55a662feb9e342ceeb71646b31c0b6b666568c5849dfd819ffb5071'}
+- id: f-design-protocol-prereg-null-no-emitter-specification
+  at: README.md
+  sha: {en: 'h1:dd7eabfc3dc76265afd5c7bce249cc89a832e1a984b77259f20e9f69d5b7e54b', ru: 'h1:5ae6ef076b20428308b6a375b22c6211997df4fdc6a060bea37692b95aa8db7a'}
+- id: f-design-protocol-prereg-null-no-emitter-specification
+  at: guide/STUDY.md
+  sha: {en: 'h1:9dff96d41582d0bed53e5dfbd47bd2c42d58c2cac4c31a5999c6dadf072dda52', ru: 'h1:6573f02264568a89bc22c0a83471824d02d9465e3cefffbc13e4640916969ac6'}
+- id: f-design-protocol-prereg-hypothesis-temporal-modulation
+  at: guide/STUDY.md
+  sha: {en: 'h1:b217f4409b991a7f92545cb64dd28f1b4c4d4ae6f4c4351be4a03608b90dad4a', ru: 'h1:e69725b50fdf4ef01d69172f125337de48da143c8b73be15d898c8f6c437268a'}
+- id: f-issues-protocol-and-publication-primary-hypothesis-temporal-modulation
+  at: guide/STUDY.md
+  sha: {en: 'h1:b217f4409b991a7f92545cb64dd28f1b4c4d4ae6f4c4351be4a03608b90dad4a', ru: 'h1:e69725b50fdf4ef01d69172f125337de48da143c8b73be15d898c8f6c437268a'}
+- id: f-design-protocol-prereg-patent-first-biological-test
+  at: guide/STUDY.md
+  sha: {en: 'h1:ccd5a9b085eff0f09778db8a8b964eb32d1f8b8efc7c502d466a38431c62ccf2', ru: 'h1:892edcc777c5654ea81d4fa61afdddcaea9e4d9886d0e62f2b0b408ab4178e19'}
+- id: f-design-protocol-prereg-def-exploratory-pilot
+  at: guide/STUDY.md
+  sha: {en: 'h1:431e3c3e18119783021597d36c05909d7c3204b3fce12c19bbecf4fcff0ae69b', ru: 'h1:f8451981824b8c452914347ca0c49bae948fbefb3a5b03f1d448aa17d3d437b0'}
+- id: f-design-protocol-prereg-method-centrifuge-2000rpm-5min
+  at: guide/STUDY.md
+  sha: {en: 'h1:4808fa05128a901c7e242ded23a69c6d0b8e4a2c7def2a097305ffc0666b215c', ru: 'h1:4813ccdc7f2a74da96a68f7e394c38e82698b297f8ba89c47cea01f9bcc56798'}
+- id: f-design-protocol-prereg-method-four-samples-split
+  at: guide/STUDY.md
+  sha: {en: 'h1:7b1083cb34cf9e6f4b469820da2799687bca0ea3f82de411debb43e983912086', ru: 'h1:5329c3bb21afd9ef3ad0b1ed19a652ffb9f5d8c3b3e72183aff6164c7b1e63f6'}
+- id: f-design-protocol-prereg-method-exposure-conditions
+  at: guide/STUDY.md
+  sha: {en: 'h1:e7b4545254e3a97d7fb7bf2511a7026b72eb08a9b200ae4626168efa9028d37d', ru: 'h1:23d7c282ebcf728b43fc5690f2f710e03f0b7f931963fe21fe616ddff8c5e17c'}
+- id: f-design-protocol-prereg-method-photography-setup
+  at: guide/STUDY.md
+  sha: {en: 'h1:860aff7158dbce2dfc00d92704bb3db43d77f6f55ae06c68b2351d0346f49f3a', ru: 'h1:22d2c44925a4164d5341fb430c6b8ec0f8a0943e070fcd46de6b3333faef2bd6'}
+- id: f-design-protocol-prereg-method-external-lab-attribution
+  at: guide/STUDY.md
+  sha: {en: 'h1:d642b83d9635f174014ae3eeaaf2ac2c15e0bc59a352e41624d1f224f9867bf7', ru: 'h1:165a7e3f528dc5ad28e55961517bbd47a704bdf05e17d098096703b61750f932'}
+- id: f-design-protocol-prereg-null-registered-outcomes-not-measured
+  at: guide/STUDY.md
+  sha: {en: 'h1:ad3f188bfb4a506f9d7c6e5eba4099d64628b969d90deedd9b1d523d7c083e34', ru: 'h1:de973924ee89788eb6ab428fc6986c3a9b3814e1a6e8a9b8b743c34ca5ad1710'}
+- id: f-design-protocol-prereg-obs-dataset-101-photos-7-donors
+  at: guide/DATA.md
+  sha: {en: 'h1:ffd6835f179e02416c15582cf1d0013d3106025c01d4ede2e96ad9ea4d379a79', ru: 'h1:969b32e8d2062b54874af7c45b0d6563124323cdde6dd55fcb9a36a32aa58dd0'}
+- id: f-design-protocol-prereg-method-resolution-4032x3024
+  at: guide/DATA.md
+  sha: {en: 'h1:4a69e98ebd4dec247437e5fe2cf404d3bf4a0dbdcabdf97217f4e0c14aa00207', ru: 'h1:4a69e98ebd4dec247437e5fe2cf404d3bf4a0dbdcabdf97217f4e0c14aa00207'}
+- id: f-design-protocol-prereg-null-timelapse-not-in-dataset
+  at: guide/DATA.md
+  sha: {en: 'h1:393bad1cb985fc5879916c3ffca926575a377eafb62f3ad9e79610f6c37d8a76', ru: 'h1:402fbfa3161cc29b42c6a86b3ecdb7e28ecbaaab5f1995f97fbe54539cf9a69f'}
+- id: f-design-protocol-prereg-obs-photo-categories-40-15-34-12
+  at: guide/DATA.md
+  sha: {en: 'h1:9d02dcbb239ca81ebd31e8cf1ab36274b39cdb0cbdde5aa53d4565f0c70cec56', ru: 'h1:7e2bac8a611f5b601d74202b4077f9e7650a838d44fdba2ea2ae049c27629b82'}
+- id: f-design-protocol-prereg-obs-single-channel-67-vs-40
+  at: guide/DATA.md
+  sha: {en: 'h1:5ab131653b1110db73510027b9f4ac74cfd02c816199da66ee5c2d2065cf9194', ru: 'h1:fb58c9671bb63c0914bf571b1541cd30f6b0f114e9b9f6477f293d31154cc72c'}
+- id: f-early-reports-and-planned-work-cv-segment-analysis-rejected-95-false-positive
+  at: guide/METHODS.md
+  sha: {en: 'h1:90b1fabb1431b4c8546963cd3eb9f50f190f8db1fb75fa5af41100d0c9123609', ru: 'h1:ef6cfe28ea67c8ca525cca914d1066d002d4539fcd06cd8e1194a86275d0c260'}
+- id: f-blinded-llm-and-cv-ml-providers-count-overstated
+  at: guide/METHODS.md
+  sha: {en: 'h1:67082c44e5561acc831ff1253e5ac6acb2cc523026a24e7be5cd0b7bdb6d683d', ru: 'h1:11c82149117dbcb50528e08f0ca7aa8beb3c278244a220c437b59d42598e0e58'}
+- id: f-blinded-llm-and-cv-ml-blind-mapping-fixed
+  at: guide/METHODS.md
+  sha: {en: 'h1:ec65d4d0fde276fb6bca5fa4e601334a0b35ea59f551c0fde629d396356fb9ea', ru: 'h1:67cb5a2d118961b634470f2dba7fbdbdc624d273a9a48efac0ffe842005e1a99'}
+- id: f-blinded-llm-and-cv-ml-resize-bug-512px
+  at: guide/METHODS.md
+  sha: {en: 'h1:1db51d0ef9ce152eddf471057130f2dfd29a475d07d0668519c68a31dc4279a8', ru: 'h1:2d7053acad496c54f88d48f47eea498f9215ec47a7537c4606550684c6de0874'}
+- id: f-claimed-vs-shown-and-ecosystem-audit-biochem-panel-not-done
+  at: guide/METHODS.md
+  sha: {en: 'h1:2a3dd63b76631ead3e0d3012027a7e3345adb1b3b02f577373af9496e437182e', ru: 'h1:0de7d3059dca5370e86cde68f4cc9b847763cc0d437770bb147fde927df847c5'}
+- id: f-blinded-llm-and-cv-ml-gemini-comp-blinded-57-9
+  at: guide/RESULTS.md
+  sha: {en: 'h1:a516a06078f5f70c90e9aa5a065791805af975c46295963947ae440f2ba7e31b', ru: 'h1:1e1dd02414777459c641ca389a199f5dacf67b748262784adc4d5a42756b44fa'}
+- id: f-blinded-llm-and-cv-ml-perplexity-comp-blinded-36-4
+  at: guide/RESULTS.md
+  sha: {en: 'h1:acb5902e83be7321477d43dcb957b0395069a7db6d7a7f88b32cedd21555df81', ru: 'h1:847f078f2f6f135963463be4cd3260f4c96950bd6d7c3c92c810a7212c7697c2'}
+- id: f-blinded-llm-and-cv-ml-groq-comp-blinded-chance
+  at: guide/RESULTS.md
+  sha: {en: 'h1:c1a10fe23541fe52f1cb674f72c5ca1683f3e09ba00cfdc2b40ae623692ac86f', ru: 'h1:7376225b780a400c71f79b78254eb34c9704f740726d934d6e987e267abba3da'}
+- id: f-blinded-llm-and-cv-ml-gpt5-comp-blinded-ch21-bias
+  at: guide/RESULTS.md
+  sha: {en: 'h1:9c0de6c34b31edbdbaee3ed9c3e4125237eaf8f4fb7f05459038b1c10a8a6789', ru: 'h1:a49d5d96398f0f9bc535f61e0fffdbb574caa87f3d25a196ba33b911a9f26c21'}
+- id: f-blinded-llm-and-cv-ml-position-confounded-with-channel
+  at: guide/RESULTS.md
+  sha: {en: 'h1:2292c698c60ab593a285acd7b17dbb749d33e8f62e04a6e41f19d04f2c24421f', ru: 'h1:2ad028aab25907218ff3be79054779150e636f147a1fa37e268efcfeba18b58b'}
+- id: f-blinded-llm-and-cv-ml-previous-readme-reproducible-signal
+  at: guide/RESULTS.md
+  sha: {en: 'h1:5a91d576294deca3a196c6832ff5dfa945ecd019f6e3e9e774ce91d29a6e8ff5', ru: 'h1:a6e0409a4472e39a49fea26e203ecbc5fc7555851266c73e2bd9ed0009afc838'}
+- id: f-blinded-llm-and-cv-ml-dino-probe-not-significant
+  at: guide/RESULTS.md
+  sha: {en: 'h1:e608fbe329b3a70316c11bcb15c22468237a5eff4491c758671d74ee46bb7fe4', ru: 'h1:9ed7f759311147d4d5d689ac8963dfd28ec4fe9b5aaa1f0af0b1466e37ef787d'}
+- id: f-claimed-vs-shown-and-ecosystem-audit-dino-signal-is-tube-context
+  at: guide/RESULTS.md
+  sha: {en: 'h1:18779395228e3f824cf14e2b66ea23aae632d7d88b94a98caec6a013168edfa9', ru: 'h1:3adb560b7a998e05c87f97d6107c29714a539041dc0cc4935a86641b43c6d05d'}
+- id: f-blinded-llm-and-cv-ml-priming-batch-perplexity-0-vs-53
+  at: guide/RESULTS.md
+  sha: {en: 'h1:f23553e1256c2947beac21d94330d6ec51f470803f8811f8ee162c066b8b7461', ru: 'h1:d1ada03b0c81a5ca8fc5671f979b568d08a405070f88c180eb6dc7d995526f0f'}
+- id: f-design-protocol-prereg-obs-independent-unit-is-donor
+  at: guide/RESULTS.md
+  sha: {en: 'h1:65b604efeb11ed88bde44f8b563423e08724659cd381f9dbde761c45283571f4', ru: 'h1:f77c7e3b56d027a780b23b82b3f254ee0bc2b13fe512ee567b7e0eabe7a43b0a'}
+- id: f-claimed-vs-shown-and-ecosystem-audit-verdict-pilot-weak-analysis
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:477e9c6561efd74c1162038ddae9a8399dfe8447e864711dcd302f33eca3c36b', ru: 'h1:06147ee13c48a8a7d0e5d4b1d85533dd981e8ec083402edf4394a6889cdba947'}
+- id: f-design-protocol-prereg-patent-no-emitter-spec-in-study
+  at: guide/PUBLICATIONS.md
+  sha: {en: 'h1:5fa4ad89e3aa9df10f2c48f533196d2e4504fac0e278defb626752d89d97d65f', ru: 'h1:33ebd840e6731bde1f96780c5bbb2ce9b8b2f0279facb665a0609d71ff87f272'}
+- id: f-claimed-vs-shown-and-ecosystem-readme-preregistered-before-data
+  at: guide/PUBLICATIONS.md
+  sha: {en: 'h1:50b1b198dae043a386b9a81247a98f3b4a74fa65273daf4d93aa5305d3b24327', ru: 'h1:4fb3d6014a2743d04e941903597186cf015e30ff6db3e9845d9171a3a5e67740'}
+- id: f-design-protocol-prereg-prereg-date-2026-01-25
+  at: guide/PUBLICATIONS.md
+  sha: {en: 'h1:977443557fb62d1a021a2e738b25b32270dbcf1482136175cdb43e39d898f18d', ru: 'h1:977443557fb62d1a021a2e738b25b32270dbcf1482136175cdb43e39d898f18d'}
+- id: f-design-protocol-prereg-review-prereg-title-general-theme
+  at: guide/PUBLICATIONS.md
+  sha: {en: 'h1:003e85ca0038fe9001f8a37dba9a5504e270d9e3640ca37460a8f04b5a92df37', ru: 'h1:010be9325ade8871aac1eabc1e6041ceffcd2d03cb68c826f02e50e7c29b7d22'}
+- id: f-design-protocol-prereg-obs-yeast-companion-shared-channels
+  at: guide/PUBLICATIONS.md
+  sha: {en: 'h1:dd27879e8f010863ddc2f5d4678245d0d22caa9d8a0b9087a8b26fb92b89957f', ru: 'h1:3b29cc380219a40a434385f59ef054cebf5976f162ff2dac9b6cefb83ddd1e65'}
+- id: f-claimed-vs-shown-and-ecosystem-audit-issue-docs-only-6-of-9
+  at: guide/ECOSYSTEM.md
+  sha: {en: 'h1:faf7e793433144f7517ee924766e522c1f6b4bab21ae4391948f508bbba8bd0f', ru: 'h1:fdc8059b13a1a7db3b375f2224bff53d3567b058d92ffb0814507dde6dbc6358'}
+- id: f-claimed-vs-shown-and-ecosystem-eco-siblings-no-shared-code-or-data
+  at: guide/ECOSYSTEM.md
+  sha: {en: 'h1:a35239be198724dbff62e21079689b2daaca0f54c9f1e13e5e55d0dcd463c4b9', ru: 'h1:58e889525860fc94c80a391e75d3cb822d3d2e8073df29ccf300b4cb0279039e'}
+- id: f-claimed-vs-shown-and-ecosystem-eco-data-imported-from-earlier-repo
+  at: guide/ECOSYSTEM.md
+  sha: {en: 'h1:6b0c6e1a4e29499271ea2a00a69e7bbb8a2be3600774899b041c312790e5ae62', ru: 'h1:565db818d6ba7b7210212b98e33ff7ee2143536375db21c5b15bcd294581cce0'}
+- id: f-claimed-vs-shown-and-ecosystem-audit-consent-screening-not-in-repo
+  at: guide/ETHICS.md
+  sha: {en: 'h1:7456dbbbd76e00a3c111e4b50391d9aae7e00aa24a38f3ba93a6977b911f76a4', ru: 'h1:64a2306357cea56afee444c9adfbf2b941587d7ae3adb77d533ae9aaf4f2dd4d'}
+- id: f-claimed-vs-shown-and-ecosystem-readme-photos-with-clots-rate
+  at: guide/RESULTS.md
+  sha: {en: 'h1:f63b0fa2c53ee8c6cae2b5cb9de08ccbe97efee23ac212210ccaf30c16fdf26e', ru: 'h1:891b7d7957bede3fb90ee9a1c02c2896c8b5c118a15c65ec1a4fb8ae3eddfe0a'}
+- id: f-claimed-vs-shown-and-ecosystem-readme-clot-count-minus-37
+  at: guide/RESULTS.md
+  sha: {en: 'h1:a8d83ab04b9c1b6484eeb17f3525c8ccd5ee7eade26e0f4974cc01c70101c51a', ru: 'h1:a8d83ab04b9c1b6484eeb17f3525c8ccd5ee7eade26e0f4974cc01c70101c51a'}
+- id: f-claimed-vs-shown-and-ecosystem-readme-clot-area-minus-42
+  at: guide/RESULTS.md
+  sha: {en: 'h1:b29abdcec0d2ad2e31b233f0399b184756abf88193ae74be61f63fb8c2335788', ru: 'h1:b29abdcec0d2ad2e31b233f0399b184756abf88193ae74be61f63fb8c2335788'}
+- id: f-claimed-vs-shown-and-ecosystem-readme-glcm-contrast-plus-28
+  at: guide/RESULTS.md
+  sha: {en: 'h1:c5d9e9e655b0a24a8d2e35d5892834661b5fe3f09fe29681f045ea742d6b7deb', ru: 'h1:c5d9e9e655b0a24a8d2e35d5892834661b5fe3f09fe29681f045ea742d6b7deb'}
+- id: f-claimed-vs-shown-and-ecosystem-readme-edge-density-ch21-plus-113
+  at: guide/RESULTS.md
+  sha: {en: 'h1:07cc714ddd5d2464cfba6f93e672eb4b92ad49c4e959cde71211c69c45f60400', ru: 'h1:07cc714ddd5d2464cfba6f93e672eb4b92ad49c4e959cde71211c69c45f60400'}
+- id: f-claimed-vs-shown-and-ecosystem-readme-ch19-older-accelerated
+  at: guide/RESULTS.md
+  sha: {en: 'h1:d6c12a8a9e9ebe3a43576974921c4113d66f328aa4df527c33cd5a05b23c126b', ru: 'h1:10d479178cfb068cf321a3e1665ebafc17b95803446bff94478961db20d7d74a'}
+- id: f-claimed-vs-shown-and-ecosystem-readme-ch21-younger-delayed
+  at: guide/RESULTS.md
+  sha: {en: 'h1:fad566d8b980bd9a7efbb37676b39256a251a5fc0ceb02e94ba1b6c84e50c2a0', ru: 'h1:4f23f8412d5043f2c6d78f86e04e5ac48deeef152dadc923d422437dfbe8961f'}
+- id: f-claimed-vs-shown-and-ecosystem-readme-gpt5-perplexity-batch
+  at: guide/RESULTS.md
+  sha: {en: 'h1:a4fb0c4309537145fa8e1c43f80b06eb17290ed4bcb90ee3ca48ead2f8ab40a7', ru: 'h1:ad0beee941145af406b0b4ca6aee3c3a112659fdaa9402c67d99189079f67842'}
+- id: f-claimed-vs-shown-and-ecosystem-audit-no-cv-model-significant
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:b2f7109bdca755f42ab7018f274b27d44e9b57ba90263e9230914f148a57aad0', ru: 'h1:fdc1fe5a4b43364c049695f48362cf9a1ccafc79de381a9ac35fa04b96693663'}
+- id: f-blinded-llm-and-cv-ml-zero-shot-models-at-chance
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:b2f7109bdca755f42ab7018f274b27d44e9b57ba90263e9230914f148a57aad0', ru: 'h1:fdc1fe5a4b43364c049695f48362cf9a1ccafc79de381a9ac35fa04b96693663'}
+- id: f-claimed-vs-shown-and-ecosystem-audit-one-lysis-photo-n1
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:dc9b82469d0294f95dde491e59d423ad320725dae5bba1811c141870cd7174cd', ru: 'h1:72ce62a521391852bd260bf55a059d610f1e5c4f22fe0ea40fb0800e30328d63'}
+- id: f-claimed-vs-shown-and-ecosystem-audit-issue1-hypothesis-supported-no-test
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:899e78cfe361875bc2d5bd8d0e2727318094732296a72bfa9ad1dd4170d9e4f5', ru: 'h1:768bfdb049dfcf1c16b2846079682651f7ddb0e444d1d523026dba5111c3e334'}
+- id: f-claimed-vs-shown-and-ecosystem-audit-issue8-significant-no-test
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:f74b06e64f682c388b8616316547edd0e7570f7d0ea5484654b8120551b9bb72', ru: 'h1:c577848960531f83d31c165b06ed73ee455e2a7f1234bca9827d62fdd7b56d1b'}
+- id: f-claimed-vs-shown-and-ecosystem-audit-fibrinogen-r072-no-data
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:89c97afb1802e9535f91223857dde3ccd046c4ea1ec0eefd9332919a763f01ff', ru: 'h1:795e69760ec9641b5c55abc732dcf705a1e5767b4553d82dca8b93d87d0d83cf'}
+- id: f-design-protocol-prereg-obs-multichannel-24-vs-34
+  at: guide/OPEN.md
+  sha: {en: 'h1:13dcf56b3c3976c929c897d904eb4bee2c495a2a780c63856c96dddc1ba88804', ru: 'h1:66b7b8d78c965831769c3e238df9466b04e1995ed482b7b74eadc5c426b03e18'}
+- id: f-design-protocol-prereg-obs-report-0225-lysis-text-vs-table
+  at: guide/OPEN.md
+  sha: {en: 'h1:6f8c7e1b3d279b1b86a1fb9b4c3d18d2a87a12ba6fa34e01f2d7e60260c371db', ru: 'h1:a8982a27c6b1d990fe75776d5b25c211612851f64b4e931defb267590035df75'}
+- id: f-design-protocol-prereg-obs-reports-rank-channels-inconsistently
+  at: guide/OPEN.md
+  sha: {en: 'h1:99f2b91f8e183244166e953575df1def2fd3f3cf68ea3bb7f09f33388b8db620', ru: 'h1:78af7c5c2ce8bf263ae1ed4a68b6fa9b430306d25cb3b554028098adfda07556'}
+- id: f-design-protocol-prereg-obs-issue5-status-contradictions
+  at: guide/OPEN.md
+  sha: {en: 'h1:e6fdf044576a42d963d702b4dc44bb0838c16c3251ab70d859b458ca7e029be9', ru: 'h1:3dcabccf372ea7b965228f15339d811d495ffbb5f792a1877de99a0801eb398f'}
+- id: f-design-protocol-prereg-obs-model-reporting-inconsistencies
+  at: guide/OPEN.md
+  sha: {en: 'h1:b5468ee9834f36ca4e2428716cafd4ee0829298d671a762453b67b04692f55c0', ru: 'h1:9f08b8f4ca8dbde284bd9a47e1a1fd5bdc09eb6fec9bf1d4e306eb58d5664e6e'}
+- id: f-design-protocol-prereg-open-personal-email-in-mirror
+  at: guide/OPEN.md
+  sha: {en: 'h1:3767e0bb55b365546acfb3359c97154c94e02480bdedb4286efcb86fb7b2df22', ru: 'h1:24bdc0e7703b139f8f840088dec1f888f7e9699ff8c6d3f1aa166c160499e6f7'}
+- id: f-design-protocol-prereg-open-osf-contents-not-verified
+  at: guide/PUBLICATIONS.md
+  sha: {en: 'h1:44dcee8e05cea0fa1f07c70009ee80e41dc5c2606168802a464afb967e4fa6d5', ru: 'h1:a83b419fcfda7816e1c6a9fbc4a8f1f6fb994cd9c102be0bc229df1894476791'}
+- id: f-design-protocol-prereg-null-no-manuscript-or-submission
+  at: guide/PUBLICATIONS.md
+  sha: {en: 'h1:d7696a482c80a4d44b3f788f50f4311f7cc8c2fb22dc41b2b074b664cef8afc1', ru: 'h1:4996b1a62c12df1484c9434412a129cb469fafc9bfbb962cb223eea1a3689cd4'}
+- id: f-claimed-vs-shown-and-ecosystem-audit-paper-planned-no-manuscript
+  at: guide/PUBLICATIONS.md
+  sha: {en: 'h1:afabca1c7d80e3d755324e5ebe2591f706459aec149d2e240a38a7897487b03e', ru: 'h1:4ebd5529bbab8d2648ec319c3e3bede66a69de351692d2eb03f1f5a78d9edb9b'}
+statements:
+- id: s-live-plasma-data-readme-p-0027-significant
+  at: original_research/data/README.md
+  text:
+    en: "| Gemini LLM | 57.9% ch19 | p = 0.027 |  Significant |"
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-live-plasma-cvml-report-p-0027-significant
+  at: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md
+  text:
+    en: "Gemini's 11/19 (57.9%) gives p = 0.027 (significant at 5%)"
+    ru: "Gemini с 11/19 (57.9%) даёт p = 0.027 (значимо на уровне 5%)"
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-live-plasma-cvml-report-only-significant-method
+  at: original_research/reports/2026-03-14_cv-ml-analysis/report_en.md
+  text:
+    en: "Gemini (57.9%, p = 0.027) is the only method reaching statistical significance on 19 sets"
+    ru: "Gemini (57.9%, p = 0.027) — единственный метод, достигающий статистической значимости на 19 наборах"
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-live-plasma-issue1-hypothesis-supported
+  at: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md
+  text:
+    en: "Hypothesis Supported"
+    ru: "Гипотеза Подтверждена"
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-live-plasma-issue1-measurable-effects
+  at: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_1_UPDATED.md
+  text:
+    en: "Hyperbolic field exposure produces measurable, distinguishable effects on blood plasma coagulation dynamics consistent with temporal modulation hypothesis"
+    ru: "Воздействие гиперболического поля производит измеримые, различимые эффекты на динамику свёртывания плазмы крови, согласующиеся с гипотезой временной модуляции."
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-live-plasma-issue6-acceleration-confirmed
+  at: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_6_UPDATED.md
+  text:
+    en: "Channel 19 acceleration confirmed"
+    ru: "2. ** Ускорение Канала 19 подтверждено**"
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-live-plasma-issue8-gemini-significant
+  at: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md
+  text:
+    en: "57.9% (p=0.027) |  Statistically significant"
+    ru: "| Общий LLM | 57.9% (p=0.027) |  Статистически значимо"
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-live-plasma-issue8-findings-ready
+  at: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md
+  text:
+    en: "Statistically significant findings ready for publication:"
+    ru: "Статистически значимые находки, готовые к публикации:"
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-live-plasma-inner-readme-key-metric-significant
+  at: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/README.md
+  text:
+    en: "p = 0.027 (Gemini) |  Significant"
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-live-plasma-inner-readme-gemini-significant
+  at: ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/README.md
+  text:
+    en: "57.9% | p = 0.027 |  **Statistically significant**"
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-blood-plasma-dataset-overview
+  at: README.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-blood-plasma:f-design-protocol-prereg-def-exploratory-pilot'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:39400ca3cd5eeab9deb42045826699ef8552df93e162f74c78643fc87ee74699', ru: 'h1:1b45d63f411a184a46631a85746ec395a6447ac251fbef9e4f302f01423dc898'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: exploratory study of emitter exposure of blood plasma."
+- id: s-blood-plasma-status-active-preliminary
+  at: README.md
+  kind: claim
+  basis: own
+- id: s-blood-plasma-pilot-design
+  at: README.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-blood-plasma:f-design-protocol-prereg-def-exploratory-pilot'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:39400ca3cd5eeab9deb42045826699ef8552df93e162f74c78643fc87ee74699', ru: 'h1:1b45d63f411a184a46631a85746ec395a6447ac251fbef9e4f302f01423dc898'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: exploratory pilot of emitters on plasma, not arms or photos."
+- id: s-blood-plasma-dataset-inventory
+  at: README.md
+  kind: claim
+  basis: own
+- id: s-blood-plasma-previous-readme-overclaim
+  at: README.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: cites
+    target: 'hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-readme-p-0027-significant'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:504f1b3af0ddb87ab3b1eb3427227442478afc195c33d4bce727d887bb8bfd52', ru: 'h1:9f38ed13b6d48daf5c4cd236fbd77614e84ffb7e67e5cb47fb68e464057f1ee5'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: previous README listed p = 0.027 as Significant."
+- id: s-blood-plasma-patent-filed-not-granted
+  at: README.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-blood-plasma:f-design-protocol-prereg-patent-is-application-not-granted'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:3c01fc39104ae57942ffc3b0b137b61302530c776e50e695e3e70e6e4d90f84c', ru: 'h1:412533fb7392dbb814341d2bee3969ed8f1cfe01e117a86f3c50c95889335b17'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: patent application KZ 2025/1095.1 filed, not granted."
+- id: s-blood-plasma-open-items
+  at: README.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-blood-plasma:f-design-protocol-prereg-open-publication-status-unknown'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:ecbcdc53c2cabeb7bd9cc57766eab8b8c014b6e64aca0942a64153c7fad262d3', ru: 'h1:4fb0a62453bb6d13ebfeae674a3422fd40d40c3b52f48182656861fbf52b5f79'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: publication status not recorded."
+- id: s-blood-plasma-study-definition-channels
+  at: guide/STUDY.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: 'hyperbolic-blood-plasma:f-design-protocol-prereg-method-four-samples-split'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:a553fdb0d27b3a89abd89337350e95a7ebe8eeb2cf6b0ff28ad9c86dcc8e205b', ru: 'h1:88147dad57a50ff6988e667ffda3f8b51cfc2851a8013bd9c7ae94c180668291'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: control, channel 19 and channel 21 split, not donor count."
+- id: s-blood-plasma-method-phone-led-photos
+  at: guide/STUDY.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: 'hyperbolic-blood-plasma:f-design-protocol-prereg-method-photography-setup'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:132c54ede7800f8246443e84a073a2dc15800bea5bb41e48e35c50f8e216f992', ru: 'h1:2a693f66c73e2429ce4dcdec8743e8f559c374ccaedbcbfc17986feaaecd1a8b'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: phone photography on LED panel, not automated scoring."
+- id: s-blood-plasma-protocols-disagree
+  at: guide/STUDY.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: 'hyperbolic-blood-plasma:f-design-protocol-prereg-obs-tube-centrifugation-documents-disagree'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:c152c866191f5793edc2a9e5efcb607446b0d8ea60457b40beee65a06ace0911', ru: 'h1:06a39b3591204bb371699cc69d9cc27359f0a2ef41822360fca74884da2126a7'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: disagreement on tubes, centrifugation, anticoagulant; not exposure time."
+- id: s-blood-plasma-prereg-design
+  at: guide/STUDY.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: 'hyperbolic-blood-plasma:f-design-protocol-prereg-prereg-design-mixed-5-10-donors'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:d5d0100afa361a2b1bea7d4c1bd00ac09311753c9cb4c70e671d6cc780bb4eec', ru: 'h1:eee8679740eaa725228ecc9e68b8580c8148a603305b800ec491ec61d699bc15'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: mixed design, 5-10 donors, 30-60 aliquots."
+  - rel: relies_on
+    target: 'hyperbolic-blood-plasma:f-design-protocol-prereg-prereg-statistical-criteria'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:26901e655c59b8fbb0b640a236449c24120480657a3f5bc69f3b4bda269144c9', ru: 'h1:284cb60dbce002e8a870b934eccce81592247866c5392a16e00e12430e064c7b'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: ANOVA, two-tailed p<.05, Tukey-Kramer."
+- id: s-blood-plasma-counts-rederived
+  at: guide/DATA.md
+  kind: claim
+  basis: own
+- id: s-blood-plasma-heic-98
+  at: guide/DATA.md
+  kind: number
+  basis: own
+- id: s-blood-plasma-timelapse-documented-params
+  at: guide/DATA.md
+  kind: number
+  basis: own
+  grounds:
+  - rel: qualifies
+    target: 'asrp:fact/hyperbolic-blood-plasma.s-blp-7'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9032a2d6f5e516a38b35ecf0928e88d838a33e2d16809a2ec91464a96f05c8e9', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+  - rel: qualifies
+    target: 'hyperbolic-blood-plasma:f-design-protocol-prereg-null-timelapse-not-in-dataset'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:14b78ce04f12dca376e9e3a6b41b7580af4ed26b5314d99b0f7a22584f78687a', ru: 'h1:c5eb084aa345d652764d7a41985aafe7f1f96ddd1648ffb8bcfa4be6b3807e01'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+  - rel: cites
+    target: 'asrp:fact/pub-chrono-regulatory.plasma-method-as-stated'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:ae47eca45303ebbdc2d3b011734c6084e5b9363bb0554ca91de95062ec46f68a', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-blood-plasma-triplets-19
+  at: guide/DATA.md
+  kind: number
+  basis: own
+  grounds:
+  - rel: qualifies
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-data-unlocated'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:1e0f3733df66ed55b90b30adfee212291f71973bc46334fbcf1ebc984cd23e31', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-blood-plasma-cv-models-method
+  at: guide/METHODS.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: 'hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-dino-probe-9-of-19'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:23352df5735ca93a170337b6cc03049b5d739e3154a1e5c798707606ad57b615', ru: 'h1:e8a8eae54b74782506777cd8c93381f5b1fd86975cb15821aa71fcf4b100f9fe'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: DINOv2 linear probe, leave-one-set-out over 19 sets."
+  - rel: relies_on
+    target: 'hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-medsiglip-excluded-ood'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:34c0776aac76ea16432352d2e7f807f680d132159206c3d3614703cf92624d45', ru: 'h1:871201369889e0d2578063e1bb8bcbcfc9ad54bc2aa07efc46f483810f0aa5b4'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: MedSigLIP excluded as out of distribution."
+- id: s-blood-plasma-llm-providers-method
+  at: guide/METHODS.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-blood-plasma:f-design-protocol-prereg-obs-providers-count-8-vs-4'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:19a1ebd909527abc1728c1e9c663a5ef851879664c813633e27b2ba0838e3d3e', ru: 'h1:309eeb6af0250c6428552835253df5ed71e585316177681b9667dd12e84aee27'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: blinded runs provider families, not prompt design."
+- id: s-blood-plasma-claude-unblinded-only
+  at: guide/METHODS.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-blood-plasma:f-design-protocol-prereg-obs-providers-count-8-vs-4'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:19a1ebd909527abc1728c1e9c663a5ef851879664c813633e27b2ba0838e3d3e', ru: 'h1:309eeb6af0250c6428552835253df5ed71e585316177681b9667dd12e84aee27'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: Claude only in unblinded pass, not its date."
+- id: s-blood-plasma-table-gemini-p0027
+  at: guide/METHODS.md
+  kind: number
+  basis: missing
+  grounds:
+  - rel: qualifies
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-pvalue'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a215bfa0eeb904a769d48bf2bce3bd314fa93b563997c4eedc8d990d1dea1f09', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+  - rel: qualifies
+    target: 'asrp:fact/hyperbolic-blood-plasma.comparative-llm-p-exact'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9ed61254d0c9e68459c5c06a7af8b2c32fd84092e7a228039312bee9f21135ec', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+  - rel: qualifies
+    target: 'hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-gemini-p-0027-reported'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:0ec70f6ed51779407b4d84cc5ddb3bf62be4820a89422832f8c02d8d91a75ec4', ru: 'h1:fc9a0244f1811b6bfd0489be016a0b6fb6f9d01b4e0488d5fd6f2a4c954157b2'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-blood-plasma-table-dino-p015
+  at: guide/METHODS.md
+  kind: number
+  basis: grounded
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-readme-dino-probe-p015'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:533af8037ef4d512050debbe638234750051910acd594db817b12c1f641e5c1f', ru: 'h1:75fef12a15c217051e3361f90ea7bbb96cd848c6007f1371ee6322e4091dbdb3'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: 'hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-dino-probe-not-significant'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:1d8e1d710649d08cb31251c3d77c9375365e3d37b066aea908540853342f01c2', ru: 'h1:1acbf4ccdbb3ef246f98b6da8184440060ec72d7bfca6f2cadb0f9f8b8ab7ea6'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-blood-plasma-table-biomedclip-chance
+  at: guide/METHODS.md
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-readme-biomedclip-chance'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:2ab80587f52ca40f0262ec86a64880b9bd3f71d6de70f6d08641138400dd8a15', ru: 'h1:8e96f95ea541ce79daa75e494302e1978053f19da69dc51868081fb15c6945de'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: 'hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-zero-shot-models-at-chance'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:84df14069430f7d9607004e9bda3fb6db27ed9df96e5a8526298630e577b50ec', ru: 'h1:357a40e4eafa6334dc85bc9c3af5c5bf1987daf4943670eed7c2494542809560'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-blood-plasma-report-protocol
+  at: guide/METHODS.md
+  kind: claim
+  basis: own
+- id: s-blood-plasma-report-0225
+  at: guide/METHODS.md
+  kind: claim
+  basis: own
+- id: s-blood-plasma-report-0226
+  at: guide/METHODS.md
+  kind: claim
+  basis: own
+- id: s-blood-plasma-report-0312
+  at: guide/METHODS.md
+  kind: claim
+  basis: own
+- id: s-blood-plasma-report-0314
+  at: guide/METHODS.md
+  kind: claim
+  basis: own
+- id: s-blood-plasma-report-biochem-in-production
+  at: guide/METHODS.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-readme-reports-5-complete-vs-4'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:0c769cc8ad54430dbd6be83f95842a300f1755c47811b671f1b7460b136d5bf1', ru: 'h1:da60b42fb9925900fa7c7d2a4c0b8a627780fc7b033a3ce7495d3e07f98f0a14'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: sixth report listed as In Progress / In Production."
+- id: s-blood-plasma-verdicts-recounted
+  at: guide/RESULTS.md
+  kind: claim
+  basis: own
+- id: s-blood-plasma-p-exact-0024
+  at: guide/RESULTS.md
+  kind: claim
+  basis: missing
+- id: s-blood-plasma-cv-at-or-below-chance
+  at: guide/EVIDENCE.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: contradicts
+    target: 'hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-dino-probe-not-significant'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:1d8e1d710649d08cb31251c3d77c9375365e3d37b066aea908540853342f01c2', ru: 'h1:1acbf4ccdbb3ef246f98b6da8184440060ec72d7bfca6f2cadb0f9f8b8ab7ea6'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-blood-plasma-no-evidence-either-way
+  at: guide/EVIDENCE.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: cites
+    target: 'hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-verdict-pilot-weak-analysis'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:06a184ddb56bd9ba04196791550972ea011f173c99a76ebc5dce0d214a9ee50d', ru: 'h1:6947152bc3f53da5353fdc929bdc7c943b17d182db503b1da73ed7971d2fec06'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: the experiment never measured clotting."
+- id: s-blood-plasma-patent-filed-status
+  at: guide/PUBLICATIONS.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-blood-plasma:f-design-protocol-prereg-patent-is-application-not-granted'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:3c01fc39104ae57942ffc3b0b137b61302530c776e50e695e3e70e6e4d90f84c', ru: 'h1:412533fb7392dbb814341d2bee3969ed8f1cfe01e117a86f3c50c95889335b17'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+  - rel: qualifies
+    target: 'science-documents:f-chrono-patent-status'
+    pin: {commit: 7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3, sha: {en: 'h1:8e2e35a9f08b46651e0736edcb03f02991d69768c945186d76a5b31d5194ff38', ru: 'h1:ad4e7a01982cefb5c55d53fe4f2f4f720f133c4cea814cd5a693b6bcb3b7106d'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-blood-plasma-osf-project-8q42f
+  at: guide/PUBLICATIONS.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: 'hyperbolic-blood-plasma:f-design-protocol-prereg-prereg-date-2026-01-25'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:82bf32b508d666f84b8068b2ccdedd235a9adcbe78db2da6c0c3dfc7aa9b69b2', ru: 'h1:ee6b65a946dab06bd643e009a22674fb2e47ef54e532aa6cd7f92d0a7d8d9fed'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+- id: s-blood-plasma-prereg-date
+  at: guide/PUBLICATIONS.md
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: 'asrp:fact/hyperbolic-blood-plasma.gwa9e-timing-field'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:db295588ac071e71375ef98aac19f180a4234c58d54ef2e9084e99523fc664eb', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-blood-plasma-prereg-design-outcomes
+  at: guide/PUBLICATIONS.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: 'hyperbolic-blood-plasma:f-design-protocol-prereg-prereg-design-mixed-5-10-donors'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:d5d0100afa361a2b1bea7d4c1bd00ac09311753c9cb4c70e671d6cc780bb4eec', ru: 'h1:eee8679740eaa725228ecc9e68b8580c8148a603305b800ec491ec61d699bc15'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: mixed design, 5-10 donors, 30-60 aliquots."
+  - rel: relies_on
+    target: 'hyperbolic-blood-plasma:f-design-protocol-prereg-prereg-primary-outcomes-clot-time-degradation'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:cd7e3e57895bf55747d9d6ed5b6b62c801af50510e233671f71d5dae19e34eda', ru: 'h1:e12904bc4a8dcd06d0d3a6417f36fb12d7fe0e434458ad8019680f705e9a9ab9'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: primary outcomes: clot formation time, degradation rate."
+  - rel: relies_on
+    target: 'hyperbolic-blood-plasma:f-design-protocol-prereg-prereg-blinding-analysts'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:d2b35994810c2cb3759506c9bd8e7fe524f343beeecd8df73255e36e03e025d5', ru: 'h1:dcf11300c020ddd5816cb0f71d20e7157449c77d164e5bdc7ac8cf3da8bf3cbc'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: data analysts blinded."
+- id: s-blood-plasma-prereg-not-before-data
+  at: guide/PUBLICATIONS.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: contradicts
+    target: 'science-documents:f-chrono-prereg-claim'
+    pin: {commit: 7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3, sha: {en: 'h1:1547c57efc71323846f1279245280155cef5624619b402d79e24cc75294c68ee', ru: 'h1:d19259e23079d46dd0a012cbeac5bd83602ddd224126f2c2c47bceff1721c8e2'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-blood-plasma-issues-9-critical
+  at: guide/PUBLICATIONS.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-hub-patent-fractal-core-technology'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:e3d123461dd01493e07cc2618d33a560d013eac669d312ea55d12ee032eb46ee', ru: 'h1:7529ef5a41a45cb46dcf79ec74600441672eddb7edb5c9202f1aab32068aca89'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: patent issue 9 has Critical priority."
+- id: s-blood-plasma-git-account-18-of-66
+  at: guide/ECOSYSTEM.md
+  kind: claim
+  basis: own
+- id: s-blood-plasma-issue9-open
+  at: guide/ECOSYSTEM.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-hub-patent-fractal-core-technology'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:e3d123461dd01493e07cc2618d33a560d013eac669d312ea55d12ee032eb46ee', ru: 'h1:7529ef5a41a45cb46dcf79ec74600441672eddb7edb5c9202f1aab32068aca89'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: patent issue 9 has Critical priority."
+- id: s-blood-plasma-issue8-publication-open
+  at: guide/ECOSYSTEM.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-blood-plasma:f-design-protocol-prereg-null-no-manuscript-or-submission'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:27924df58b1288a127b3e9535a1f47db8f6eefab8d0f382591a7158227c595f2', ru: 'h1:a20a41008c136c58a4c2cbdae0e4beacac88a68b565f72251bba18819e755779'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: issue 8 plans a peer-review paper, not done."
+- id: s-blood-plasma-issue7-blind-open
+  at: guide/ECOSYSTEM.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-blood-plasma:f-donor-sessions-i3-blinding-and-llm-protocol'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:39ef9044463d797292e420e73d2ecd5c1587e9d7bc0ae19683c5b82520c76695', ru: 'h1:08a62cae2741e9f1a9c1e1555618638a8f93b71885f2a2452d5ae706bc841c6a'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-blood-plasma-issue6-timelapse-open
+  at: guide/ECOSYSTEM.md
+  kind: claim
+  basis: own
+- id: s-blood-plasma-issue5-biochem-open
+  at: guide/ECOSYSTEM.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-blood-plasma:f-donor-sessions-i3-coagulation-assays-planned'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:cd979bb127ac5b66670c9b89f350b28484a7b5570aac55a2e2f322046d751d04', ru: 'h1:a01b0703a007ef373c23f548083706ed674d340425cec4c05c7c63cfa8ed53c3'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-blood-plasma-issue4-30-donors
+  at: guide/ECOSYSTEM.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-blood-plasma:f-donor-sessions-i3-planned-30-donors'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:dec46cd97630845fdd596c2ca607fa2582bd8c44866032f8045134b5ea4dbeb7', ru: 'h1:e84f97074e260f5c47047e1b4a72b746b66fd81c9532909b56571ea97b03df3f'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-blood-plasma-issue3-protocol-open
+  at: guide/ECOSYSTEM.md
+  kind: claim
+  basis: own
+- id: s-blood-plasma-issue2-hub-open
+  at: guide/ECOSYSTEM.md
+  kind: claim
+  basis: own
+- id: s-blood-plasma-issue1-protocol-open
+  at: guide/ECOSYSTEM.md
+  kind: claim
+  basis: own
+- id: s-blood-plasma-all-repos-patented-emitters
+  at: guide/ECOSYSTEM.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: qualifies
+    target: 'hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-readme-all-repos-use-patented-emitters'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:c1eb4ee733adffede830f8bc1fb133df77a5061a4f2eb44a5009213490b548c0', ru: 'h1:dbd4153d9dd5e6026b5c89fe0af9d8fdd11e87ff8ebb637a9a14a2960eeae254'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+- id: s-blood-plasma-mirror-diverges
+  at: guide/NAVIGATION.md
+  kind: claim
+  basis: own
+- id: s-blood-plasma-restructure-2026-11-19
+  at: guide/NAVIGATION.md
+  kind: claim
+  basis: own
+- id: s-blood-plasma-donor-data-restricted
+  at: guide/ETHICS.md
+  kind: opinion
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-blood-plasma:f-design-protocol-prereg-obs-donor-data-sensitive-public-repo'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:497dc8682b38838bf482104e4278545d1083b2f8c16682c8bf471bbc4b07e7bf', ru: 'h1:504c70ed28ec4c66084968ef2b69aeb0486b0cc5ac7f29272beecaf0fcb424dd'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: repository is public and donor material is sensitive."
+- id: s-blood-plasma-others-at-or-below-chance
+  at: README.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: contradicts
+    target: 'hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-perplexity-comp-blinded-36-4'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:ef4cabc690dea4c8b056a81757283732bdbac858578f625a5d6a6babc0a22937', ru: 'h1:fa3b3a11161c07f31b013a65d68e14aac38ba75531d0efadbf9200332edc2dc4'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-blood-plasma-uncorrected-multiple-testing
+  at: guide/RESULTS.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: 'hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-gemini-p-0027-reported'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:0ec70f6ed51779407b4d84cc5ddb3bf62be4820a89422832f8c02d8d91a75ec4', ru: 'h1:fc9a0244f1811b6bfd0489be016a0b6fb6f9d01b4e0488d5fd6f2a4c954157b2'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+- id: s-blood-plasma-dinov2-small-listed
+  at: guide/METHODS.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: qualifies
+    target: 'hyperbolic-blood-plasma:f-design-protocol-prereg-obs-model-reporting-inconsistencies'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:a5fd384c87fdc39325f385a97c7ea77751688470219f2bb25161b6efb9569fca', ru: 'h1:5b26a415b81f685b7c401113eefa4b5560781b79032799f125a749c9af10dfdd'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-blood-plasma-claude-opus-direct-vision
+  at: guide/METHODS.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: qualifies
+    target: 'hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-prior-claude-ordering-unblinded'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:dd614b9d0eba70fbc3171ca145cfc14381368a78000934c137d153c5cfae9909', ru: 'h1:33bf19166e230fe03d18087c0b8593b60e87e9c0324ea69fed3681b215703a15'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-blood-plasma-no-script-for-p-values
+  at: guide/METHODS.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: 'hyperbolic-blood-plasma:f-design-protocol-prereg-obs-p-value-0027-vs-exact-0024'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:fada0e2eac72ed6952de509442b3c694aee62bc45073d5b5539c5913e9d370c3', ru: 'h1:5002cf02b8ffb3255ccfdd9e9d1e0ff4ccfb6a84def99937e8c0626c3fb94c56'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: no script computes the quoted p = 0.027."
+- id: s-blood-plasma-code-volume
+  at: guide/METHODS.md
+  kind: number
+  basis: own
+- id: s-blood-plasma-photos-per-donor
+  at: guide/DATA.md
+  kind: number
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-blood-plasma:f-donor-sessions-hub-totals-match-donor-logs'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:da146900f38b1a43e72ca88171cbd41f0364dfcd7a2fe2587dc84a3311bc69ef', ru: 'h1:fea09a34eb1484214bfd5efd5dc506d93c0b26c7c972ce6ba8af354c091cdf49'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-blood-plasma-pdf-volume
+  at: guide/DATA.md
+  kind: number
+  basis: own
+- id: s-blood-plasma-git-blobs-tree-size
+  at: guide/DATA.md
+  kind: claim
+  basis: own
+- id: s-blood-plasma-pages-aggregates-only
+  at: guide/ETHICS.md
+  kind: claim
+  basis: own
+- id: s-blood-plasma-donor-data-review-needed
+  at: guide/ETHICS.md
+  kind: opinion
+  basis: own
+- id: s-blood-plasma-consistently-most-coagulated
+  at: guide/EVIDENCE.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-ordering-ch19-ch21-control'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:79c5a102891e542273ccdbfa34d15878c5f5400f5f9c3b004b82ff96bde57777', ru: 'h1:010cfdd815515d86df2ce3f125fb3d26bfd44c646af279d11c727c8b5d69e147'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: cites
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: the ch19 effect claim, listed here as unproven."
+- id: s-blood-plasma-edta-type-unverified
+  at: guide/OPEN.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: derived_from
+    target: 'hyperbolic-blood-plasma:f-design-protocol-prereg-obs-tube-centrifugation-documents-disagree'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:c152c866191f5793edc2a9e5efcb607446b0d8ea60457b40beee65a06ace0911', ru: 'h1:06a39b3591204bb371699cc69d9cc27359f0a2ef41822360fca74884da2126a7'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: tube and anticoagulant type is not verified."
+- id: s-blood-plasma-units-disagree
+  at: guide/OPEN.md
+  kind: number
+  basis: own
+- id: s-blood-plasma-claude-model-id-mismatch
+  at: guide/OPEN.md
+  kind: claim
+  basis: own
+edges:
+- id: f-blinded-llm-and-cv-ml-gemini-p-0027-reported
+  grounds:
+  - rel: corrects
+    target: 'science-documents:f-chrono-plasma-gemini-blinded'
+    pin: {commit: 7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3, sha: {en: 'h1:b34f86b697b2ef00aa9f74a6ebf2858825cf049555b28301e12ca764f499ba92', ru: 'h1:9e626a0d7eb61ab6de6317216a6cd38c35be927bf7d0fffb47c3d09d24a56f50'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-blinded-llm-and-cv-ml-ordering-ch19-ch21-control
+  grounds:
+  - rel: contradicts
+    target: 'science-documents:f-chrono-plasma-order-robust-claim'
+    pin: {commit: 7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3, sha: {en: 'h1:ab9229dbf09a996d9058a178f8f21800376f35ab2d2e0cf0b4b4418936e5745f', ru: 'h1:7e6c0941c8c74323e38d30ff88cb6235768ff5395f180b44cbc8469ecda7004a'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-blinded-llm-and-cv-ml-previous-readme-reproducible-signal
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-claimed-vs-shown-and-ecosystem-readme-p-0027-significant
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-claimed-vs-shown-and-ecosystem-readme-gemini-accuracy-579
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-claimed-vs-shown-and-ecosystem-readme-reproducible-signal
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-claimed-vs-shown-and-ecosystem-audit-prereg-after-first-session
+  grounds:
+  - rel: relies_on
+    target: 'asrp:fact/hyperbolic-blood-plasma.gwa9e-timing-field'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:db295588ac071e71375ef98aac19f180a4234c58d54ef2e9084e99523fc664eb', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: contradicts
+    target: 'science-documents:f-chrono-prereg-claim'
+    pin: {commit: 7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3, sha: {en: 'h1:1547c57efc71323846f1279245280155cef5624619b402d79e24cc75294c68ee', ru: 'h1:d19259e23079d46dd0a012cbeac5bd83602ddd224126f2c2c47bceff1721c8e2'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-claimed-vs-shown-and-ecosystem-audit-gemini-p-exact-0024
+  grounds:
+  - rel: corrects
+    target: 'science-documents:f-chrono-plasma-gemini-blinded'
+    pin: {commit: 7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3, sha: {en: 'h1:b34f86b697b2ef00aa9f74a6ebf2858825cf049555b28301e12ca764f499ba92', ru: 'h1:9e626a0d7eb61ab6de6317216a6cd38c35be927bf7d0fffb47c3d09d24a56f50'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-claimed-vs-shown-and-ecosystem-audit-issue1-hypothesis-supported-no-test
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-claimed-vs-shown-and-ecosystem-audit-issue8-significant-no-test
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-claimed-vs-shown-and-ecosystem-eco-siblings-no-shared-code-or-data
+  grounds:
+  - rel: qualifies
+    target: 'asrp:fact/hyperbolic-field.plasma-yeast-dependency'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f1d688844d7b70101b63515323036f2d292ad18d482dc2db94bc87ea76232151', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: f-design-protocol-prereg-hypothesis-temporal-modulation
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: hypothesized coagulation effect, not reported p-values or support."
+- id: f-design-protocol-prereg-obs-ch19-fast-clot-lysis
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:507e474bd314e6e65bce4d378f596d0fbd73e4bced4fc2ce922fa3cbf44afe53', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: f-design-protocol-prereg-obs-ch21-dense-slow-clot
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:507e474bd314e6e65bce4d378f596d0fbd73e4bced4fc2ce922fa3cbf44afe53', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: f-design-protocol-prereg-prereg-date-2026-01-25
+  grounds:
+  - rel: relies_on
+    target: 'asrp:fact/hyperbolic-blood-plasma.gwa9e-timing-field'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:db295588ac071e71375ef98aac19f180a4234c58d54ef2e9084e99523fc664eb', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: registration date and DOI, not project 8q42f."
+- id: f-design-protocol-prereg-refuted-prereg-before-data-collection
+  grounds:
+  - rel: relies_on
+    target: 'asrp:fact/hyperbolic-blood-plasma.gwa9e-timing-field'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:db295588ac071e71375ef98aac19f180a4234c58d54ef2e9084e99523fc664eb', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: contradicts
+    target: 'science-documents:f-chrono-prereg-claim'
+    pin: {commit: 7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3, sha: {en: 'h1:1547c57efc71323846f1279245280155cef5624619b402d79e24cc75294c68ee', ru: 'h1:d19259e23079d46dd0a012cbeac5bd83602ddd224126f2c2c47bceff1721c8e2'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-design-protocol-prereg-review-issue8-significance-unsupported
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: f-design-protocol-prereg-null-timelapse-not-in-dataset
+  grounds:
+  - rel: contradicts
+    target: 'science-documents:f-chronob5-plasma-design'
+    pin: {commit: 7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3, sha: {en: 'h1:ac6234af024b45b61d2edb4166964e7a70e47681a68c3749b4bd2e6c0ef7b9ed', ru: 'h1:1cb2c09d89c886ca944121a22ae68ce2e5297e99c27f95ad5f8fcc4c35b327a6'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: contradicts
+    target: 'asrp:fact/pub-chrono-regulatory.plasma-method-as-stated'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:ae47eca45303ebbdc2d3b011734c6084e5b9363bb0554ca91de95062ec46f68a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-design-protocol-prereg-obs-p-value-0027-vs-exact-0024
+  grounds:
+  - rel: corrects
+    target: 'science-documents:f-chrono-plasma-gemini-blinded'
+    pin: {commit: 7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3, sha: {en: 'h1:b34f86b697b2ef00aa9f74a6ebf2858825cf049555b28301e12ca764f499ba92', ru: 'h1:9e626a0d7eb61ab6de6317216a6cd38c35be927bf7d0fffb47c3d09d24a56f50'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-donor-sessions-hub-gemini-ch19-significant
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-early-reports-and-planned-work-issue6-ch19-acceleration-confirmed
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-issues-protocol-and-publication-hypothesis-supported
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-issues-protocol-and-publication-gemini-25-flash-accuracy-57-9
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-issues-protocol-and-publication-llm-signal-not-proof-of-effect
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-issues-protocol-and-publication-publication-claims-significant-findings-ready
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: qualifies
+    target: 'asrp:fact/hyperbolic-blood-plasma.k-image-metrics-not-a-test'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:e0e466521cb70b6a4f0ef86fb25698f0d8eaeab3ecccaac3082c88d54b8a7705', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: t-main
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: corrects
+    target: 'science-documents:f-chrono-ru-plasma-gemini-blind'
+    pin: {commit: 7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3, sha: {en: 'h1:8338065ad2d665f7985446d39301ae0ef706a5ccdd161829bf1ecff51c25253d', ru: 'h1:397207e966fe4c5ab3a6474315de1726ad458ddb9e6db58c1e09ed1927cbe29f'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: p-prereg-outcomes-unmeasured
+  grounds:
+  - rel: relies_on
+    target: 'asrp:fact/hyperbolic-blood-plasma.gwa9e-timing-field'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:db295588ac071e71375ef98aac19f180a4234c58d54ef2e9084e99523fc664eb', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: registration dated after first donor session."
+  - rel: contradicts
+    target: 'science-documents:f-chrono-prereg-claim'
+    pin: {commit: 7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3, sha: {en: 'h1:1547c57efc71323846f1279245280155cef5624619b402d79e24cc75294c68ee', ru: 'h1:d19259e23079d46dd0a012cbeac5bd83602ddd224126f2c2c47bceff1721c8e2'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: p-best-llm-run-confounded
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: p-other-models-at-chance
+  grounds:
+  - rel: contradicts
+    target: 'science-documents:f-chrono-plasma-order-robust-claim'
+    pin: {commit: 7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3, sha: {en: 'h1:ab9229dbf09a996d9058a178f8f21800376f35ab2d2e0cf0b4b4418936e5745f', ru: 'h1:7e6c0941c8c74323e38d30ff88cb6235768ff5395f180b44cbc8469ecda7004a'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: p-image-metrics-not-a-test
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: p-patent-is-application
+  grounds:
+  - rel: cites
+    target: 'science-documents:f-chrono-patent-vs-application-wording'
+    pin: {commit: 7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3, sha: {en: 'h1:29e3c0ba7bbbfdb2e0e86958d81f40de3f78360baae2f9df3a48daf1f4644b1d', ru: 'h1:c32292467a6464d114edd8b8f75f917e24b551980ed6a33298573f3131ac8acc'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: f-design-protocol-prereg-def-exploratory-pilot
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-claimed-vs-shown-and-ecosystem-readme-preregistered-before-data
+  grounds:
+  - rel: qualifies
+    target: 'asrp:fact/hyperbolic-blood-plasma.s-blp-6'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:79eb7cb6fbf56cc1be8ca969e685b82755938895fc301902163cd279e4a19d0a', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: f-design-protocol-prereg-obs-yeast-companion-shared-channels
+  grounds:
+  - rel: qualifies
+    target: 'asrp:fact/hyperbolic-field.osf-jgt3h-live-2026-11-20'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9da9a00098cdea7dc6117bdbd59a698e585bde543b64fe9a86f5c0c5711b58e6', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: f-claimed-vs-shown-and-ecosystem-audit-consent-screening-not-in-repo
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-blood-plasma:f-design-protocol-prereg-null-no-consent-artefact'
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:a4e243514cb61649a99662afae0126604ff95d68e52cd9128d355694bc3df380', ru: 'h1:ecc32070b6b83c509146970ca18ea40358be1daf2acd4e52c4248ae7973e3de1'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: consent specified, but no consent artefact in repository."
+- id: f-claimed-vs-shown-and-ecosystem-readme-clot-count-minus-37
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-claimed-vs-shown-and-ecosystem-readme-clot-area-minus-42
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-claimed-vs-shown-and-ecosystem-readme-ch19-older-accelerated
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/hyperbolic-blood-plasma.c19-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+retired: []

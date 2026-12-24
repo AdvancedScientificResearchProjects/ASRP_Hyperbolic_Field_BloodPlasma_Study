@@ -10,7 +10,7 @@
 
 ## Данные и фотографии
 
-Набор данных: фотографии пробирок с плазмой (<!--n:photos-->101<!--/n-->) от <!--n:donors_ru-->7 доноров<!--/n-->, отсканированные протоколы в PDF (<!--n:pdfs-->11<!--/n-->) и журналы по донорам. Числа заново выведены из файлов `analysis.json` по донорам и из дерева файлов (`tools/facts.py`) и сходятся с цифрами README папки исследования. Сырой материал чувствителен (см. [Этика](ETHICS.ru.md)): журналы доноров содержат группу крови и поминутные времена, поэтому здесь только агрегаты.
+Набор данных: фотографии пробирок с плазмой (<!--n:photos-->101<!--/n-->) от <!--n:donors_ru-->7 доноров<!--/n-->, отсканированные протоколы в PDF (<!--n:pdfs-->11<!--/n-->) и журналы по донорам.<!-- /claim:f-design-protocol-prereg-obs-dataset-101-photos-7-donors --> <!-- claim:s-blood-plasma-counts-rederived -->Числа заново выведены из файлов `analysis.json` по донорам и из дерева файлов (`tools/facts.py`) и сходятся с цифрами README папки исследования.<!-- /claim:s-blood-plasma-counts-rederived --> Сырой материал чувствителен (см. [Этика](ETHICS.ru.md)): журналы доноров содержат группу крови и поминутные времена, поэтому здесь только агрегаты.
 
 <div align="center">
 <a href="assets/diagrams/units.ru.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/units-mobile.ru.svg"><img src="assets/diagrams/units.ru.svg" width="100%" alt="Четыре блока слева направо: доноры, независимая единица, меньше десяти; фотографии, много на донора и не независимы; триплеты для слепой оценки от пяти доноров; слепые прогоны, повторы тех же триплетов у четырёх провайдеров"></picture></a>
@@ -27,14 +27,14 @@
 | Параметр | Значение |
 |---|---|
 | Камера | Камера смартфона с высоким разрешением |
-| Разрешение | 4032×3024 (12 MP) |
-| Формат | <!--n:heic-->98<!--/n--> оригиналов HEIC и копии JPG |
-| Частота кадров по документам | 1 кадр в 5 минут |
+| Разрешение | <!-- claim:f-design-protocol-prereg-method-resolution-4032x3024 -->4032×3024 (12 MP)<!-- /claim:f-design-protocol-prereg-method-resolution-4032x3024 --> |
+| Формат | <!-- claim:s-blood-plasma-heic-98 --><!--n:heic-->98<!--/n--> оригиналов HEIC и копии JPG<!-- /claim:s-blood-plasma-heic-98 --> |
+| Частота кадров по документам | <!-- claim:s-blood-plasma-timelapse-documented-params -->1 кадр в 5 минут<!-- /claim:s-blood-plasma-timelapse-documented-params --> |
 | Длительность по документам | 24-48 часов на образец |
 | Всего кадров по документам | ~500-1000 на образец |
-| Образцы в сравнении | 19 триплетов (5 доноров) |
+| Образцы в сравнении | <!-- claim:s-blood-plasma-triplets-19 -->19 триплетов (5 доноров)<!-- /claim:s-blood-plasma-triplets-19 --> |
 
-**Строки про покадровую съёмку описывают планируемую систему, а не набор данных.** В репозитории лежат <!--n:photos-->101<!--/n--> отдельных снимков, а не серия на 24-48 часов; покадровая съёмка к тому же указана как будущая рекомендация (см. [Открытые вопросы](OPEN.ru.md)).
+**Строки про покадровую съёмку описывают планируемую систему, а не набор данных.** В репозитории лежат <!--n:photos-->101<!--/n--> отдельных снимков, а не серия на 24-48 часов<!-- /claim:f-design-protocol-prereg-null-timelapse-not-in-dataset -->; покадровая съёмка к тому же указана как будущая рекомендация (см. [Открытые вопросы](OPEN.ru.md)).
 
 ### Категории фотографий
 
@@ -42,12 +42,12 @@
 
 | Категория | Количество · Описание |
 |---|---|
-| Размеченные одноканальные | 40 фото<br>13 контроль, 14 канал 19, 13 канал 21 |
+| Размеченные одноканальные | <!-- claim:f-design-protocol-prereg-obs-photo-categories-40-15-34-12 -->40 фото<br>13 контроль, 14 канал 19, 13 канал 21<!-- /claim:f-design-protocol-prereg-obs-photo-categories-40-15-34-12 --> |
 | Одноканальные, выведенные из EXIF | 15 фото<br>Один донор, канал выведен по меткам времени камеры |
 | Многоканальные сравнения | 34 фото<br>2-6 пробирок на фото, всего 75 пробирок |
 | Неклассифицированные | 12 фото<br>Метки протокола нет |
 
-Категории дают в сумме 101 фотографию. Отчёт по CV считает те же снимки как 67 одноканальных и 34 многопробирочных, поэтому число одноканальных зависит от того, включены ли снимки, выведенные из EXIF.
+Категории дают в сумме 101 фотографию. <!-- claim:f-design-protocol-prereg-obs-single-channel-67-vs-40 -->Отчёт по CV считает те же снимки как 67 одноканальных и 34 многопробирочных, поэтому число одноканальных зависит от того, включены ли снимки, выведенные из EXIF.<!-- /claim:f-design-protocol-prereg-obs-single-channel-67-vs-40 -->
 
 ### Просмотр фотографий
 
@@ -55,7 +55,7 @@
 
 Просмотр всех фотографий (анонимные коды доноров и числа):
 
-- [original_research/data/patient-01/photos/](../original_research/data/patient-01/photos/) — Пациент 01 (13 фото)
+- [original_research/data/patient-01/photos/](../original_research/data/patient-01/photos/) — <!-- claim:s-blood-plasma-photos-per-donor -->Пациент 01 (13 фото)<!-- /claim:s-blood-plasma-photos-per-donor -->
 - [original_research/data/patient-02/photos/](../original_research/data/patient-02/photos/) — Пациент 02 (25 фото)
 - [original_research/data/patient-03/photos/](../original_research/data/patient-03/photos/) — Пациент 03 (16 фото)
 - [original_research/data/patient-04/photos/](../original_research/data/patient-04/photos/) — Пациент 04 (4 фото)
@@ -68,14 +68,14 @@
 *Тип данных · Объём · Расположение*
 
 - Всего фотографий<br><!--n:photos-->101<!--/n--> изображение<br>`original_research/data/patient-XX/photos/`
-- PDF-протоколы<br>~637 МБ по прежнему README (<!--n:pdfs_ru-->11 протоколов<!--/n-->; <!--n:pdf_mb-->667<!--/n--> МБ в десятичных единицах, около 636 МиБ)<br>`original_research/data/patient-XX/`
+- PDF-протоколы<br>~637 МБ по прежнему README (<!--n:pdfs_ru-->11 протоколов<!--/n-->; <!-- claim:s-blood-plasma-pdf-volume --><!--n:pdf_mb-->667<!--/n--> МБ в десятичных единицах, около 636 МиБ<!-- /claim:s-blood-plasma-pdf-volume -->)<br>`original_research/data/patient-XX/`
 - Ноутбуки Jupyter<br><!--n:notebook_mb-->42.9<!--/n--> МБ<br>`original_research/notebooks/`
 - JSON-файлы анализа<br>~1.2 МБ<br>`original_research/data/patient-XX/en/`, `original_research/processed/`
 - Файлы результатов LLM<br><!--n:result_files_ru-->47 файлов<!--/n--> в <!--n:result_folders-->48<!--/n--> папках<br>`original_research/results/`
 - Выходы ML по фото<br><!--n:ml_result_files_ru-->102 файла<!--/n--><br>`original_research/scripts/cv_analysis/ml_results/`
 - Отчёты<br><!--n:reports_dated-->4<!--/n--> датированных отчёта и протокол<br>`original_research/reports/`
 
-PDF-протоколы (по 19,7-93,5 МБ) лежат обычными блобами Git, не в Git LFS; рабочее дерево около 1,8 ГБ. Структура папок: см. [Навигация и структура](NAVIGATION.ru.md).
+PDF-протоколы (по 19,7-93,5 МБ) <!-- claim:s-blood-plasma-git-blobs-tree-size -->лежат обычными блобами Git, не в Git LFS; рабочее дерево около 1,8 ГБ<!-- /claim:s-blood-plasma-git-blobs-tree-size -->. Структура папок: см. [Навигация и структура](NAVIGATION.ru.md).
 
 ## Ещё схемы, перерисованные из прежнего README и задач программы
 

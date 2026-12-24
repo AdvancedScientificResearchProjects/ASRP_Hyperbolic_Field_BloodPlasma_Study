@@ -10,7 +10,7 @@
 
 ## Ethics and security
 
-The study works with blood plasma from human donors. The repository holds per-donor logs (blood group, minute-level session times), scanned protocol PDFs with embedded photographs, and EXIF metadata. **These pages therefore carry aggregates only:** no donor is described individually, and donors appear only as numbers. Informed consent and donor screening are specified in the protocol issue (issue 3), but **no consent artefact is in the repository** and the protocol summary mentions donors on antibiotics (see [Open questions](OPEN.md)). Work with the raw donor material should follow the classification below.
+The study works with blood plasma from human donors. The repository holds per-donor logs (blood group, minute-level session times), scanned protocol PDFs with embedded photographs, and EXIF metadata. <!-- claim:s-blood-plasma-pages-aggregates-only -->**These pages therefore carry aggregates only:** no donor is described individually<!-- /claim:s-blood-plasma-pages-aggregates-only -->, and donors appear only as numbers. <!-- claim:f-claimed-vs-shown-and-ecosystem-audit-consent-screening-not-in-repo -->Informed consent and donor screening are specified in the protocol issue (issue 3), but **no consent artefact is in the repository** and the protocol summary mentions donors on antibiotics<!-- /claim:f-claimed-vs-shown-and-ecosystem-audit-consent-screening-not-in-repo --> (see [Open questions](OPEN.md)). Work with the raw donor material should follow the classification below.
 
 ### Data classification
 
@@ -21,7 +21,7 @@ The study works with blood plasma from human donors. The repository holds per-do
 | RESTRICTED | Core Team<br>RED<br>*Description:* Sensitive analysis |
 | INTERNAL | Director Only<br>BLACK<br>*Description:* Director-level review only |
 
-The per-donor material (`original_research/data/`) should be treated as RESTRICTED. The repository is public, so what it holds is visible to every reader. A review of the donor logs, the PDFs and the per-photo data is needed, and the git history needs a check as well; this restructuring did not change or remove any data file.
+The per-donor material (`original_research/data/`) should be treated as RESTRICTED. The repository is public<!-- /claim:s-blood-plasma-donor-data-restricted -->, so what it holds is visible to every reader. <!-- claim:s-blood-plasma-donor-data-review-needed -->A review of the donor logs, the PDFs and the per-photo data is needed, and the git history needs a check as well<!-- /claim:s-blood-plasma-donor-data-review-needed -->; this restructuring did not change or remove any data file.
 
 ### Claims and wording
 
