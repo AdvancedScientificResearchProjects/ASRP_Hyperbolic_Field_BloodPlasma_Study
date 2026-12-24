@@ -22,7 +22,7 @@ Six rows, left to right: topic, what the texts say, what the data and code show,
 
 The verdict in one paragraph: <!-- claim:f-claimed-vs-shown-and-ecosystem-audit-verdict-pilot-weak-analysis -->this is a **pilot with a real dataset** (<!--n:photos-->101<!--/n--> photographs from <!--n:donors-->7<!--/n--> donors, kept, counted and consistent) and **weak, mostly negative, analysis of it**.<!-- /claim:f-claimed-vs-shown-and-ecosystem-audit-verdict-pilot-weak-analysis --> The strongest single number is one blinded Gemini run (<!--n:gemini_ch19-->11<!--/n--> of <!--n:triplets-->19<!--/n--> triplets) that cannot be separated from a position preference; <!-- claim:s-blood-plasma-cv-at-or-below-chance -->the computer-vision results are at or below chance; and the README and the issue documents state the effect more strongly than the reports under them.<!-- /claim:s-blood-plasma-cv-at-or-below-chance --> <!-- claim:s-blood-plasma-no-evidence-either-way -->Nothing here shows that the field affects coagulation, and nothing shows that it does not: the experiment never measured clotting.<!-- /claim:s-blood-plasma-no-evidence-either-way --> Every row below carries the file (and line) that supports it.
 
-## Proven in the repository
+## Documented in the repository
 
 *What the files support · Source*
 
